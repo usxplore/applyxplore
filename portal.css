@@ -222,6 +222,23 @@ h2{font-size:17px;margin:0 0 4px}
   border-radius:10px;padding:10px 12px;font-size:14px;margin:0 0 12px;
 }
 
+/* Program picker in the apply form */
+.psel{
+  display:flex;align-items:center;gap:10px;background:var(--brand-tint);
+  border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 12px;
+}
+.psel-name{font-weight:700;font-size:14.5px;flex:1 1 auto;min-width:0}
+.psel a{flex:0 0 auto;font-weight:700;font-size:13.5px;white-space:nowrap;padding:6px 2px}
+.prow{
+  display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:11px 12px;margin:0 0 8px;min-height:44px;cursor:pointer;
+  font-family:inherit;font-size:14.5px;font-weight:600;color:var(--ink);
+}
+.prow:hover{background:var(--brand-tint)}
+.prow:active{background:var(--brand-tint);border-color:var(--brand)}
+#applyProgramList .empty{margin:2px 0 10px}
+#applyProgramList .form-note{margin:2px 0 10px}
+
 /* Tasks */
 .task{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
 .task:last-child{border-bottom:0}

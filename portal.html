@@ -179,10 +179,23 @@
           <p class="sub" id="applyFormMeta"></p>
           <div class="form-error hidden" id="applyError" role="alert"></div>
           <form id="applyForm">
-            <div class="field">
+            <div id="applyPickerWrap" class="hidden">
+              <div class="field" id="applyFilterField">
+                <label for="applyProgramFilter">Choose your program</label>
+                <input type="search" id="applyProgramFilter" placeholder="Type to find your program" autocomplete="off">
+              </div>
+              <div class="psel hidden" id="applyProgramSelected">
+                <div class="psel-name" id="applyProgramSelectedName"></div>
+                <a href="#" id="applyProgramChange">Change</a>
+              </div>
+              <div id="applyProgramList"></div>
+              <p class="form-note"><a href="#" id="applyNotListed">My program is not listed</a></p>
+            </div>
+            <div class="field" id="applyProgramField">
               <label for="applyProgram">Programme name</label>
               <input type="text" id="applyProgram" required>
               <p class="form-note">Type the programme name as the university lists it. Our team confirms the exact programme with you before filing.</p>
+              <p class="form-note hidden" id="applyBackWrap"><a href="#" id="applyBackToList">Back to the program list</a></p>
             </div>
             <div class="field">
               <label for="applyIntake">Intake</label>

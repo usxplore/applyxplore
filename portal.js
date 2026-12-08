@@ -176,7 +176,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
   /* ================================================================
      STUDENT PAGE
      ================================================================ */
-  var S = { profile: null, student: null, tasks: [], apps: [], catalog: null, applyChoice: null, country: null, letter: null, visibleCount: 5 };
+  var S = { profile: null, student: null, tasks: [], apps: [], catalog: null, applyChoice: null, country: null, letter: null, visibleCount: 5, programsData: undefined, programsPromise: null, pickerPrograms: null, pickerPick: null, pickerTyping: false };
 
   function initStudent(){
     wireSignOut();
@@ -396,6 +396,153 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
         ev.preventDefault();
         closeApplyForm();
       });
+    }
+    var pfilter = $("applyProgramFilter");
+    if (pfilter) pfilter.addEventListener("input", renderProgramList);
+    var pchange = $("applyProgramChange");
+    if (pchange){
+      pchange.addEventListener("click", function(ev){
+        ev.preventDefault();
+        reopenProgramFilter();
+      });
+    }
+    var pnot = $("applyNotListed");
+    if (pnot){
+      pnot.addEventListener("click", function(ev){
+        ev.preventDefault();
+        useTypedProgram();
+      });
+    }
+    var pback = $("applyBackToList");
+    if (pback){
+      pback.addEventListener("click", function(ev){
+        ev.preventDefault();
+        useProgramList();
+      });
+    }
+  }
+
+  /* ----- Program picker (verified program titles, when we have them) ----- */
+  function loadPrograms(){
+    if (S.programsData !== undefined) return Promise.resolve();
+    if (S.programsPromise) return S.programsPromise;
+    S.programsPromise = fetch("portal-programs.json")
+      .then(function(r){
+        if (!r.ok) throw new Error("programs failed");
+        return r.json();
+      })
+      .then(function(data){
+        S.programsData = (data && typeof data === "object" && !Array.isArray(data)) ? data : {};
+      })
+      .catch(function(){
+        S.programsData = {};
+      })
+      .then(function(){ S.programsPromise = null; });
+    return S.programsPromise;
+  }
+
+  function setupProgramPicker(u){
+    var list = null;
+    if (S.programsData){
+      var raw = S.programsData[u.name];
+      if (Array.isArray(raw) && raw.length) list = raw;
+    }
+    S.pickerPrograms = list;
+    S.pickerPick = null;
+    S.pickerTyping = false;
+    $("applyProgramFilter").value = "";
+    $("applyProgramSelectedName").textContent = "";
+    hide($("applyProgramSelected"));
+    if (list){
+      show($("applyPickerWrap"));
+      show($("applyFilterField"));
+      show($("applyProgramList"));
+      hide($("applyProgramField"));
+      $("applyProgram").required = false;
+      renderProgramList();
+      $("applyProgramFilter").focus();
+    } else {
+      hide($("applyPickerWrap"));
+      show($("applyProgramField"));
+      hide($("applyBackWrap"));
+      $("applyProgram").required = true;
+      $("applyProgram").focus();
+    }
+  }
+
+  function renderProgramList(){
+    var host = $("applyProgramList");
+    if (!host || !S.pickerPrograms) return;
+    var q = ($("applyProgramFilter").value || "").trim().toLowerCase();
+    host.innerHTML = "";
+    if (!q){
+      host.innerHTML = '<p class="empty">Start typing to see the programs.</p>';
+      return;
+    }
+    var matches = S.pickerPrograms.filter(function(t){
+      return String(t).toLowerCase().indexOf(q) !== -1;
+    });
+    if (!matches.length){
+      host.innerHTML = '<p class="empty">No program matches that. Check the spelling, or use the not listed option below.</p>';
+      return;
+    }
+    var shown = matches.slice(0, 30);
+    shown.forEach(function(t){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "prow";
+      b.textContent = t;
+      b.addEventListener("click", function(){ selectProgram(t); });
+      host.appendChild(b);
+    });
+    if (matches.length > shown.length){
+      var note = document.createElement("p");
+      note.className = "form-note";
+      note.textContent = "Keep typing to narrow the list.";
+      host.appendChild(note);
+    }
+  }
+
+  function selectProgram(t){
+    S.pickerPick = t;
+    $("applyProgramSelectedName").textContent = t;
+    hide($("applyFilterField"));
+    hide($("applyProgramList"));
+    show($("applyProgramSelected"));
+  }
+
+  function reopenProgramFilter(){
+    S.pickerPick = null;
+    hide($("applyProgramSelected"));
+    show($("applyFilterField"));
+    show($("applyProgramList"));
+    renderProgramList();
+    $("applyProgramFilter").focus();
+  }
+
+  function useTypedProgram(){
+    S.pickerTyping = true;
+    hide($("applyPickerWrap"));
+    show($("applyProgramField"));
+    show($("applyBackWrap"));
+    $("applyProgram").required = true;
+    $("applyProgram").focus();
+  }
+
+  function useProgramList(){
+    S.pickerTyping = false;
+    hide($("applyProgramField"));
+    show($("applyPickerWrap"));
+    $("applyProgram").required = false;
+    if (S.pickerPick){
+      hide($("applyFilterField"));
+      hide($("applyProgramList"));
+      show($("applyProgramSelected"));
+    } else {
+      show($("applyFilterField"));
+      show($("applyProgramList"));
+      renderProgramList();
+      $("applyProgramFilter").focus();
     }
   }
 
@@ -636,13 +783,34 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
       (u.free ? "Free to apply." : "Application fee " + (u.fee_text || "") + ".");
     $("applyProgram").value = "";
     $("applyIntake").selectedIndex = 0;
+    S.pickerPrograms = null;
+    S.pickerPick = null;
+    S.pickerTyping = false;
+    hide($("applyPickerWrap"));
+    show($("applyProgramField"));
+    hide($("applyBackWrap"));
+    $("applyProgram").required = true;
     hide($("applySearchWrap"));
     show($("applyFormWrap"));
-    $("applyProgram").focus();
+    if (S.programsData !== undefined){
+      setupProgramPicker(u);
+    } else {
+      $("applyProgram").focus();
+      loadPrograms().then(function(){
+        if (S.applyChoice === u &&
+            !$("applyFormWrap").classList.contains("hidden") &&
+            !$("applyProgram").value.trim()){
+          setupProgramPicker(u);
+        }
+      });
+    }
   }
 
   function closeApplyForm(){
     S.applyChoice = null;
+    S.pickerPrograms = null;
+    S.pickerPick = null;
+    S.pickerTyping = false;
     hide($("applyFormWrap"));
     show($("applySearchWrap"));
   }
@@ -652,11 +820,21 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
     if (!S.applyChoice || !S.student) return;
     var errBox = $("applyError");
     hide(errBox);
-    var program = $("applyProgram").value.trim();
-    if (!program){
-      errBox.textContent = "Please type the programme name.";
-      show(errBox);
-      return;
+    var program;
+    if (S.pickerPrograms && !S.pickerTyping){
+      if (!S.pickerPick){
+        errBox.textContent = "Please pick your program from the list, or use the not listed option and type it.";
+        show(errBox);
+        return;
+      }
+      program = S.pickerPick;
+    } else {
+      program = $("applyProgram").value.trim();
+      if (!program){
+        errBox.textContent = "Please type the programme name.";
+        show(errBox);
+        return;
+      }
     }
     var intake = $("applyIntake").value;
     var choice = S.applyChoice;
