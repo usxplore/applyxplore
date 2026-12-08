@@ -162,13 +162,14 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
   /* ================================================================
      STUDENT PAGE
      ================================================================ */
-  var S = { profile: null, student: null, tasks: [] };
+  var S = { profile: null, student: null, tasks: [], apps: [], catalog: null, applyChoice: null };
 
   function initStudent(){
     wireSignOut();
     wireSignIn(function(){ window.location.reload(); });
     $("changeForm").addEventListener("submit", onChangePassword);
     $("replyForm").addEventListener("submit", onReply);
+    wireApplySection();
     sb.auth.getSession().then(function(res){
       var session = res.data.session;
       if (!session){ show($("authCard")); return; }
@@ -271,6 +272,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
     loadTasks();
     loadDocuments();
     loadMessages();
+    loadCatalog();
   }
 
   var railFill = null;
@@ -334,6 +336,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
         var host = $("appList");
         host.innerHTML = "";
         var rows = res.data || [];
+        S.apps = rows;
         $("appCount").textContent = String(rows.length);
         if (!rows.length){
           host.innerHTML = '<div class="card"><p class="empty">No applications yet. Your choices will appear here once they are added.</p></div>';
@@ -357,6 +360,196 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
             (a.status_text ? '<div class="statusline">' + esc(a.status_text) + "</div>" : "");
           host.appendChild(card);
         });
+        if (S.catalog) renderApplyResults();
+      });
+  }
+
+  /* ----- Apply to a university ----- */
+  function wireApplySection(){
+    var search = $("applySearch");
+    if (search){
+      search.addEventListener("input", function(){ renderApplyResults(); });
+    }
+    var form = $("applyForm");
+    if (form) form.addEventListener("submit", onApplySubmit);
+    var cancel = $("applyCancel");
+    if (cancel){
+      cancel.addEventListener("click", function(ev){
+        ev.preventDefault();
+        closeApplyForm();
+      });
+    }
+  }
+
+  function loadCatalog(){
+    fetch("portal-catalog.json")
+      .then(function(r){
+        if (!r.ok) throw new Error("catalog failed");
+        return r.json();
+      })
+      .then(function(data){
+        S.catalog = Array.isArray(data) ? data : [];
+        renderApplyResults();
+      })
+      .catch(function(){
+        S.catalog = null;
+        var host = $("applyResults");
+        if (host){
+          host.innerHTML = '<p class="empty">The university list could not load. Please try again in a moment.</p>';
+        }
+      });
+  }
+
+  function renderApplyResults(){
+    var host = $("applyResults");
+    if (!host) return;
+    if (!S.catalog){
+      host.innerHTML = '<p class="empty">Loading the university list...</p>';
+      return;
+    }
+    var q = ($("applySearch").value || "").trim().toLowerCase();
+    if (!q){
+      host.innerHTML = '<p class="empty">Start typing to see matching universities.</p>';
+      return;
+    }
+    var matches = S.catalog.filter(function(u){
+      return u.name.toLowerCase().indexOf(q) !== -1 ||
+        u.country.toLowerCase().indexOf(q) !== -1;
+    });
+    host.innerHTML = "";
+    if (!matches.length){
+      host.innerHTML = '<p class="empty">No universities match your search. Try a different name or country.</p>';
+      return;
+    }
+    var shown = matches.slice(0, 30);
+    shown.forEach(function(u){ host.appendChild(buildApplyRow(u)); });
+    if (matches.length > shown.length){
+      var note = document.createElement("p");
+      note.className = "form-note";
+      note.textContent = "Keep typing to narrow the list.";
+      host.appendChild(note);
+    }
+  }
+
+  function buildApplyRow(u){
+    var row = document.createElement("div");
+    row.className = "ures";
+    var already = S.apps.some(function(a){
+      return (a.university || "").toLowerCase() === u.name.toLowerCase();
+    });
+    var top = document.createElement("div");
+    top.className = "utop";
+    var left = document.createElement("div");
+    left.innerHTML = '<div class="uname">' + esc(u.name) + "</div>" +
+      '<div class="umeta">' + esc(u.country) + " · " + esc(u.programs) +
+      (u.programs === 1 ? " program" : " programs") + "</div>";
+    top.appendChild(left);
+    if (already){
+      var tag = document.createElement("div");
+      tag.className = "already";
+      tag.textContent = "Already in your applications";
+      top.appendChild(tag);
+    } else {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn small ubtn";
+      btn.textContent = "Apply";
+      btn.addEventListener("click", function(){ openApplyForm(u); });
+      top.appendChild(btn);
+    }
+    row.appendChild(top);
+    var fee = document.createElement("div");
+    fee.className = "ufee";
+    if (u.free){
+      fee.textContent = "Free to apply.";
+      row.appendChild(fee);
+    } else {
+      fee.textContent = "Application fee " + (u.fee_text || "") + ".";
+      row.appendChild(fee);
+      var note = document.createElement("div");
+      note.className = "unote";
+      note.textContent = "We will try to waive that amount first. If it cannot be waived, you can pay it, or simply not apply to this one.";
+      row.appendChild(note);
+    }
+    var tui = document.createElement("div");
+    tui.className = "utui";
+    tui.textContent = u.tuition_text ? u.tuition_text : "Tuition is not listed yet.";
+    row.appendChild(tui);
+    return row;
+  }
+
+  function openApplyForm(u){
+    S.applyChoice = u;
+    hide($("applyError"));
+    hide($("applyOk"));
+    $("applyFormTitle").textContent = "Apply to " + u.name;
+    $("applyFormMeta").textContent = u.country + " · " +
+      (u.free ? "Free to apply." : "Application fee " + (u.fee_text || "") + ".");
+    $("applyProgram").value = "";
+    $("applyIntake").selectedIndex = 0;
+    hide($("applySearchWrap"));
+    show($("applyFormWrap"));
+    $("applyProgram").focus();
+  }
+
+  function closeApplyForm(){
+    S.applyChoice = null;
+    hide($("applyFormWrap"));
+    show($("applySearchWrap"));
+  }
+
+  function onApplySubmit(ev){
+    ev.preventDefault();
+    if (!S.applyChoice || !S.student) return;
+    var errBox = $("applyError");
+    hide(errBox);
+    var program = $("applyProgram").value.trim();
+    if (!program){
+      errBox.textContent = "Please type the programme name.";
+      show(errBox);
+      return;
+    }
+    var intake = $("applyIntake").value;
+    var choice = S.applyChoice;
+    var btn = $("applySubmitBtn");
+    btn.disabled = true;
+    btn.textContent = "Sending...";
+    function fail(){
+      btn.disabled = false;
+      btn.textContent = "Send application request";
+      errBox.textContent = "We could not send your request. Please try again in a moment.";
+      show(errBox);
+    }
+    sb.from("portal_applications").select("id", { count: "exact", head: true })
+      .eq("student_id", S.student.id)
+      .then(function(res){
+        if (res.error){ fail(); return null; }
+        if ((res.count || 0) >= 4){
+          btn.disabled = false;
+          btn.textContent = "Send application request";
+          errBox.textContent = "Your plan includes 4 applications. Message our office if you want to add more.";
+          show(errBox);
+          return null;
+        }
+        return sb.from("portal_applications").insert({
+          student_id: S.student.id,
+          university: choice.name,
+          program: program,
+          country: choice.country,
+          stage: "Application received",
+          status_text: "We received your application request for " + intake + ". Our team is preparing your file."
+        });
+      })
+      .then(function(res){
+        if (!res) return;
+        btn.disabled = false;
+        btn.textContent = "Send application request";
+        if (res.error){ fail(); return; }
+        closeApplyForm();
+        var ok = $("applyOk");
+        ok.textContent = "Your application to " + choice.name + " is in. You can follow it in Your applications above, and our office will prepare and file it.";
+        show(ok);
+        loadApplications();
       });
   }
 

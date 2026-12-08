@@ -206,6 +206,22 @@ h2{font-size:17px;margin:0 0 4px}
 .step.current .st{color:var(--brand-deep);font-weight:800}
 .app .statusline{margin-top:10px;font-size:13.5px;background:var(--brand-tint);border-radius:10px;padding:9px 12px}
 
+/* Apply to a university */
+.ures{padding:12px 0;border-bottom:1px solid var(--line)}
+.ures:last-child{border-bottom:0}
+.ures .utop{display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.ures .uname{font-weight:800;font-size:15px}
+.ures .umeta{color:var(--muted);font-size:13px;margin-top:1px}
+.ures .ufee{font-size:13.5px;font-weight:600;margin-top:6px}
+.ures .unote{color:var(--muted);font-size:12.5px;margin-top:2px}
+.ures .utui{color:var(--muted);font-size:13px;margin-top:2px}
+.ures .ubtn{margin-left:auto;flex:0 0 auto}
+.ures .already{margin-left:auto;font-size:13px;font-weight:700;color:var(--ok)}
+.form-ok{
+  background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;
+  border-radius:10px;padding:10px 12px;font-size:14px;margin:0 0 12px;
+}
+
 /* Tasks */
 .task{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
 .task:last-child{border-bottom:0}

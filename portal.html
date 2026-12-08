@@ -112,6 +112,48 @@
       <div id="appList"></div>
     </section>
 
+    <section aria-labelledby="applyH">
+      <h2 id="applyH">Apply to a university</h2>
+      <p class="sub">Search our university list and send an application request right from here. Your plan includes 4 applications.</p>
+      <div class="card">
+        <div id="applySearchWrap">
+          <div class="field">
+            <label for="applySearch">Search by university name or country</label>
+            <input type="search" id="applySearch" placeholder="Start typing to search" autocomplete="off">
+          </div>
+          <div class="form-ok hidden" id="applyOk" role="status"></div>
+          <div id="applyResults"><p class="empty">Start typing to see matching universities.</p></div>
+        </div>
+        <div id="applyFormWrap" class="hidden">
+          <h3 id="applyFormTitle" style="margin:0 0 4px;font-size:15px"></h3>
+          <p class="sub" id="applyFormMeta"></p>
+          <div class="form-error hidden" id="applyError" role="alert"></div>
+          <form id="applyForm">
+            <div class="field">
+              <label for="applyProgram">Programme name</label>
+              <input type="text" id="applyProgram" required>
+              <p class="form-note">Type the programme name as the university lists it. Our team confirms the exact programme with you before filing.</p>
+            </div>
+            <div class="field">
+              <label for="applyIntake">Intake</label>
+              <select id="applyIntake">
+                <option>Spring 2026</option>
+                <option>Summer 2026</option>
+                <option>Fall 2026</option>
+                <option>Spring 2027</option>
+                <option>Summer 2027</option>
+                <option>Fall 2027</option>
+                <option>Spring 2028</option>
+                <option>Fall 2028</option>
+              </select>
+            </div>
+            <button type="submit" class="btn" id="applySubmitBtn">Send application request</button>
+            <p class="form-note"><a href="#" id="applyCancel">Back to results</a></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
     <section aria-labelledby="tasksH">
       <h2 id="tasksH">My tasks</h2>
       <p class="sub">One place for everything we ask you to do. <span id="taskSummary"></span></p>

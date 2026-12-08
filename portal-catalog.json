@@ -1,0 +1,6594 @@
+[
+ {
+  "name": "Academy of Art University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 105,
+  "tuition_text": "US $37,908–US $42,120 / yr"
+ },
+ {
+  "name": "Adelphi University (Shorelight) - All campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 242,
+  "tuition_text": "US $17,140–US $49,242 / yr"
+ },
+ {
+  "name": "Adelphi University - Garden City",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 236,
+  "tuition_text": null
+ },
+ {
+  "name": "Adelphi University - Manhattan",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 6,
+  "tuition_text": "US $25,680 / yr"
+ },
+ {
+  "name": "AEC - Branch Campus",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$25-$160",
+  "programs": 4,
+  "tuition_text": "US $1,795–US $7,300 / yr"
+ },
+ {
+  "name": "AEC - Main Campus",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$25-$160",
+  "programs": 4,
+  "tuition_text": "US $1,795–US $9,950 / yr"
+ },
+ {
+  "name": "Albion College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$25",
+  "programs": 69,
+  "tuition_text": "US $53,090–US $54,410 / yr"
+ },
+ {
+  "name": "Alliant University (EDU Connect USA) - All campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 14,
+  "tuition_text": "US $12,538–US $37,044 / yr"
+ },
+ {
+  "name": "Alliant University - Los Angeles",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 5,
+  "tuition_text": "US $14,166–US $37,044 / yr"
+ },
+ {
+  "name": "Alliant University - San Diego",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 9,
+  "tuition_text": "US $12,538–US $37,044 / yr"
+ },
+ {
+  "name": "Alma College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 34,
+  "tuition_text": "US $47,160 / yr"
+ },
+ {
+  "name": "American English College - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$25-$160",
+  "programs": 8,
+  "tuition_text": "US $1,795–US $9,950 / yr"
+ },
+ {
+  "name": "American University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 158,
+  "tuition_text": "US $44,340–US $59,612 / yr"
+ },
+ {
+  "name": "Anaheim Union School District (Amerigo) - All campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 20,
+  "tuition_text": "US $40,000 / yr"
+ },
+ {
+  "name": "Arizona State University (Kaplan) - All campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1003,
+  "tuition_text": "US $2,800–US $59,340 / yr"
+ },
+ {
+  "name": "Arizona State University - California Center",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 10,
+  "tuition_text": null
+ },
+ {
+  "name": "Arizona State University - Downtown Phoenix",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 102,
+  "tuition_text": null
+ },
+ {
+  "name": "Arizona State University - Mesa City Center",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": null
+ },
+ {
+  "name": "Arizona State University - Polytechnic",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 105,
+  "tuition_text": "US $28,692–US $34,398 / yr"
+ },
+ {
+  "name": "Arizona State University - Tempe",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 674,
+  "tuition_text": "US $34,398–US $41,442 / yr"
+ },
+ {
+  "name": "Arizona State University - West Valley",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 109,
+  "tuition_text": null
+ },
+ {
+  "name": "Arkansas State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 195,
+  "tuition_text": "US $8,800–US $29,064 / yr"
+ },
+ {
+  "name": "Atlantis University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 24,
+  "tuition_text": "US $8,000–US $52,165 / yr"
+ },
+ {
+  "name": "Auburn University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 510,
+  "tuition_text": "US $14,250–US $36,542 / yr"
+ },
+ {
+  "name": "Auburn University at Montgomery",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 203,
+  "tuition_text": "US $18,655–US $35,000 / yr"
+ },
+ {
+  "name": "Augustana University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 58,
+  "tuition_text": "US $39,100 / yr"
+ },
+ {
+  "name": "Austin Peay State University - Clarksville",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$25-$55",
+  "programs": 142,
+  "tuition_text": null
+ },
+ {
+  "name": "Avila University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 45,
+  "tuition_text": "US $9,750–US $41,540 / yr"
+ },
+ {
+  "name": "Avila University Arizona",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 15,
+  "tuition_text": "US $12,150 / yr"
+ },
+ {
+  "name": "Bard College at Simon's Rock",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 39,
+  "tuition_text": "US $61,600 / yr"
+ },
+ {
+  "name": "Bay Atlantic University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 12,
+  "tuition_text": "US $19,950–US $31,200 / yr"
+ },
+ {
+  "name": "Benedictine University (BenU)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 2,
+  "tuition_text": "US $14,400 / yr"
+ },
+ {
+  "name": "Benedictine University (BenU) - Mesa",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 2,
+  "tuition_text": "US $14,400 / yr"
+ },
+ {
+  "name": "Benedictine University (Howell) - All Campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $14,400 / yr"
+ },
+ {
+  "name": "Berkeley City College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 35,
+  "tuition_text": "US $4,930–US $8,700 / yr"
+ },
+ {
+  "name": "Berkeley College - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 88,
+  "tuition_text": "US $25,900–US $28,900 / yr"
+ },
+ {
+  "name": "Berkeley College - New York City",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 26,
+  "tuition_text": null
+ },
+ {
+  "name": "Berkeley College - Newark",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 14,
+  "tuition_text": null
+ },
+ {
+  "name": "Berkeley College - Woodbridge",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 20,
+  "tuition_text": null
+ },
+ {
+  "name": "Berkeley College - Woodland Park",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 28,
+  "tuition_text": "US $25,900–US $28,900 / yr"
+ },
+ {
+  "name": "Besant Hill School (Amerigo)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $81,500 / yr"
+ },
+ {
+  "name": "Bethesda University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 13,
+  "tuition_text": "US $7,402–US $11,200 / yr"
+ },
+ {
+  "name": "Bishop Fenwick (Amerigo)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $75,600 / yr"
+ },
+ {
+  "name": "Bishop Montgomery High School (Amerigo)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": "US $31,000 / yr"
+ },
+ {
+  "name": "Boise State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$85-$100",
+  "programs": 176,
+  "tuition_text": "US $10,200–US $27,788 / yr"
+ },
+ {
+  "name": "Brenau University - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$100",
+  "programs": 92,
+  "tuition_text": "US $14,832–US $31,200 / yr"
+ },
+ {
+  "name": "California Baptist University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$45",
+  "programs": 106,
+  "tuition_text": "US $10,938–US $42,264 / yr"
+ },
+ {
+  "name": "California Language Academy - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$150",
+  "programs": 80,
+  "tuition_text": "US $11,040–US $19,200 / yr"
+ },
+ {
+  "name": "California Language Academy - Los Angeles",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$150",
+  "programs": 20,
+  "tuition_text": null
+ },
+ {
+  "name": "California Language Academy - San Diego",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$150",
+  "programs": 20,
+  "tuition_text": null
+ },
+ {
+  "name": "California Language Academy - San Francisco",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$150",
+  "programs": 20,
+  "tuition_text": null
+ },
+ {
+  "name": "California Language Academy - Virginia",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$150",
+  "programs": 20,
+  "tuition_text": null
+ },
+ {
+  "name": "California Lutheran University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$25-$30",
+  "programs": 72,
+  "tuition_text": "US $7,140–US $51,750 / yr"
+ },
+ {
+  "name": "California State University, Bakersfield",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$70",
+  "programs": 114,
+  "tuition_text": "US $11,200–US $17,292 / yr"
+ },
+ {
+  "name": "California State University, Channel Islands",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$70",
+  "programs": 40,
+  "tuition_text": null
+ },
+ {
+  "name": "California State University, Dominguez Hills",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$70",
+  "programs": 110,
+  "tuition_text": null
+ },
+ {
+  "name": "California State University, East Bay",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$70",
+  "programs": 125,
+  "tuition_text": null
+ },
+ {
+  "name": "California State University, Fullerton",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 141,
+  "tuition_text": null
+ },
+ {
+  "name": "California State University, Long Beach",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$70",
+  "programs": 231,
+  "tuition_text": null
+ },
+ {
+  "name": "California State University, Monterey Bay",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$70",
+  "programs": 36,
+  "tuition_text": null
+ },
+ {
+  "name": "California State University, Northridge",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$70-$100",
+  "programs": 199,
+  "tuition_text": null
+ },
+ {
+  "name": "California State University, Sacramento",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$70",
+  "programs": 169,
+  "tuition_text": null
+ },
+ {
+  "name": "California State University, San Bernardino",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$70",
+  "programs": 169,
+  "tuition_text": null
+ },
+ {
+  "name": "California State University, San Bernardino - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$70",
+  "programs": 187,
+  "tuition_text": null
+ },
+ {
+  "name": "California State University, San Bernardino - Palm Desert",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$70",
+  "programs": 18,
+  "tuition_text": null
+ },
+ {
+  "name": "California State University, San Marcos",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$70",
+  "programs": 107,
+  "tuition_text": null
+ },
+ {
+  "name": "Chatham University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 73,
+  "tuition_text": null
+ },
+ {
+  "name": "College of Alameda",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 43,
+  "tuition_text": "US $4,060–US $12,905 / yr"
+ },
+ {
+  "name": "College of Southern Nevada",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$25",
+  "programs": 301,
+  "tuition_text": "US $14,400 / yr"
+ },
+ {
+  "name": "Concordia University Chicago",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 70,
+  "tuition_text": null
+ },
+ {
+  "name": "Contra Costa College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 63,
+  "tuition_text": "US $10,512 / yr"
+ },
+ {
+  "name": "Contra Costa Community College District - All campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 205,
+  "tuition_text": "US $10,512 / yr"
+ },
+ {
+  "name": "Cypress HS",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $40,000 / yr"
+ },
+ {
+  "name": "Dallas Baptist University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 98,
+  "tuition_text": null
+ },
+ {
+  "name": "DePaul University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$75",
+  "programs": 492,
+  "tuition_text": "US $30,560–US $45,195 / yr"
+ },
+ {
+  "name": "Diablo Valley College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 99,
+  "tuition_text": "US $10,512 / yr"
+ },
+ {
+  "name": "Florida International University (FIU)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 149,
+  "tuition_text": "US $12,200–US $24,948 / yr"
+ },
+ {
+  "name": "Florida Preparatory Academy (Amerigo)",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 7,
+  "tuition_text": "US $54,800–US $56,300 / yr"
+ },
+ {
+  "name": "Fox Valley Technical College - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 56,
+  "tuition_text": "US $6,977–US $14,876 / yr"
+ },
+ {
+  "name": "Fox Valley Technical College - Appleton Campus",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 50,
+  "tuition_text": "US $6,977–US $14,876 / yr"
+ },
+ {
+  "name": "Fox Valley Technical College - Oshkosh Campus",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 6,
+  "tuition_text": null
+ },
+ {
+  "name": "Full Sail University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 25,
+  "tuition_text": "US $32,000–US $47,500 / yr"
+ },
+ {
+  "name": "Genesee CC",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 54,
+  "tuition_text": "US $6,400 / yr"
+ },
+ {
+  "name": "Gonzaga University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 220,
+  "tuition_text": "US $19,710–US $58,569 / yr"
+ },
+ {
+  "name": "Green River College - Auburn",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 49,
+  "tuition_text": "US $10,830–US $16,245 / yr"
+ },
+ {
+  "name": "Harrisburg University - Harrisburg",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 23,
+  "tuition_text": "US $17,190 / yr"
+ },
+ {
+  "name": "Hartwick College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 39,
+  "tuition_text": "US $22,000 / yr"
+ },
+ {
+  "name": "Hawai'i Pacific University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 37,
+  "tuition_text": "US $15,498–US $42,528 / yr"
+ },
+ {
+  "name": "Herzing University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 8,
+  "tuition_text": "US $15,450–US $25,380 / yr"
+ },
+ {
+  "name": "Highline College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$54-$55",
+  "programs": 74,
+  "tuition_text": "US $11,860–US $21,860 / yr"
+ },
+ {
+  "name": "Hood College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 64,
+  "tuition_text": "US $9,000–US $24,600 / yr"
+ },
+ {
+  "name": "Hope College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 81,
+  "tuition_text": "US $39,990 / yr"
+ },
+ {
+  "name": "Houston Christian University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$100",
+  "programs": 94,
+  "tuition_text": "US $10,080–US $38,000 / yr"
+ },
+ {
+  "name": "Hult - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$95",
+  "programs": 14,
+  "tuition_text": "US $53,950–US $89,500 / yr"
+ },
+ {
+  "name": "Hult - Boston",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$95",
+  "programs": 10,
+  "tuition_text": "US $53,950–US $85,000 / yr"
+ },
+ {
+  "name": "Hult - San Francisco",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$95",
+  "programs": 4,
+  "tuition_text": "US $58,500–US $89,500 / yr"
+ },
+ {
+  "name": "Humphreys University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $10,500 / yr"
+ },
+ {
+  "name": "Husson University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 69,
+  "tuition_text": "US $10,368–US $22,072 / yr"
+ },
+ {
+  "name": "Illinois Institute of Technology",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$100",
+  "programs": 174,
+  "tuition_text": "US $34,650–US $53,198 / yr"
+ },
+ {
+  "name": "INTERLINK at UNC Greensboro",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 1,
+  "tuition_text": "US $11,550 / yr"
+ },
+ {
+  "name": "Iowa State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$65-$100",
+  "programs": 170,
+  "tuition_text": "US $29,268–US $57,930 / yr"
+ },
+ {
+  "name": "Irvine Valley College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 90,
+  "tuition_text": "US $10,944 / yr"
+ },
+ {
+  "name": "Istituto Marangoni Miami",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$3000",
+  "programs": 4,
+  "tuition_text": "US $38,000 / yr"
+ },
+ {
+  "name": "Johns Hopkins University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$75",
+  "programs": 20,
+  "tuition_text": "US $64,730 / yr"
+ },
+ {
+  "name": "Johnson & Wales - All campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 61,
+  "tuition_text": "US $16,840–US $43,872 / yr"
+ },
+ {
+  "name": "Johnson & Wales - Charlotte",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 18,
+  "tuition_text": "US $43,872 / yr"
+ },
+ {
+  "name": "Johnson & Wales - Providence",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 43,
+  "tuition_text": "US $16,840–US $43,872 / yr"
+ },
+ {
+  "name": "Justin-Siena High School (Amerigo)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": "US $76,000 / yr"
+ },
+ {
+  "name": "Kansas State - All Campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$80",
+  "programs": 215,
+  "tuition_text": "US $10,601–US $30,126 / yr"
+ },
+ {
+  "name": "Kansas State - Manhattan",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$80",
+  "programs": 200,
+  "tuition_text": "US $30,126 / yr"
+ },
+ {
+  "name": "Kansas State - Olathe",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$80",
+  "programs": 3,
+  "tuition_text": "US $10,601 / yr"
+ },
+ {
+  "name": "Kansas State - Salina",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$80",
+  "programs": 12,
+  "tuition_text": "US $20,211–US $27,586 / yr"
+ },
+ {
+  "name": "Kennedy HS",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $40,000 / yr"
+ },
+ {
+  "name": "Kent State University - Kent",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$30-$70",
+  "programs": 313,
+  "tuition_text": "US $10,776–US $24,298 / yr"
+ },
+ {
+  "name": "KSE Global - USA Summer & Pathway",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$40-$80",
+  "programs": 5,
+  "tuition_text": "US $6,600–US $61,800 / yr"
+ },
+ {
+  "name": "Lake Mary Preparatory School",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$300",
+  "programs": 6,
+  "tuition_text": "US $51,000 / yr"
+ },
+ {
+  "name": "Laney College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 64,
+  "tuition_text": "US $4,060–US $8,700 / yr"
+ },
+ {
+  "name": "Lees-McRae College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 48,
+  "tuition_text": "US $28,790 / yr"
+ },
+ {
+  "name": "Lewis University - Chicago",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 109,
+  "tuition_text": "US $12,675–US $38,800 / yr"
+ },
+ {
+  "name": "LIM College (LC)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 13,
+  "tuition_text": "US $29,712–US $35,370 / yr"
+ },
+ {
+  "name": "LIU Brooklyn",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 22,
+  "tuition_text": "US $25,860–US $49,050 / yr"
+ },
+ {
+  "name": "LIU Post",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 43,
+  "tuition_text": "US $25,860–US $49,050 / yr"
+ },
+ {
+  "name": "Long Island University (StudyGroup) - All campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 65,
+  "tuition_text": "US $25,860–US $49,050 / yr"
+ },
+ {
+  "name": "Los Medanos College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 43,
+  "tuition_text": "US $10,512 / yr"
+ },
+ {
+  "name": "Louisiana State University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 366,
+  "tuition_text": "US $25,590–US $30,900 / yr"
+ },
+ {
+  "name": "Lycoming College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 59,
+  "tuition_text": "US $48,771 / yr"
+ },
+ {
+  "name": "Madonna University - Livonia",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 70,
+  "tuition_text": "US $14,960–US $27,360 / yr"
+ },
+ {
+  "name": "Manhattanville University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$40-$75",
+  "programs": 98,
+  "tuition_text": "US $14,760–US $40,850 / yr"
+ },
+ {
+  "name": "Marist University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$38-$50",
+  "programs": 77,
+  "tuition_text": "US $16,020–US $43,900 / yr"
+ },
+ {
+  "name": "Marquette University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$50",
+  "programs": 158,
+  "tuition_text": "US $18,810–US $50,000 / yr"
+ },
+ {
+  "name": "Marymount University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$50",
+  "programs": 33,
+  "tuition_text": "US $17,591–US $37,751 / yr"
+ },
+ {
+  "name": "Mercy - Dobbs Ferry",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$40",
+  "programs": 62,
+  "tuition_text": "US $20,160–US $44,388 / yr"
+ },
+ {
+  "name": "Mercy - Manhattan",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$40",
+  "programs": 35,
+  "tuition_text": "US $23,550–US $41,292 / yr"
+ },
+ {
+  "name": "Mercy University - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$40",
+  "programs": 97,
+  "tuition_text": null
+ },
+ {
+  "name": "Mercy University International",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 63,
+  "tuition_text": "US $15,614–US $25,518 / yr"
+ },
+ {
+  "name": "Merrimack College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 77,
+  "tuition_text": "US $32,896–US $61,680 / yr"
+ },
+ {
+  "name": "Merritt College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 39,
+  "tuition_text": "US $10,740 / yr"
+ },
+ {
+  "name": "Miami University - Oxford",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 130,
+  "tuition_text": "US $40,822 / yr"
+ },
+ {
+  "name": "Middle Tennessee State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$30-$50",
+  "programs": 268,
+  "tuition_text": "US $18,732–US $29,946 / yr"
+ },
+ {
+  "name": "Midwestern State University (MSU Texas)",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50-$75",
+  "programs": 71,
+  "tuition_text": "US $13,920–US $24,593 / yr"
+ },
+ {
+  "name": "Minnesota State University Moorhead",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$20-$70",
+  "programs": 147,
+  "tuition_text": "US $8,838–US $27,488 / yr"
+ },
+ {
+  "name": "Mission College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 34,
+  "tuition_text": "US $9,120–US $11,766 / yr"
+ },
+ {
+  "name": "Missouri S&T",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 64,
+  "tuition_text": "US $14,526–US $20,920 / yr"
+ },
+ {
+  "name": "Monroe University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$35-$50",
+  "programs": 45,
+  "tuition_text": "US $2,500–US $26,784 / yr"
+ },
+ {
+  "name": "Montana State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$38-$70",
+  "programs": 170,
+  "tuition_text": "US $24,122–US $30,784 / yr"
+ },
+ {
+  "name": "Mt. San Antonio College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 112,
+  "tuition_text": "US $8,688 / yr"
+ },
+ {
+  "name": "Muhlenberg College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 45,
+  "tuition_text": "US $59,505 / yr"
+ },
+ {
+  "name": "Murray State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 223,
+  "tuition_text": "US $5,430–US $15,036 / yr"
+ },
+ {
+  "name": "Musicians Institute - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 44,
+  "tuition_text": "US $16,350–US $36,840 / yr"
+ },
+ {
+  "name": "Musicians Institute - Guitar Craft Academy Nashville",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 2,
+  "tuition_text": "US $16,350 / yr"
+ },
+ {
+  "name": "Musicians Institute - Los Angeles",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 42,
+  "tuition_text": "US $18,420–US $36,840 / yr"
+ },
+ {
+  "name": "MVCC - All campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 88,
+  "tuition_text": "US $7,305–US $7,899 / yr"
+ },
+ {
+  "name": "MVCC - Rome",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 8,
+  "tuition_text": "US $7,305 / yr"
+ },
+ {
+  "name": "MVCC - Utica",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 80,
+  "tuition_text": "US $7,899 / yr"
+ },
+ {
+  "name": "Napa Valley College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 54,
+  "tuition_text": "US $12,480 / yr"
+ },
+ {
+  "name": "National Louis - All Campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $14,976–US $18,960 / yr"
+ },
+ {
+  "name": "National Louis - Chicago",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": "US $18,960 / yr"
+ },
+ {
+  "name": "National Louis - Tampa",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": "US $14,976–US $18,960 / yr"
+ },
+ {
+  "name": "Nazareth University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$139",
+  "programs": 170,
+  "tuition_text": "US $14,220–US $38,790 / yr"
+ },
+ {
+  "name": "New Mexico Military Institute",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": "US $16,920 / yr"
+ },
+ {
+  "name": "NewSchool of Architecture and Design",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75",
+  "programs": 11,
+  "tuition_text": "US $23,454–US $35,094 / yr"
+ },
+ {
+  "name": "Niagara University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 68,
+  "tuition_text": "US $13,500–US $37,190 / yr"
+ },
+ {
+  "name": "NJIT",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 101,
+  "tuition_text": "US $30,834–US $38,436 / yr"
+ },
+ {
+  "name": "North Central College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$100",
+  "programs": 112,
+  "tuition_text": "US $12,580–US $44,394 / yr"
+ },
+ {
+  "name": "North Park University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 63,
+  "tuition_text": "US $34,685–US $36,070 / yr"
+ },
+ {
+  "name": "North Seattle College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 53,
+  "tuition_text": null
+ },
+ {
+  "name": "Northeast Wisconsin Technical College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$130-$135",
+  "programs": 74,
+  "tuition_text": "US $2,766–US $14,071 / yr"
+ },
+ {
+  "name": "Northeastern Illinois University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$88",
+  "programs": 71,
+  "tuition_text": "US $12,600–US $25,857 / yr"
+ },
+ {
+  "name": "Northeastern University (USA) - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$150",
+  "programs": 390,
+  "tuition_text": "US $14,292–US $94,200 / yr"
+ },
+ {
+  "name": "Northeastern University - Arlington",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$100",
+  "programs": 29,
+  "tuition_text": "US $16,830–US $31,050 / yr"
+ },
+ {
+  "name": "Northeastern University - Boston",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$150",
+  "programs": 273,
+  "tuition_text": "US $10,500–US $94,200 / yr"
+ },
+ {
+  "name": "Northeastern University - Miami",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$100",
+  "programs": 15,
+  "tuition_text": "US $16,830–US $31,050 / yr"
+ },
+ {
+  "name": "Northeastern University - Oakland",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$100",
+  "programs": 15,
+  "tuition_text": "US $14,292–US $35,802 / yr"
+ },
+ {
+  "name": "Northeastern University - Portland",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$100",
+  "programs": 20,
+  "tuition_text": "US $16,830–US $32,274 / yr"
+ },
+ {
+  "name": "Northeastern University - Seattle",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$100",
+  "programs": 21,
+  "tuition_text": "US $16,830–US $32,418 / yr"
+ },
+ {
+  "name": "Northeastern University - Silicon Valley",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$100",
+  "programs": 17,
+  "tuition_text": "US $16,830–US $32,274 / yr"
+ },
+ {
+  "name": "Northern Arizona University - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50-$75",
+  "programs": 144,
+  "tuition_text": "US $15,585–US $33,800 / yr"
+ },
+ {
+  "name": "Northern Arizona University - Flagstaff Mountain",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50-$75",
+  "programs": 143,
+  "tuition_text": "US $15,585–US $33,800 / yr"
+ },
+ {
+  "name": "Northern Arizona University - Yuma",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75",
+  "programs": 1,
+  "tuition_text": "US $33,800 / yr"
+ },
+ {
+  "name": "Northwood University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$30",
+  "programs": 25,
+  "tuition_text": "US $35,300–US $39,078 / yr"
+ },
+ {
+  "name": "Nova Southeastern University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$50",
+  "programs": 76,
+  "tuition_text": "US $20,520–US $53,833 / yr"
+ },
+ {
+  "name": "NYFA - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$25-$75",
+  "programs": 65,
+  "tuition_text": "US $1,200–US $73,137 / yr"
+ },
+ {
+  "name": "NYFA - Los Angeles",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$25-$75",
+  "programs": 35,
+  "tuition_text": "US $1,225–US $73,137 / yr"
+ },
+ {
+  "name": "NYFA - New York",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$25-$75",
+  "programs": 26,
+  "tuition_text": "US $1,200–US $50,310 / yr"
+ },
+ {
+  "name": "NYFA - South Beach",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75",
+  "programs": 4,
+  "tuition_text": "US $48,375–US $57,948 / yr"
+ },
+ {
+  "name": "NYIT - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 109,
+  "tuition_text": "US $25,200–US $48,600 / yr"
+ },
+ {
+  "name": "NYIT Long Island",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 59,
+  "tuition_text": "US $25,200–US $48,600 / yr"
+ },
+ {
+  "name": "NYIT New York",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 50,
+  "tuition_text": "US $30,240–US $46,000 / yr"
+ },
+ {
+  "name": "Ohio Dominican University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 43,
+  "tuition_text": "US $11,250–US $33,760 / yr"
+ },
+ {
+  "name": "Ohio Northern University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 83,
+  "tuition_text": "US $38,250–US $44,750 / yr"
+ },
+ {
+  "name": "Ohlone College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 43,
+  "tuition_text": "US $9,750–US $12,500 / yr"
+ },
+ {
+  "name": "Oklahoma State University - Stillwater",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$90-$150",
+  "programs": 297,
+  "tuition_text": "US $4,800–US $29,440 / yr"
+ },
+ {
+  "name": "Oral Roberts University (ORU)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 64,
+  "tuition_text": "US $27,000 / yr"
+ },
+ {
+  "name": "Ottawa University (Howell Management Services) - All Campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 20,
+  "tuition_text": "US $16,110–US $16,575 / yr"
+ },
+ {
+  "name": "Ottawa University - Brookfield",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 5,
+  "tuition_text": "US $16,110 / yr"
+ },
+ {
+  "name": "Ottawa University - Overland Park",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 8,
+  "tuition_text": "US $16,110–US $16,575 / yr"
+ },
+ {
+  "name": "Ottawa University - Surprise",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 7,
+  "tuition_text": "US $16,110–US $16,575 / yr"
+ },
+ {
+  "name": "Otterbein University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 110,
+  "tuition_text": "US $37,516 / yr"
+ },
+ {
+  "name": "Oxford Academy",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $40,000 / yr"
+ },
+ {
+  "name": "Oxford International - San Diego Campus",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 47,
+  "tuition_text": "US $10,185–US $28,900 / yr"
+ },
+ {
+  "name": "Pace University (in partnership with Kaplan International) - New York City",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 571,
+  "tuition_text": "US $18,450–US $55,380 / yr"
+ },
+ {
+  "name": "Pace University (in partnership with Kaplan International) - Westchester",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 383,
+  "tuition_text": "US $11,500–US $53,278 / yr"
+ },
+ {
+  "name": "Pace University (Kaplan International) - All campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 954,
+  "tuition_text": "US $11,500–US $55,380 / yr"
+ },
+ {
+  "name": "Pacific Lutheran University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$65",
+  "programs": 62,
+  "tuition_text": "US $17,720–US $51,588 / yr"
+ },
+ {
+  "name": "Penn State Dickinson Law (DSL)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": "US $60,052 / yr"
+ },
+ {
+  "name": "Pittsburg State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$60-$150",
+  "programs": 181,
+  "tuition_text": "US $6,665–US $20,302 / yr"
+ },
+ {
+  "name": "Placentia-Yorba Linda - Esperanza HS",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $18,500 / yr"
+ },
+ {
+  "name": "Placentia-Yorba Linda - Valencia HS",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $18,500 / yr"
+ },
+ {
+  "name": "Placentia-Yorba Linda - Yorba Linda HS",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $18,500 / yr"
+ },
+ {
+  "name": "Placentia-Yorba Linda Public School (Amerigo Education) - All Campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 16,
+  "tuition_text": "US $18,500 / yr"
+ },
+ {
+  "name": "Placentia-Yorba Linda Public School - El Dorado High School",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $18,500 / yr"
+ },
+ {
+  "name": "Plymouth State University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 72,
+  "tuition_text": "US $22,810–US $33,762 / yr"
+ },
+ {
+  "name": "Post University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 37,
+  "tuition_text": "US $12,402–US $35,736 / yr"
+ },
+ {
+  "name": "Quinnipiac University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$45-$65",
+  "programs": 75,
+  "tuition_text": "US $19,710–US $52,820 / yr"
+ },
+ {
+  "name": "Radford University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$50",
+  "programs": 112,
+  "tuition_text": "US $19,058–US $21,166 / yr"
+ },
+ {
+  "name": "Regis College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 54,
+  "tuition_text": "US $27,150–US $47,790 / yr"
+ },
+ {
+  "name": "Rensselaer Polytechnic Institute",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 64,
+  "tuition_text": "US $64,400 / yr"
+ },
+ {
+  "name": "Riverside City College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 128,
+  "tuition_text": "US $11,544 / yr"
+ },
+ {
+  "name": "Rochester Institute of Technology",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$65-$150",
+  "programs": 167,
+  "tuition_text": "US $14,560–US $56,884 / yr"
+ },
+ {
+  "name": "Rockford University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 104,
+  "tuition_text": "US $10,100–US $39,870 / yr"
+ },
+ {
+  "name": "Ross University School of Veterinary Medicine",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 1,
+  "tuition_text": "US $36,620 / yr"
+ },
+ {
+  "name": "Sacred Heart University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$115",
+  "programs": 345,
+  "tuition_text": "US $9,600–US $46,600 / yr"
+ },
+ {
+  "name": "Saginaw Valley State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$30-$50",
+  "programs": 53,
+  "tuition_text": "US $13,770–US $24,360 / yr"
+ },
+ {
+  "name": "Saint Anthony's High School - Amerigo",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 13,
+  "tuition_text": "US $29,600–US $47,900 / yr"
+ },
+ {
+  "name": "Saint John's High School - Amerigo",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 12,
+  "tuition_text": "US $25,600–US $39,200 / yr"
+ },
+ {
+  "name": "Saint Leo University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 70,
+  "tuition_text": "US $11,775–US $19,000 / yr"
+ },
+ {
+  "name": "Saint Martin's University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$60",
+  "programs": 55,
+  "tuition_text": "US $9,960–US $45,585 / yr"
+ },
+ {
+  "name": "Saint Mary's University of Minnesota - All campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 51,
+  "tuition_text": null
+ },
+ {
+  "name": "Saint Mary's University of Minnesota - Minneapolis",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 13,
+  "tuition_text": null
+ },
+ {
+  "name": "Saint Mary's University of Minnesota - Winona",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 38,
+  "tuition_text": "US $46,640 / yr"
+ },
+ {
+  "name": "Salt Lake Community College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75",
+  "programs": 83,
+  "tuition_text": "US $13,222 / yr"
+ },
+ {
+  "name": "Sam Houston State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$90",
+  "programs": 132,
+  "tuition_text": "US $16,243–US $30,386 / yr"
+ },
+ {
+  "name": "San Francisco State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$150",
+  "programs": 186,
+  "tuition_text": "US $16,094–US $23,054 / yr"
+ },
+ {
+  "name": "San Francisco State University - Pathway (separate profile)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 311,
+  "tuition_text": "US $26,000 / yr"
+ },
+ {
+  "name": "San José City College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 112,
+  "tuition_text": "US $9,794 / yr"
+ },
+ {
+  "name": "San Mateo Colleges - Cañada College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 44,
+  "tuition_text": "US $9,912 / yr"
+ },
+ {
+  "name": "San Mateo Colleges - College of San Mateo",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 60,
+  "tuition_text": "US $9,912 / yr"
+ },
+ {
+  "name": "San Mateo Colleges - Skyline College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 49,
+  "tuition_text": "US $9,720 / yr"
+ },
+ {
+  "name": "Santa Barbara City College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75",
+  "programs": 93,
+  "tuition_text": "US $10,776 / yr"
+ },
+ {
+  "name": "Santa Monica College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75",
+  "programs": 67,
+  "tuition_text": "US $4,000–US $10,656 / yr"
+ },
+ {
+  "name": "Savanna HS",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $40,000 / yr"
+ },
+ {
+  "name": "Seattle Central College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 78,
+  "tuition_text": null
+ },
+ {
+  "name": "Seattle Colleges - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 170,
+  "tuition_text": null
+ },
+ {
+  "name": "Seattle University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 92,
+  "tuition_text": "US $16,047–US $55,620 / yr"
+ },
+ {
+  "name": "Shoreline Community College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 85,
+  "tuition_text": null
+ },
+ {
+  "name": "Simmons University - Kaplan",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 68,
+  "tuition_text": "US $44,208–US $48,438 / yr"
+ },
+ {
+  "name": "Sonoma State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$55-$125",
+  "programs": 73,
+  "tuition_text": null
+ },
+ {
+  "name": "South Dakota State University - Brookings",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$25",
+  "programs": 105,
+  "tuition_text": "US $11,283 / yr"
+ },
+ {
+  "name": "South Seattle College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 39,
+  "tuition_text": null
+ },
+ {
+  "name": "South University - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$180",
+  "programs": 11,
+  "tuition_text": null
+ },
+ {
+  "name": "South University - Austin",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": null
+ },
+ {
+  "name": "South University - Savannah",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$180",
+  "programs": 3,
+  "tuition_text": null
+ },
+ {
+  "name": "South University - Tampa",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": null
+ },
+ {
+  "name": "Southeast Missouri State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$60",
+  "programs": 145,
+  "tuition_text": "US $14,130–US $18,000 / yr"
+ },
+ {
+  "name": "Southern Connecticut State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 195,
+  "tuition_text": "US $10,000–US $22,104 / yr"
+ },
+ {
+  "name": "Southern Illinois University Carbondale",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$40-$65",
+  "programs": 272,
+  "tuition_text": "US $2,300–US $28,170 / yr"
+ },
+ {
+  "name": "Southern New Hampshire University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$20-$40",
+  "programs": 82,
+  "tuition_text": "US $14,922–US $24,870 / yr"
+ },
+ {
+  "name": "Southern Utah University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$60",
+  "programs": 148,
+  "tuition_text": "US $13,536–US $26,726 / yr"
+ },
+ {
+  "name": "Southwest Minnesota State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$20-$30",
+  "programs": 62,
+  "tuition_text": "US $10,122 / yr"
+ },
+ {
+  "name": "Southwestern College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 127,
+  "tuition_text": "US $8,088 / yr"
+ },
+ {
+  "name": "St. Cloud State University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$150",
+  "programs": 79,
+  "tuition_text": "US $9,694–US $18,696 / yr"
+ },
+ {
+  "name": "St. Edward's University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 50,
+  "tuition_text": "US $22,356–US $50,484 / yr"
+ },
+ {
+  "name": "St. James Catholic School (Amerigo Education)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": "US $50,100 / yr"
+ },
+ {
+  "name": "St. Norbert College",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 51,
+  "tuition_text": "US $45,736 / yr"
+ },
+ {
+  "name": "State University of New York (SUNY) Albany",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50-$130",
+  "programs": 146,
+  "tuition_text": "US $2,390–US $31,145 / yr"
+ },
+ {
+  "name": "State University of New York (SUNY) Cobleskill",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 58,
+  "tuition_text": "US $16,980 / yr"
+ },
+ {
+  "name": "State University of New York (SUNY) Oswego",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50-$150",
+  "programs": 106,
+  "tuition_text": "US $4,750–US $25,900 / yr"
+ },
+ {
+  "name": "State University of New York (SUNY) Polytechnic Institute",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50-$60",
+  "programs": 26,
+  "tuition_text": "US $17,838 / yr"
+ },
+ {
+  "name": "Stetson University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$50",
+  "programs": 61,
+  "tuition_text": "US $16,110–US $54,820 / yr"
+ },
+ {
+  "name": "Stevenson University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 43,
+  "tuition_text": "US $38,394 / yr"
+ },
+ {
+  "name": "SUNY Fulton-Montgomery CC",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 25,
+  "tuition_text": "US $5,184–US $13,000 / yr"
+ },
+ {
+  "name": "Tacoma Community College",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 53,
+  "tuition_text": "US $0–US $10,911 / yr"
+ },
+ {
+  "name": "Tennessee Technological University (Tennessee Tech University)",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$40",
+  "programs": 168,
+  "tuition_text": "US $27,790–US $28,032 / yr"
+ },
+ {
+  "name": "Texas State University - All Campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$90-$110",
+  "programs": 274,
+  "tuition_text": "US $10,500–US $26,542 / yr"
+ },
+ {
+  "name": "Texas State University - Round Rock",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$90",
+  "programs": 8,
+  "tuition_text": "US $24,520 / yr"
+ },
+ {
+  "name": "Texas State University - San Marcos",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$90-$110",
+  "programs": 266,
+  "tuition_text": "US $10,500–US $26,542 / yr"
+ },
+ {
+  "name": "Texas Wesleyan University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 10,
+  "tuition_text": "US $15,300–US $30,600 / yr"
+ },
+ {
+  "name": "The Chicago School",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 11,
+  "tuition_text": "US $13,920–US $49,822 / yr"
+ },
+ {
+  "name": "The College of St. Scholastica - All Campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 75,
+  "tuition_text": "US $25,792–US $56,031 / yr"
+ },
+ {
+  "name": "The College of St. Scholastica - Duluth Campus",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 74,
+  "tuition_text": "US $25,792–US $56,031 / yr"
+ },
+ {
+  "name": "The College of St. Scholastica - St. Cloud Campus",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": "US $44,352 / yr"
+ },
+ {
+  "name": "The University of Akron",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 154,
+  "tuition_text": "US $21,939–US $28,535 / yr"
+ },
+ {
+  "name": "The University of Tulsa (TU)",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$60",
+  "programs": 99,
+  "tuition_text": "US $20,235–US $46,932 / yr"
+ },
+ {
+  "name": "Tiffin University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 62,
+  "tuition_text": "US $27,020–US $35,700 / yr"
+ },
+ {
+  "name": "Trine University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 52,
+  "tuition_text": "US $32,330–US $38,880 / yr"
+ },
+ {
+  "name": "Trine University - All Campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 65,
+  "tuition_text": "US $6,900–US $38,880 / yr"
+ },
+ {
+  "name": "Trine University - Detroit",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 5,
+  "tuition_text": "US $8,235–US $9,735 / yr"
+ },
+ {
+  "name": "Trine University - Phoenix",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $8,235 / yr"
+ },
+ {
+  "name": "Trine University - Reston",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $6,900 / yr"
+ },
+ {
+  "name": "Troy University - All Campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 119,
+  "tuition_text": "US $7,700–US $19,864 / yr"
+ },
+ {
+  "name": "Troy University - Montgomery Campus",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 1,
+  "tuition_text": "US $19,864 / yr"
+ },
+ {
+  "name": "Troy University - Troy Campus",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 118,
+  "tuition_text": "US $7,700–US $19,864 / yr"
+ },
+ {
+  "name": "Tulane University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 25,
+  "tuition_text": "US $40,464–US $64,372 / yr"
+ },
+ {
+  "name": "University at Buffalo (SUNY)",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50-$100",
+  "programs": 183,
+  "tuition_text": "US $32,300–US $45,900 / yr"
+ },
+ {
+  "name": "University of Bridgeport",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 64,
+  "tuition_text": "US $11,340–US $32,860 / yr"
+ },
+ {
+  "name": "University of California Irvine",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$200",
+  "programs": 19,
+  "tuition_text": "US $2,350–US $57,600 / yr"
+ },
+ {
+  "name": "University of California Los Angeles - Extension",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 41,
+  "tuition_text": "US $11,250–US $33,118 / yr"
+ },
+ {
+  "name": "University of California Riverside - Extension",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 32,
+  "tuition_text": "US $3,900–US $32,950 / yr"
+ },
+ {
+  "name": "University of Central Arkansas",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 131,
+  "tuition_text": "US $6,950–US $17,200 / yr"
+ },
+ {
+  "name": "University of Central Florida - All Campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$31",
+  "programs": 192,
+  "tuition_text": "US $5,400–US $23,555 / yr"
+ },
+ {
+  "name": "University of Central Florida - Main (Orlando)",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$31",
+  "programs": 189,
+  "tuition_text": "US $5,400–US $23,555 / yr"
+ },
+ {
+  "name": "University of Central Florida - Rosen",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$31",
+  "programs": 3,
+  "tuition_text": "US $21,603 / yr"
+ },
+ {
+  "name": "University of Central Missouri - All Campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75",
+  "programs": 158,
+  "tuition_text": "US $7,443–US $17,820 / yr"
+ },
+ {
+  "name": "University of Central Missouri - Lee's Summit",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75",
+  "programs": 16,
+  "tuition_text": "US $7,443–US $17,820 / yr"
+ },
+ {
+  "name": "University of Central Missouri - Warrensburg",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75",
+  "programs": 142,
+  "tuition_text": "US $8,991–US $17,820 / yr"
+ },
+ {
+  "name": "University of Central Oklahoma",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$40-$60",
+  "programs": 197,
+  "tuition_text": "US $5,004–US $19,300 / yr"
+ },
+ {
+  "name": "University of Colorado Denver",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75-$120",
+  "programs": 78,
+  "tuition_text": "US $13,664–US $32,591 / yr"
+ },
+ {
+  "name": "University of Connecticut (in partnership with Kaplan International) - Avery Point",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 11,
+  "tuition_text": "US $37,074 / yr"
+ },
+ {
+  "name": "University of Connecticut (in partnership with Kaplan International) - Hartford",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 13,
+  "tuition_text": "US $21,600–US $37,074 / yr"
+ },
+ {
+  "name": "University of Connecticut (in partnership with Kaplan International) - Stamford",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 20,
+  "tuition_text": "US $21,600–US $38,474 / yr"
+ },
+ {
+  "name": "University of Connecticut (in partnership with Kaplan International) - Storrs",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 129,
+  "tuition_text": "US $37,074–US $39,678 / yr"
+ },
+ {
+  "name": "University of Connecticut (in partnership with Kaplan International) - Waterbury",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 15,
+  "tuition_text": "US $37,074–US $39,678 / yr"
+ },
+ {
+  "name": "University of Connecticut (Kaplan International) - All Campuses",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 188,
+  "tuition_text": "US $21,600–US $39,678 / yr"
+ },
+ {
+  "name": "University of Dayton",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 295,
+  "tuition_text": "US $13,390–US $51,840 / yr"
+ },
+ {
+  "name": "University of Findlay",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75",
+  "programs": 96,
+  "tuition_text": "US $6,368–US $41,668 / yr"
+ },
+ {
+  "name": "University of Houston",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75-$90",
+  "programs": 149,
+  "tuition_text": "US $16,262–US $57,500 / yr"
+ },
+ {
+  "name": "University of Idaho",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 329,
+  "tuition_text": "US $19,158–US $31,484 / yr"
+ },
+ {
+  "name": "University of Illinois - Springfield",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$60-$75",
+  "programs": 57,
+  "tuition_text": "US $11,184–US $19,530 / yr"
+ },
+ {
+  "name": "University of Illinois at Chicago",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 268,
+  "tuition_text": "US $32,210–US $41,203 / yr"
+ },
+ {
+  "name": "University of Illinois Springfield (UIS)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 10,
+  "tuition_text": "US $12,272–US $17,352 / yr"
+ },
+ {
+  "name": "University of Iowa",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$80-$100",
+  "programs": 269,
+  "tuition_text": "US $29,822–US $52,986 / yr"
+ },
+ {
+  "name": "University of Kansas - Lawrence",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$90",
+  "programs": 227,
+  "tuition_text": "US $23,160–US $27,590 / yr"
+ },
+ {
+  "name": "University of La Verne",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50-$75",
+  "programs": 70,
+  "tuition_text": "US $9,420–US $45,850 / yr"
+ },
+ {
+  "name": "University of Louisville (UofL)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 150,
+  "tuition_text": "US $15,534–US $29,960 / yr"
+ },
+ {
+  "name": "University of Massachusetts Boston",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 66,
+  "tuition_text": "US $25,020–US $37,000 / yr"
+ },
+ {
+  "name": "University of Massachusetts Dartmouth",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$60",
+  "programs": 112,
+  "tuition_text": "US $22,406–US $31,750 / yr"
+ },
+ {
+  "name": "University of Massachusetts Lowell",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50-$75",
+  "programs": 172,
+  "tuition_text": "US $28,398–US $36,610 / yr"
+ },
+ {
+  "name": "University of Minnesota Duluth",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$50",
+  "programs": 128,
+  "tuition_text": "US $12,042–US $21,908 / yr"
+ },
+ {
+  "name": "University of Missouri - Kansas City ALI",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75",
+  "programs": 2,
+  "tuition_text": "US $26,774–US $30,121 / yr"
+ },
+ {
+  "name": "University of Mount Saint Vincent",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 32,
+  "tuition_text": "US $15,576–US $46,934 / yr"
+ },
+ {
+  "name": "University of Nevada (UNLV) - Las Vegas",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$95",
+  "programs": 283,
+  "tuition_text": "US $24,050–US $27,021 / yr"
+ },
+ {
+  "name": "University of Nevada - Reno (UNR)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 139,
+  "tuition_text": "US $20,189–US $27,092 / yr"
+ },
+ {
+  "name": "University of New Haven",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$50",
+  "programs": 156,
+  "tuition_text": "US $15,825–US $49,340 / yr"
+ },
+ {
+  "name": "University of New Mexico - Albuquerque",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50-$130",
+  "programs": 447,
+  "tuition_text": "US $9,000–US $27,846 / yr"
+ },
+ {
+  "name": "University of North Alabama",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$35",
+  "programs": 51,
+  "tuition_text": "US $6,200–US $23,535 / yr"
+ },
+ {
+  "name": "University of North Florida",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$30",
+  "programs": 236,
+  "tuition_text": "US $16,632–US $18,797 / yr"
+ },
+ {
+  "name": "University of Northern Iowa (UNI)",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50-$75",
+  "programs": 141,
+  "tuition_text": "US $2,650–US $22,618 / yr"
+ },
+ {
+  "name": "University of Oregon (in partnership with Kaplan International)",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 71,
+  "tuition_text": "US $44,598 / yr"
+ },
+ {
+  "name": "University of Pittsburgh English Language Institute",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$150",
+  "programs": 2,
+  "tuition_text": "US $4,090–US $6,370 / yr"
+ },
+ {
+  "name": "University of San Diego - English Language Academy",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 2,
+  "tuition_text": "US $3,175–US $11,900 / yr"
+ },
+ {
+  "name": "University of South Carolina Upstate - Spartanburg",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$100",
+  "programs": 71,
+  "tuition_text": "US $22,710–US $29,760 / yr"
+ },
+ {
+  "name": "University of South Dakota",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$25-$40",
+  "programs": 176,
+  "tuition_text": "US $12,768–US $13,127 / yr"
+ },
+ {
+  "name": "University of Tampa",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$40",
+  "programs": 117,
+  "tuition_text": "US $12,762–US $34,716 / yr"
+ },
+ {
+  "name": "University of Tennessee Knoxville",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$75-$100",
+  "programs": 105,
+  "tuition_text": "US $12,320–US $29,522 / yr"
+ },
+ {
+  "name": "University of Texas at San Antonio",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 112,
+  "tuition_text": "US $22,896–US $29,200 / yr"
+ },
+ {
+  "name": "University of the Incarnate Word",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 123,
+  "tuition_text": "US $16,500–US $39,100 / yr"
+ },
+ {
+  "name": "University of The Potomac - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$100",
+  "programs": 204,
+  "tuition_text": "US $5,280–US $15,012 / yr"
+ },
+ {
+  "name": "University of the Potomac - Falls Church",
+  "country": "United States",
+  "free": false,
+  "fee_text": "Free-$100",
+  "programs": 102,
+  "tuition_text": "US $5,280–US $15,012 / yr"
+ },
+ {
+  "name": "University of the Potomac - Washington",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 102,
+  "tuition_text": "US $5,280–US $15,012 / yr"
+ },
+ {
+  "name": "University of the West",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 28,
+  "tuition_text": "US $4,620–US $20,430 / yr"
+ },
+ {
+  "name": "University of Utah",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 346,
+  "tuition_text": "US $12,540–US $34,420 / yr"
+ },
+ {
+  "name": "University of Vermont - Burlington",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$55",
+  "programs": 98,
+  "tuition_text": "US $42,724 / yr"
+ },
+ {
+  "name": "University of West Florida - Pensacola",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 119,
+  "tuition_text": "US $8,000–US $30,534 / yr"
+ },
+ {
+  "name": "University of Wisconsin (UW) - Stout",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$56",
+  "programs": 55,
+  "tuition_text": "US $19,070–US $30,786 / yr"
+ },
+ {
+  "name": "University of Wisconsin - Superior",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 22,
+  "tuition_text": "US $16,605 / yr"
+ },
+ {
+  "name": "University of Wisconsin Oshkosh",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 101,
+  "tuition_text": "US $33,520–US $35,028 / yr"
+ },
+ {
+  "name": "Utica University",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 61,
+  "tuition_text": "US $10,500–US $25,830 / yr"
+ },
+ {
+  "name": "Virscend University",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$50",
+  "programs": 1,
+  "tuition_text": "US $14,400 / yr"
+ },
+ {
+  "name": "Washington State University - All campuses",
+  "country": "United States",
+  "free": false,
+  "fee_text": "$70-$135",
+  "programs": 468,
+  "tuition_text": "US $14,848–US $31,704 / yr"
+ },
+ {
+  "name": "Western HS",
+  "country": "United States",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "US $40,000 / yr"
+ },
+ {
+  "name": "Abbotsford SD34 - All Campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 33,
+  "tuition_text": "CAD $15,500 / yr"
+ },
+ {
+  "name": "Acadia University",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$40-$125",
+  "programs": 37,
+  "tuition_text": "CAD $16,120–CAD $22,832 / yr"
+ },
+ {
+  "name": "Adler University - Vancouver",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$30",
+  "programs": 9,
+  "tuition_text": "CAD $21,798–CAD $41,174 / yr"
+ },
+ {
+  "name": "Alberta University of the Arts",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$150",
+  "programs": 15,
+  "tuition_text": "CAD $21,083–CAD $28,023 / yr"
+ },
+ {
+  "name": "ALCDSB - All Campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$300",
+  "programs": 20,
+  "tuition_text": "CAD $13,750 / yr"
+ },
+ {
+  "name": "ALCDSB member (413)",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$300",
+  "programs": 4,
+  "tuition_text": "CAD $13,750 / yr"
+ },
+ {
+  "name": "ALCDSB member (419)",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$300",
+  "programs": 4,
+  "tuition_text": "CAD $13,750 / yr"
+ },
+ {
+  "name": "ALCDSB member (421)",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$300",
+  "programs": 4,
+  "tuition_text": "CAD $13,750 / yr"
+ },
+ {
+  "name": "ALCDSB member (424)",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$300",
+  "programs": 4,
+  "tuition_text": "CAD $13,750 / yr"
+ },
+ {
+  "name": "ALCDSB member (427)",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$300",
+  "programs": 4,
+  "tuition_text": "CAD $13,750 / yr"
+ },
+ {
+  "name": "Alexander College - All campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "Free-$200",
+  "programs": 36,
+  "tuition_text": "CAD $1,800–CAD $23,250 / yr"
+ },
+ {
+  "name": "Alexander College - Burnaby",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "Free-$200",
+  "programs": 20,
+  "tuition_text": "CAD $1,800–CAD $19,800 / yr"
+ },
+ {
+  "name": "Alexander College - Vancouver",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 16,
+  "tuition_text": "CAD $6,000–CAD $23,250 / yr"
+ },
+ {
+  "name": "Algoma - All campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$51",
+  "programs": 67,
+  "tuition_text": "CAD $17,000–CAD $24,148 / yr"
+ },
+ {
+  "name": "Algoma - Brampton",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$51",
+  "programs": 18,
+  "tuition_text": null
+ },
+ {
+  "name": "Algoma - Sault Ste. Marie",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$51",
+  "programs": 49,
+  "tuition_text": null
+ },
+ {
+  "name": "Amerigo Education - Fort Erie International Academy",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 8,
+  "tuition_text": "CAD $59,850 / yr"
+ },
+ {
+  "name": "Appleby College",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "Free-$300",
+  "programs": 9,
+  "tuition_text": "CAD $3,520–CAD $96,010 / yr"
+ },
+ {
+  "name": "ASD34 - Abbotsford Senior Secondary",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 10,
+  "tuition_text": "CAD $15,500 / yr"
+ },
+ {
+  "name": "ASD34 - Elementary",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 7,
+  "tuition_text": "CAD $15,500 / yr"
+ },
+ {
+  "name": "ASD34 - Rick Hansen",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 4,
+  "tuition_text": "CAD $15,500 / yr"
+ },
+ {
+  "name": "ASD34 - Robert Bateman",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 4,
+  "tuition_text": "CAD $15,500 / yr"
+ },
+ {
+  "name": "ASD34 - W.J. Mouat",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 4,
+  "tuition_text": "CAD $15,500 / yr"
+ },
+ {
+  "name": "ASD34 - Yale",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 4,
+  "tuition_text": "CAD $15,500 / yr"
+ },
+ {
+  "name": "Assiniboine College - All campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$205",
+  "programs": 38,
+  "tuition_text": "CAD $13,559–CAD $22,420 / yr"
+ },
+ {
+  "name": "Assiniboine College - Brandon",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$205",
+  "programs": 37,
+  "tuition_text": null
+ },
+ {
+  "name": "Assiniboine College - Neepawa",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$205",
+  "programs": 1,
+  "tuition_text": "CAD $17,070 / yr"
+ },
+ {
+  "name": "Atlantic Education International",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$500",
+  "programs": 7,
+  "tuition_text": "CAD $10,000 / yr"
+ },
+ {
+  "name": "Aviron Quebec College Technique",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 17,
+  "tuition_text": "CAD $14,250–CAD $28,500 / yr"
+ },
+ {
+  "name": "Bayswater Language School - All campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "Free-$175",
+  "programs": 39,
+  "tuition_text": null
+ },
+ {
+  "name": "Bayswater Language School - Calgary",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 12,
+  "tuition_text": null
+ },
+ {
+  "name": "Bayswater Language School - Toronto",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 14,
+  "tuition_text": null
+ },
+ {
+  "name": "Bayswater Language School - Vancouver",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "Free-$175",
+  "programs": 13,
+  "tuition_text": null
+ },
+ {
+  "name": "BCIT (All campuses)",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$154",
+  "programs": 208,
+  "tuition_text": "CAD $8,069–CAD $45,072 / yr"
+ },
+ {
+  "name": "Bishop's University",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$65-$75",
+  "programs": 80,
+  "tuition_text": "CAD $14,325–CAD $28,651 / yr"
+ },
+ {
+  "name": "BLI Canada - All campuses",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 41,
+  "tuition_text": null
+ },
+ {
+  "name": "BLI Canada - Montreal",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 29,
+  "tuition_text": null
+ },
+ {
+  "name": "BLI Canada - Quebec City",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 12,
+  "tuition_text": null
+ },
+ {
+  "name": "Blyth Academy - All Campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$250",
+  "programs": 122,
+  "tuition_text": "CAD $26,230–CAD $49,537 / yr"
+ },
+ {
+  "name": "Blyth Academy - Burlington",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$250",
+  "programs": 43,
+  "tuition_text": null
+ },
+ {
+  "name": "Blyth Academy - Downsview",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$250",
+  "programs": 36,
+  "tuition_text": null
+ },
+ {
+  "name": "Blyth Academy - Etobicoke",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$250",
+  "programs": 4,
+  "tuition_text": null
+ },
+ {
+  "name": "Blyth Academy - Lawrence Park",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$250",
+  "programs": 6,
+  "tuition_text": null
+ },
+ {
+  "name": "Blyth Academy - Mississauga",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$250",
+  "programs": 4,
+  "tuition_text": null
+ },
+ {
+  "name": "Blyth Academy - Ottawa",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$250",
+  "programs": 6,
+  "tuition_text": null
+ },
+ {
+  "name": "Blyth Academy - Whitby",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$250",
+  "programs": 23,
+  "tuition_text": null
+ },
+ {
+  "name": "Bow Valley College",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$154",
+  "programs": 42,
+  "tuition_text": "CAD $12,957–CAD $33,185 / yr"
+ },
+ {
+  "name": "Braemar College",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 16,
+  "tuition_text": "CAD $4,150–CAD $36,000 / yr"
+ },
+ {
+  "name": "Brandon University",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$140-$300",
+  "programs": 97,
+  "tuition_text": "CAD $3,850–CAD $17,538 / yr"
+ },
+ {
+  "name": "Briercrest (All campuses)",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100-$250",
+  "programs": 31,
+  "tuition_text": "CAD $9,030–CAD $19,263 / yr"
+ },
+ {
+  "name": "Briercrest Christian Academy",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$150",
+  "programs": 4,
+  "tuition_text": "CAD $19,263 / yr"
+ },
+ {
+  "name": "Briercrest College and Seminary",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100-$250",
+  "programs": 27,
+  "tuition_text": "CAD $9,030–CAD $18,900 / yr"
+ },
+ {
+  "name": "British Columbia Institute of Technology - Aerospace Technology Campus",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$154",
+  "programs": 6,
+  "tuition_text": "CAD $18,753–CAD $39,108 / yr"
+ },
+ {
+  "name": "British Columbia Institute of Technology - Annacis Island (BCIT)",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$154",
+  "programs": 2,
+  "tuition_text": "CAD $17,014–CAD $25,061 / yr"
+ },
+ {
+  "name": "British Columbia Institute of Technology - Burnaby (BCIT)",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$154",
+  "programs": 132,
+  "tuition_text": "CAD $8,100–CAD $45,072 / yr"
+ },
+ {
+  "name": "British Columbia Institute of Technology - Downtown (BCIT)",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$154",
+  "programs": 68,
+  "tuition_text": "CAD $8,069–CAD $38,352 / yr"
+ },
+ {
+  "name": "Brock University",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$113-$275",
+  "programs": 155,
+  "tuition_text": "CAD $2,150–CAD $46,305 / yr"
+ },
+ {
+  "name": "Bronte College",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$300",
+  "programs": 9,
+  "tuition_text": "CAD $3,700–CAD $21,760 / yr"
+ },
+ {
+  "name": "Brookmere Secondary",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 3,
+  "tuition_text": "CAD $12,800 / yr"
+ },
+ {
+  "name": "Burnaby School District 41",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$256",
+  "programs": 13,
+  "tuition_text": "CAD $17,375 / yr"
+ },
+ {
+  "name": "Calgary Board of Education",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$250",
+  "programs": 13,
+  "tuition_text": "CAD $13,500 / yr"
+ },
+ {
+  "name": "Calgary Catholic School District",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$450",
+  "programs": 13,
+  "tuition_text": "CAD $13,000 / yr"
+ },
+ {
+  "name": "Cambrian College",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$95",
+  "programs": 65,
+  "tuition_text": "CAD $10,296–CAD $23,792 / yr"
+ },
+ {
+  "name": "Cambrian College - All Campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$95",
+  "programs": 65,
+  "tuition_text": "CAD $10,296–CAD $23,792 / yr"
+ },
+ {
+  "name": "Canada Star Secondary School",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$250",
+  "programs": 5,
+  "tuition_text": "CAD $22,000 / yr"
+ },
+ {
+  "name": "Canadian College",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$155-$350",
+  "programs": 13,
+  "tuition_text": "CAD $8,700–CAD $16,800 / yr"
+ },
+ {
+  "name": "Canadian College for Higher Studies",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$215",
+  "programs": 17,
+  "tuition_text": "CAD $8,850–CAD $16,995 / yr"
+ },
+ {
+  "name": "Canadian College of Naturopathic Medicine - Toronto",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$115",
+  "programs": 2,
+  "tuition_text": "CAD $25,800–CAD $38,148 / yr"
+ },
+ {
+  "name": "Canadore College - All campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 89,
+  "tuition_text": "CAD $15,547–CAD $31,096 / yr"
+ },
+ {
+  "name": "Canadore College - Aviation",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 6,
+  "tuition_text": "CAD $18,497–CAD $19,052 / yr"
+ },
+ {
+  "name": "Canadore College - College Drive",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 45,
+  "tuition_text": "CAD $15,547–CAD $31,095 / yr"
+ },
+ {
+  "name": "Canadore College - Commerce Court",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 34,
+  "tuition_text": "CAD $15,547–CAD $31,096 / yr"
+ },
+ {
+  "name": "Canadore College - West Parry Sound",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 4,
+  "tuition_text": "CAD $15,547–CAD $19,883 / yr"
+ },
+ {
+  "name": "Cape Breton University",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$80-$100",
+  "programs": 66,
+  "tuition_text": "CAD $21,495–CAD $28,279 / yr"
+ },
+ {
+  "name": "Capilano University - All campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$135",
+  "programs": 40,
+  "tuition_text": "CAD $10,864–CAD $34,463 / yr"
+ },
+ {
+  "name": "Capilano University - North Vancouver",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$135",
+  "programs": 33,
+  "tuition_text": "CAD $10,864–CAD $34,463 / yr"
+ },
+ {
+  "name": "Capilano University - Squamish",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$135",
+  "programs": 7,
+  "tuition_text": "CAD $21,727–CAD $23,538 / yr"
+ },
+ {
+  "name": "Carleton University",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$103-$174",
+  "programs": 368,
+  "tuition_text": "CAD $14,761–CAD $55,000 / yr"
+ },
+ {
+  "name": "Cegep de la Gaspesie et des Iles",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 12,
+  "tuition_text": "CAD $13,001–CAD $16,503 / yr"
+ },
+ {
+  "name": "Centennial College - All campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "Free-$125",
+  "programs": 172,
+  "tuition_text": "CAD $14,762–CAD $86,350 / yr"
+ },
+ {
+  "name": "Centennial College - Ashtonbee",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$125",
+  "programs": 16,
+  "tuition_text": "CAD $14,762–CAD $18,254 / yr"
+ },
+ {
+  "name": "Centennial College - Downsview",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$125",
+  "programs": 7,
+  "tuition_text": "CAD $14,988–CAD $86,350 / yr"
+ },
+ {
+  "name": "Centennial College - Morningside",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$125",
+  "programs": 27,
+  "tuition_text": "CAD $16,242–CAD $27,381 / yr"
+ },
+ {
+  "name": "Centennial College - Progress",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "Free-$125",
+  "programs": 94,
+  "tuition_text": "CAD $15,245–CAD $27,381 / yr"
+ },
+ {
+  "name": "Centennial College - Story Arts Centre",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$125",
+  "programs": 27,
+  "tuition_text": "CAD $16,242–CAD $25,722 / yr"
+ },
+ {
+  "name": "Centennial College- Whitby",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$125",
+  "programs": 1,
+  "tuition_text": "CAD $17,148 / yr"
+ },
+ {
+  "name": "College Avalon - All campuses",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 6,
+  "tuition_text": "CAD $11,450–CAD $17,300 / yr"
+ },
+ {
+  "name": "College Avalon - Montreal",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 5,
+  "tuition_text": "CAD $11,450–CAD $17,300 / yr"
+ },
+ {
+  "name": "College Avalon - Quebec City",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": "CAD $13,040 / yr"
+ },
+ {
+  "name": "College of New Caledonia",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$125",
+  "programs": 5,
+  "tuition_text": "CAD $14,331–CAD $19,713 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - All campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 188,
+  "tuition_text": "CAD $8,924–CAD $17,388 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Bay St. George",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 13,
+  "tuition_text": "CAD $9,162–CAD $17,388 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Bonavista",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 3,
+  "tuition_text": "CAD $9,370–CAD $10,622 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Burin",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 18,
+  "tuition_text": "CAD $9,162–CAD $17,388 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Carbonear",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 18,
+  "tuition_text": "CAD $9,162–CAD $17,388 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Clarenville",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 5,
+  "tuition_text": "CAD $9,162–CAD $17,388 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Corner Brook",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 28,
+  "tuition_text": "CAD $9,162–CAD $13,912 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Gander",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 19,
+  "tuition_text": "CAD $9,162–CAD $17,388 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Grand Falls - Windsor",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 9,
+  "tuition_text": "CAD $8,924–CAD $17,388 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Happy Valley-Goose Bay",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 9,
+  "tuition_text": "CAD $9,162–CAD $17,388 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Labrador West",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 5,
+  "tuition_text": "CAD $9,162–CAD $11,561 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Placentia",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 5,
+  "tuition_text": "CAD $9,370–CAD $11,561 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Port aux Basques",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 4,
+  "tuition_text": "CAD $9,370–CAD $11,561 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Prince Philip Drive",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 31,
+  "tuition_text": "CAD $9,162–CAD $13,211 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Ridge Road",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 13,
+  "tuition_text": "CAD $8,924–CAD $11,714 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - Seal Cove",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 4,
+  "tuition_text": "CAD $9,162–CAD $11,561 / yr"
+ },
+ {
+  "name": "College of the North Atlantic (CNA) - St. Anthony",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 4,
+  "tuition_text": "CAD $9,370–CAD $17,388 / yr"
+ },
+ {
+  "name": "College of the Rockies",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 22,
+  "tuition_text": "CAD $15,455–CAD $19,608 / yr"
+ },
+ {
+  "name": "College of the Rockies - All campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 24,
+  "tuition_text": "CAD $12,971–CAD $19,608 / yr"
+ },
+ {
+  "name": "College of the Rockies - Golden Campus",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 2,
+  "tuition_text": "CAD $12,971 / yr"
+ },
+ {
+  "name": "College St-Michel",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 5,
+  "tuition_text": "CAD $13,500 / yr"
+ },
+ {
+  "name": "Collège Veritas",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 2,
+  "tuition_text": "CAD $14,250–CAD $28,500 / yr"
+ },
+ {
+  "name": "Columbia Academy",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$300",
+  "programs": 5,
+  "tuition_text": "CAD $22,500 / yr"
+ },
+ {
+  "name": "Columbia College",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 24,
+  "tuition_text": "CAD $12,200–CAD $26,840 / yr"
+ },
+ {
+  "name": "Concordia University of Edmonton",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 46,
+  "tuition_text": "CAD $14,910–CAD $49,173 / yr"
+ },
+ {
+  "name": "Conestoga College - All Campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 229,
+  "tuition_text": "CAD $11,000–CAD $23,766 / yr"
+ },
+ {
+  "name": "Conestoga College - Brantford",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 25,
+  "tuition_text": "CAD $14,588–CAD $21,882 / yr"
+ },
+ {
+  "name": "Conestoga College - Cambridge - Fountain Street",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 25,
+  "tuition_text": "CAD $14,588–CAD $15,961 / yr"
+ },
+ {
+  "name": "Conestoga College - Cambridge - Reuter Drive",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 17,
+  "tuition_text": "CAD $14,588–CAD $16,809 / yr"
+ },
+ {
+  "name": "Conestoga College - Doon",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 89,
+  "tuition_text": "CAD $11,000–CAD $23,766 / yr"
+ },
+ {
+  "name": "Conestoga College - Guelph",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 20,
+  "tuition_text": "CAD $14,588–CAD $23,766 / yr"
+ },
+ {
+  "name": "Conestoga College - Milton - Parkhill Drive",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 12,
+  "tuition_text": "CAD $14,588–CAD $15,844 / yr"
+ },
+ {
+  "name": "Conestoga College - Milton - Steeles Avenue",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 5,
+  "tuition_text": "CAD $14,588–CAD $15,844 / yr"
+ },
+ {
+  "name": "Conestoga College - Stratford",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 5,
+  "tuition_text": "CAD $14,588 / yr"
+ },
+ {
+  "name": "Conestoga College - Waterloo",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 31,
+  "tuition_text": "CAD $14,588–CAD $23,766 / yr"
+ },
+ {
+  "name": "Confederation College - Thunder Bay",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$125",
+  "programs": 31,
+  "tuition_text": "CAD $6,238–CAD $26,642 / yr"
+ },
+ {
+  "name": "Coquitlam College",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 3,
+  "tuition_text": "CAD $10,080–CAD $14,640 / yr"
+ },
+ {
+  "name": "Coquitlam School District 43 (CSD43)",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$300",
+  "programs": 13,
+  "tuition_text": "CAD $17,500 / yr"
+ },
+ {
+  "name": "Crandall University",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 14,
+  "tuition_text": "CAD $18,075–CAD $26,880 / yr"
+ },
+ {
+  "name": "Cégep Gérald Godin",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$30",
+  "programs": 2,
+  "tuition_text": "CAD $14,000 / yr"
+ },
+ {
+  "name": "Delta School District 37 (DSD37) - Elementary and High Schools",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 11,
+  "tuition_text": "CAD $16,900 / yr"
+ },
+ {
+  "name": "Douglas College - All campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 145,
+  "tuition_text": "CAD $15,588–CAD $21,500 / yr"
+ },
+ {
+  "name": "Douglas College - Coquitlam",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 47,
+  "tuition_text": "CAD $20,472–CAD $21,500 / yr"
+ },
+ {
+  "name": "Douglas College - New Westminster",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 98,
+  "tuition_text": "CAD $15,588–CAD $20,472 / yr"
+ },
+ {
+  "name": "Ecole nationale d'aerotechnique, affiliated with Cegep Edouard-Montpetit",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$30",
+  "programs": 1,
+  "tuition_text": "CAD $28,800 / yr"
+ },
+ {
+  "name": "Edmonton Catholic Schools (ECSD) - Elementary & High Schools",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$308",
+  "programs": 31,
+  "tuition_text": "CAD $12,750 / yr"
+ },
+ {
+  "name": "Edmonton Public Schools District 7 (EPSB7)",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$250",
+  "programs": 11,
+  "tuition_text": "CAD $13,000 / yr"
+ },
+ {
+  "name": "EduGlobal College",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$200",
+  "programs": 5,
+  "tuition_text": "CAD $4,200–CAD $19,980 / yr"
+ },
+ {
+  "name": "Fairleigh Dickinson University",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 19,
+  "tuition_text": "US $17,175–US $22,920 / yr"
+ },
+ {
+  "name": "Fanshawe College - Airport",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 6,
+  "tuition_text": "CAD $16,128–CAD $19,788 / yr"
+ },
+ {
+  "name": "Fanshawe College - All campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 170,
+  "tuition_text": "CAD $12,212–CAD $33,870 / yr"
+ },
+ {
+  "name": "Fanshawe College - Downtown",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 14,
+  "tuition_text": "CAD $15,784–CAD $16,936 / yr"
+ },
+ {
+  "name": "Fanshawe College - London",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 118,
+  "tuition_text": "CAD $12,212–CAD $33,870 / yr"
+ },
+ {
+  "name": "Fanshawe College - Simcoe",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 7,
+  "tuition_text": "CAD $14,904–CAD $17,885 / yr"
+ },
+ {
+  "name": "Fanshawe College - St. Thomas",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 13,
+  "tuition_text": "CAD $16,128–CAD $32,253 / yr"
+ },
+ {
+  "name": "Fanshawe College - Woodstock",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 12,
+  "tuition_text": "CAD $16,128–CAD $31,940 / yr"
+ },
+ {
+  "name": "Fieldstone Day School",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$250",
+  "programs": 7,
+  "tuition_text": "CAD $25,140–CAD $27,150 / yr"
+ },
+ {
+  "name": "Fleming College",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 37,
+  "tuition_text": "CAD $11,249–CAD $28,709 / yr"
+ },
+ {
+  "name": "Fleming College - All campuses",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 46,
+  "tuition_text": "CAD $11,249–CAD $28,709 / yr"
+ },
+ {
+  "name": "Fleming College - Frost",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$100",
+  "programs": 9,
+  "tuition_text": "CAD $15,255–CAD $19,139 / yr"
+ },
+ {
+  "name": "Fraser International College (FIC)",
+  "country": "Canada",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 48,
+  "tuition_text": "CAD $35,847–CAD $46,146 / yr"
+ },
+ {
+  "name": "Fraser Valley India (FVI)",
+  "country": "Canada",
+  "free": false,
+  "fee_text": "$145",
+  "programs": 3,
+  "tuition_text": "CAD $9,570 / yr"
+ },
+ {
+  "name": "Aberystwyth University",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 306,
+  "tuition_text": "£13,900–£23,820 / yr"
+ },
+ {
+  "name": "BCUIC (Birmingham City University International College)",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 153,
+  "tuition_text": null
+ },
+ {
+  "name": "Birkbeck, University of London ONCAMPUS London Centre",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 78,
+  "tuition_text": null
+ },
+ {
+  "name": "Birmingham City University",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 248,
+  "tuition_text": null
+ },
+ {
+  "name": "Bournemouth Lansdowne",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 73,
+  "tuition_text": null
+ },
+ {
+  "name": "Bournemouth Talbot",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 182,
+  "tuition_text": null
+ },
+ {
+  "name": "Bournemouth University group",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 255,
+  "tuition_text": null
+ },
+ {
+  "name": "BPP Birmingham",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 9,
+  "tuition_text": null
+ },
+ {
+  "name": "BPP London",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 31,
+  "tuition_text": null
+ },
+ {
+  "name": "BPP Manchester",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 20,
+  "tuition_text": null
+ },
+ {
+  "name": "BPP University group",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 60,
+  "tuition_text": null
+ },
+ {
+  "name": "Brentwood",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 6,
+  "tuition_text": null
+ },
+ {
+  "name": "Brunel Pathway",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 212,
+  "tuition_text": null
+ },
+ {
+  "name": "BUIC (Bournemouth University International College)",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 2812,
+  "tuition_text": null
+ },
+ {
+  "name": "Canterbury Christ Church University",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 202,
+  "tuition_text": null
+ },
+ {
+  "name": "Cardiff & Vale - City Centre",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 97,
+  "tuition_text": "£12,000–£13,250 / yr"
+ },
+ {
+  "name": "Cardiff & Vale - Eastern Community",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": "£12,500 / yr"
+ },
+ {
+  "name": "Cardiff & Vale - ICAT",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "£15,400 / yr"
+ },
+ {
+  "name": "Cardiff & Vale - Intl Sports",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 7,
+  "tuition_text": "£7,560–£12,000 / yr"
+ },
+ {
+  "name": "Cardiff & Vale - Sophia Gardens",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 2,
+  "tuition_text": null
+ },
+ {
+  "name": "Cardiff and Vale College - Barry",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 11,
+  "tuition_text": null
+ },
+ {
+  "name": "Cardiff and Vale College group",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 124,
+  "tuition_text": null
+ },
+ {
+  "name": "Cardiff Cathays Park",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 416,
+  "tuition_text": null
+ },
+ {
+  "name": "Cardiff Heath Park",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 42,
+  "tuition_text": null
+ },
+ {
+  "name": "Cardiff Intl Study Centre",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 364,
+  "tuition_text": "£18,250–£27,388 / yr"
+ },
+ {
+  "name": "Cardiff Met All campuses",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 212,
+  "tuition_text": "£16,000–£19,500 / yr"
+ },
+ {
+  "name": "Cardiff Met Cyncoed",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 42,
+  "tuition_text": null
+ },
+ {
+  "name": "Cardiff Met Llandaff",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 170,
+  "tuition_text": null
+ },
+ {
+  "name": "Cardiff University All campuses",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 458,
+  "tuition_text": "£9,790–£46,950 / yr"
+ },
+ {
+  "name": "Cheshire Chester",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": null
+ },
+ {
+  "name": "Cheshire College All campuses",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 45,
+  "tuition_text": "£9,950–£14,250 / yr"
+ },
+ {
+  "name": "Cheshire Crewe",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 38,
+  "tuition_text": null
+ },
+ {
+  "name": "Cheshire Ellesmere Port",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 6,
+  "tuition_text": null
+ },
+ {
+  "name": "Coventry All campuses",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 488,
+  "tuition_text": "£15,500–£21,300 / yr"
+ },
+ {
+  "name": "Coventry London",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 44,
+  "tuition_text": null
+ },
+ {
+  "name": "Coventry University",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 375,
+  "tuition_text": null
+ },
+ {
+  "name": "CU Coventry",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 26,
+  "tuition_text": null
+ },
+ {
+  "name": "CU London Dagenham",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 25,
+  "tuition_text": null
+ },
+ {
+  "name": "CU Scarborough",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 18,
+  "tuition_text": "£15,500 / yr"
+ },
+ {
+  "name": "De Montfort",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 226,
+  "tuition_text": "£7,800–£25,700 / yr"
+ },
+ {
+  "name": "Durham ISC",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 340,
+  "tuition_text": "£21,250–£28,500 / yr"
+ },
+ {
+  "name": "Edinburgh College All",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 36,
+  "tuition_text": "£8,216–£8,736 / yr"
+ },
+ {
+  "name": "Edinburgh College member (2020)",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 18,
+  "tuition_text": null
+ },
+ {
+  "name": "Edinburgh College member (2021)",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 5,
+  "tuition_text": null
+ },
+ {
+  "name": "Edinburgh College member (2022)",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 7,
+  "tuition_text": null
+ },
+ {
+  "name": "Edinburgh College member (2023)",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 6,
+  "tuition_text": null
+ },
+ {
+  "name": "Edinburgh Napier All",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 118,
+  "tuition_text": null
+ },
+ {
+  "name": "Edinburgh Napier Intl College",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 76,
+  "tuition_text": "£9,445–£17,955 / yr"
+ },
+ {
+  "name": "Futureworks",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 9,
+  "tuition_text": "£17,000 / yr"
+ },
+ {
+  "name": "GCU Glasgow",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 194,
+  "tuition_text": null
+ },
+ {
+  "name": "GCU London",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 32,
+  "tuition_text": null
+ },
+ {
+  "name": "Glasgow Caledonian All",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 226,
+  "tuition_text": "£8,100–£16,200 / yr"
+ },
+ {
+  "name": "Gower College Swansea",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 86,
+  "tuition_text": "£18,500–£19,000 / yr"
+ },
+ {
+  "name": "Health Sciences University",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": "£15,000 / yr"
+ },
+ {
+  "name": "Heriot-Watt All",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 166,
+  "tuition_text": null
+ },
+ {
+  "name": "Heriot-Watt Borders",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 12,
+  "tuition_text": null
+ },
+ {
+  "name": "Heriot-Watt Edinburgh",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 151,
+  "tuition_text": null
+ },
+ {
+  "name": "Heriot-Watt Orkney",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": null
+ },
+ {
+  "name": "Hult All campuses",
+  "country": "United Kingdom",
+  "free": false,
+  "fee_text": "£95",
+  "programs": 8,
+  "tuition_text": "£32,950–£56,900 / yr"
+ },
+ {
+  "name": "Hult London Graduate",
+  "country": "United Kingdom",
+  "free": false,
+  "fee_text": "£95",
+  "programs": 3,
+  "tuition_text": null
+ },
+ {
+  "name": "Hult London Undergraduate",
+  "country": "United Kingdom",
+  "free": false,
+  "fee_text": "£95",
+  "programs": 5,
+  "tuition_text": null
+ },
+ {
+  "name": "International College Dundee",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 708,
+  "tuition_text": "£11,195–£26,695 / yr"
+ },
+ {
+  "name": "International College Portsmouth (ICP)",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 167,
+  "tuition_text": "£4,950–£19,800 / yr"
+ },
+ {
+  "name": "Intl College at Robert Gordon",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 78,
+  "tuition_text": "£8,150–£16,350 / yr"
+ },
+ {
+  "name": "Kaplan International College London (Kaplan International) - All campuses",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4768,
+  "tuition_text": "£11,760–£33,580 / yr"
+ },
+ {
+  "name": "Kaplan International College London - ASU London",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 44,
+  "tuition_text": "£22,760–£32,820 / yr"
+ },
+ {
+  "name": "Kaplan International College London: City, University of London",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 503,
+  "tuition_text": "£17,420–£33,580 / yr"
+ },
+ {
+  "name": "Kaplan International College London: Cranfield University",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 230,
+  "tuition_text": "£23,310–£33,580 / yr"
+ },
+ {
+  "name": "Kaplan International College London: Queen Mary, University of London",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 642,
+  "tuition_text": "£18,290–£33,240 / yr"
+ },
+ {
+  "name": "Kaplan International College London: University of Birmingham",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 916,
+  "tuition_text": "£17,420–£33,240 / yr"
+ },
+ {
+  "name": "Napier Craiglockhart",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 55,
+  "tuition_text": null
+ },
+ {
+  "name": "Napier Merchiston",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 19,
+  "tuition_text": null
+ },
+ {
+  "name": "Napier Sighthill",
+  "country": "United Kingdom",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 44,
+  "tuition_text": null
+ },
+ {
+  "name": "Academy of Information Technology (AIT) - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 22,
+  "tuition_text": null
+ },
+ {
+  "name": "Academy of Information Technology (AIT) - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 11,
+  "tuition_text": null
+ },
+ {
+  "name": "Academy of Information Technology (AIT) - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 11,
+  "tuition_text": null
+ },
+ {
+  "name": "ACAP (Navitas) - Adelaide",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": null
+ },
+ {
+  "name": "ACAP (Navitas) - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 28,
+  "tuition_text": null
+ },
+ {
+  "name": "ACAP (Navitas) - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 11,
+  "tuition_text": null
+ },
+ {
+  "name": "ACAP (Navitas) - Perth",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": null
+ },
+ {
+  "name": "ACAP (Navitas) - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 13,
+  "tuition_text": null
+ },
+ {
+  "name": "Acknowledge Creativity - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 5,
+  "tuition_text": null
+ },
+ {
+  "name": "Acknowledge Creativity - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 2,
+  "tuition_text": null
+ },
+ {
+  "name": "Acknowledge Creativity - Perth",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 2,
+  "tuition_text": null
+ },
+ {
+  "name": "Acknowledge Creativity - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": null
+ },
+ {
+  "name": "Blue Mountains International Hotel Management School (BMIHMS) - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 5,
+  "tuition_text": null
+ },
+ {
+  "name": "Blue Mountains International Hotel Management School (BMIHMS) - Leura",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": null
+ },
+ {
+  "name": "Blue Mountains International Hotel Management School (BMIHMS) - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": null
+ },
+ {
+  "name": "Blue Mountains International Hotel Management School (BMIHMS) - Surry Hills",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": null
+ },
+ {
+  "name": "Browns English Language School - All campuses",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$270 AUD",
+  "programs": 16,
+  "tuition_text": null
+ },
+ {
+  "name": "Browns English Language School - Brisbane",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$270 AUD",
+  "programs": 9,
+  "tuition_text": null
+ },
+ {
+  "name": "Browns English Language School - Melbourne",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$270 AUD",
+  "programs": 7,
+  "tuition_text": null
+ },
+ {
+  "name": "Centre for English Language in the University of South Australia (CELUSA)",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": null
+ },
+ {
+  "name": "Charles Sturt University (Navitas) - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 17,
+  "tuition_text": null
+ },
+ {
+  "name": "Charles Sturt University - Albury-Wodonga",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": null
+ },
+ {
+  "name": "Charles Sturt University - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 23,
+  "tuition_text": null
+ },
+ {
+  "name": "Charles Sturt University - Bathurst",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": null
+ },
+ {
+  "name": "Charles Sturt University - Dubbo",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": null
+ },
+ {
+  "name": "Charles Sturt University - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 8,
+  "tuition_text": "AUD $30,880–AUD $34,992 / yr"
+ },
+ {
+  "name": "Charles Sturt University - Orange",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 2,
+  "tuition_text": null
+ },
+ {
+  "name": "Charles Sturt University - Port Macquarie",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 6,
+  "tuition_text": null
+ },
+ {
+  "name": "Charles Sturt University - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 9,
+  "tuition_text": null
+ },
+ {
+  "name": "Charles Sturt University - Wagga Wagga",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 10,
+  "tuition_text": null
+ },
+ {
+  "name": "Coder Academy - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 2,
+  "tuition_text": "AUD $20,970 / yr"
+ },
+ {
+  "name": "Coder Academy - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": "AUD $20,970 / yr"
+ },
+ {
+  "name": "Coder Academy - North Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": "AUD $20,970 / yr"
+ },
+ {
+  "name": "Collarts - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 82,
+  "tuition_text": "AUD $24,880–AUD $37,320 / yr"
+ },
+ {
+  "name": "Curtin College",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 28,
+  "tuition_text": "AUD $27,000–AUD $51,362 / yr"
+ },
+ {
+  "name": "Danford Higher Education",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 5,
+  "tuition_text": "AUD $19,600–AUD $22,000 / yr"
+ },
+ {
+  "name": "Deakin - Geelong Waterfront",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 40,
+  "tuition_text": null
+ },
+ {
+  "name": "Deakin - Geelong Waurn Ponds",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 67,
+  "tuition_text": null
+ },
+ {
+  "name": "Deakin - Melbourne Burwood",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 146,
+  "tuition_text": null
+ },
+ {
+  "name": "Deakin - Warrnambool",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 10,
+  "tuition_text": null
+ },
+ {
+  "name": "Deakin College",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 133,
+  "tuition_text": null
+ },
+ {
+  "name": "Deakin University - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 263,
+  "tuition_text": null
+ },
+ {
+  "name": "ECA College - Brisbane",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 16,
+  "tuition_text": "AUD $5,400–AUD $20,000 / yr"
+ },
+ {
+  "name": "ECA College - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 16,
+  "tuition_text": "AUD $5,400–AUD $20,000 / yr"
+ },
+ {
+  "name": "ECA College - Parramatta",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 7,
+  "tuition_text": "AUD $10,000–AUD $20,000 / yr"
+ },
+ {
+  "name": "ECA College - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 9,
+  "tuition_text": "AUD $5,400–AUD $10,000 / yr"
+ },
+ {
+  "name": "ECA College of Health Sciences - All campuses",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "Free / $200 AUD",
+  "programs": 4,
+  "tuition_text": null
+ },
+ {
+  "name": "ECA College of Health Sciences - Brisbane",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "Free / $200 AUD",
+  "programs": 2,
+  "tuition_text": null
+ },
+ {
+  "name": "ECA College of Health Sciences - Sydney",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "Free / $200 AUD",
+  "programs": 2,
+  "tuition_text": null
+ },
+ {
+  "name": "Edith Cowan College - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 87,
+  "tuition_text": null
+ },
+ {
+  "name": "Edith Cowan College - Joondalup",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 86,
+  "tuition_text": null
+ },
+ {
+  "name": "Edith Cowan College - Mount Lawley",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": "AUD $34,900 / yr"
+ },
+ {
+  "name": "Education Center of Australia (ECA) - All Campuses",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "Free / $200 AUD",
+  "programs": 135,
+  "tuition_text": "AUD $5,400–AUD $40,800 / yr"
+ },
+ {
+  "name": "Education Center of Australia (ECA) - Asia Pacific International College (APIC) - Brisbane",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 11,
+  "tuition_text": "AUD $16,400–AUD $32,800 / yr"
+ },
+ {
+  "name": "Education Center of Australia (ECA) - Asia Pacific International College (APIC) - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 12,
+  "tuition_text": "AUD $16,400–AUD $32,800 / yr"
+ },
+ {
+  "name": "Education Center of Australia (ECA) - Asia Pacific International College (APIC) - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 12,
+  "tuition_text": "AUD $16,400–AUD $32,800 / yr"
+ },
+ {
+  "name": "EIT - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 18,
+  "tuition_text": "AUD $23,500–AUD $33,605 / yr"
+ },
+ {
+  "name": "EIT - Brisbane",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 6,
+  "tuition_text": "AUD $28,440–AUD $33,605 / yr"
+ },
+ {
+  "name": "EIT - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "AUD $23,500 / yr"
+ },
+ {
+  "name": "EIT - Perth",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 8,
+  "tuition_text": "AUD $23,500 / yr"
+ },
+ {
+  "name": "ELSIS - Brisbane",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$200 AUD",
+  "programs": 4,
+  "tuition_text": "AUD $9,120–AUD $12,160 / yr"
+ },
+ {
+  "name": "ELSIS - Melbourne",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$200 AUD",
+  "programs": 4,
+  "tuition_text": "AUD $9,120–AUD $12,160 / yr"
+ },
+ {
+  "name": "ELSIS - Sydney",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$200 AUD",
+  "programs": 4,
+  "tuition_text": "AUD $9,120–AUD $12,160 / yr"
+ },
+ {
+  "name": "English Language Schools (ELSIS) - Parramatta",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$200 AUD",
+  "programs": 4,
+  "tuition_text": "AUD $9,120–AUD $12,160 / yr"
+ },
+ {
+  "name": "ETEA - Adelaide",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$250 AUD",
+  "programs": 30,
+  "tuition_text": null
+ },
+ {
+  "name": "ETEA - All campuses",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$250 AUD",
+  "programs": 209,
+  "tuition_text": null
+ },
+ {
+  "name": "ETEA - Bankstown",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$250 AUD",
+  "programs": 36,
+  "tuition_text": null
+ },
+ {
+  "name": "ETEA - Canning Vale",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$250 AUD",
+  "programs": 35,
+  "tuition_text": null
+ },
+ {
+  "name": "ETEA - Geelong",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$250 AUD",
+  "programs": 36,
+  "tuition_text": null
+ },
+ {
+  "name": "ETEA - Melbourne",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$250 AUD",
+  "programs": 36,
+  "tuition_text": null
+ },
+ {
+  "name": "ETEA - Mildura",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$250 AUD",
+  "programs": 36,
+  "tuition_text": null
+ },
+ {
+  "name": "Eynesbury College (Navitas) - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 143,
+  "tuition_text": "AUD $12,800–AUD $36,600 / yr"
+ },
+ {
+  "name": "Eynesbury College (Navitas) - City Campus - East",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 11,
+  "tuition_text": "AUD $23,440 / yr"
+ },
+ {
+  "name": "Eynesbury College (Navitas) - Coglin Street",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 132,
+  "tuition_text": null
+ },
+ {
+  "name": "Eynesbury College Academy of English (ECAE)",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 2,
+  "tuition_text": "AUD $8,000–AUD $12,000 / yr"
+ },
+ {
+  "name": "Federation University - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 81,
+  "tuition_text": null
+ },
+ {
+  "name": "Federation University - Berwick",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 21,
+  "tuition_text": null
+ },
+ {
+  "name": "Federation University - Gippsland",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 16,
+  "tuition_text": null
+ },
+ {
+  "name": "Federation University - Melbourne City",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 9,
+  "tuition_text": null
+ },
+ {
+  "name": "Federation University - Mount Helen / Ballarat",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 35,
+  "tuition_text": null
+ },
+ {
+  "name": "Front Cooking School - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 13,
+  "tuition_text": null
+ },
+ {
+  "name": "Front Cooking School - Brisbane",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 6,
+  "tuition_text": null
+ },
+ {
+  "name": "Front Cooking School - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 7,
+  "tuition_text": null
+ },
+ {
+  "name": "GeSS Education - Gold Coast",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 16,
+  "tuition_text": null
+ },
+ {
+  "name": "Griffith College (Navitas) - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 165,
+  "tuition_text": "AUD $15,000–AUD $41,000 / yr"
+ },
+ {
+  "name": "Griffith College (Navitas) - Mount Gravatt",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 86,
+  "tuition_text": null
+ },
+ {
+  "name": "Griffith College (Navitas) - Southport",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 79,
+  "tuition_text": null
+ },
+ {
+  "name": "Griffith University - All campuses",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "Free / $50 AUD",
+  "programs": 2012,
+  "tuition_text": "AUD $14,875–AUD $68,000 / yr"
+ },
+ {
+  "name": "Griffith University - Gold Coast",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "Free / $50 AUD",
+  "programs": 947,
+  "tuition_text": null
+ },
+ {
+  "name": "Griffith University - Logan",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 10,
+  "tuition_text": null
+ },
+ {
+  "name": "Griffith University - Mount Gravatt",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 47,
+  "tuition_text": "AUD $15,000–AUD $37,000 / yr"
+ },
+ {
+  "name": "Griffith University - Nathan",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 916,
+  "tuition_text": "AUD $14,875–AUD $52,500 / yr"
+ },
+ {
+  "name": "Griffith University - South Bank",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 92,
+  "tuition_text": "AUD $30,000–AUD $48,500 / yr"
+ },
+ {
+  "name": "Higher Education Leadership Institute",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 2,
+  "tuition_text": "AUD $18,000 / yr"
+ },
+ {
+  "name": "ICHM",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "AUD $25,600–AUD $32,000 / yr"
+ },
+ {
+  "name": "Imagine Education Australia - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 71,
+  "tuition_text": "AUD $4,000–AUD $24,000 / yr"
+ },
+ {
+  "name": "Imagine Education Australia - Ashmore",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 14,
+  "tuition_text": "AUD $5,000–AUD $13,440 / yr"
+ },
+ {
+  "name": "Imagine Education Australia - Brisbane",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 30,
+  "tuition_text": "AUD $4,000–AUD $15,000 / yr"
+ },
+ {
+  "name": "Imagine Education Australia - Main Campus",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 20,
+  "tuition_text": "AUD $4,000–AUD $14,400 / yr"
+ },
+ {
+  "name": "Imagine Education Australia - Southport Central Campus",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 7,
+  "tuition_text": "AUD $4,920–AUD $24,000 / yr"
+ },
+ {
+  "name": "Institute of Science Management and Technology (ISMT)",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$250-$260 AUD",
+  "programs": 10,
+  "tuition_text": "AUD $6,000–AUD $125,000 / yr"
+ },
+ {
+  "name": "International Sport College of Australia (ISCA)",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": "AUD $24,950 / yr"
+ },
+ {
+  "name": "James Cook University - Brisbane",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 17,
+  "tuition_text": "AUD $32,960–AUD $39,280 / yr"
+ },
+ {
+  "name": "Kaplan Business School - Adelaide",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 52,
+  "tuition_text": "AUD $9,600–AUD $39,280 / yr"
+ },
+ {
+  "name": "Kaplan Business School - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 279,
+  "tuition_text": "AUD $9,600–AUD $39,280 / yr"
+ },
+ {
+  "name": "Kaplan Business School - Brisbane",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 52,
+  "tuition_text": "AUD $9,600–AUD $39,280 / yr"
+ },
+ {
+  "name": "Kaplan Business School - Gold Coast",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 24,
+  "tuition_text": "AUD $9,600–AUD $29,460 / yr"
+ },
+ {
+  "name": "Kaplan Business School - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 52,
+  "tuition_text": "AUD $9,600–AUD $29,460 / yr"
+ },
+ {
+  "name": "Kaplan Business School - Perth",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 47,
+  "tuition_text": "AUD $9,600–AUD $29,460 / yr"
+ },
+ {
+  "name": "Kaplan Business School - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 52,
+  "tuition_text": "AUD $9,600–AUD $39,280 / yr"
+ },
+ {
+  "name": "La Trobe College (LTU) - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 46,
+  "tuition_text": "AUD $15,750–AUD $41,005 / yr"
+ },
+ {
+  "name": "La Trobe University (Navitas) - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 61,
+  "tuition_text": "AUD $15,750–AUD $44,200 / yr"
+ },
+ {
+  "name": "La Trobe University Sydney Campus (LTUSC)",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 15,
+  "tuition_text": "AUD $33,168–AUD $44,200 / yr"
+ },
+ {
+  "name": "Le Cordon Bleu (AUS) - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 21,
+  "tuition_text": "AUD $14,597–AUD $27,275 / yr"
+ },
+ {
+  "name": "Le Cordon Bleu - Adelaide Campus",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": "AUD $14,597–AUD $27,275 / yr"
+ },
+ {
+  "name": "Le Cordon Bleu - Brisbane Campus",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 2,
+  "tuition_text": "AUD $14,597 / yr"
+ },
+ {
+  "name": "Le Cordon Bleu - Melbourne Campus",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 10,
+  "tuition_text": "AUD $14,597–AUD $27,275 / yr"
+ },
+ {
+  "name": "Le Cordon Bleu - Sydney Campus",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 6,
+  "tuition_text": "AUD $14,597–AUD $22,539 / yr"
+ },
+ {
+  "name": "Lead College - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 107,
+  "tuition_text": "AUD $5,333–AUD $13,333 / yr"
+ },
+ {
+  "name": "Lead College - Parramatta",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 49,
+  "tuition_text": "AUD $5,333–AUD $13,333 / yr"
+ },
+ {
+  "name": "Lead College - Perth",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 32,
+  "tuition_text": "AUD $5,333–AUD $13,333 / yr"
+ },
+ {
+  "name": "Lead College - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 26,
+  "tuition_text": "AUD $5,333–AUD $13,333 / yr"
+ },
+ {
+  "name": "Lexis Education - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 118,
+  "tuition_text": "AUD $900–AUD $15,225 / yr"
+ },
+ {
+  "name": "LEXIS Education - Brisbane",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 18,
+  "tuition_text": "AUD $900–AUD $15,225 / yr"
+ },
+ {
+  "name": "LEXIS Education - Byron Bay",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 15,
+  "tuition_text": "AUD $3,450–AUD $15,225 / yr"
+ },
+ {
+  "name": "LEXIS Education - Noosa",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 18,
+  "tuition_text": "AUD $900–AUD $15,225 / yr"
+ },
+ {
+  "name": "LEXIS Education - Perth City",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 16,
+  "tuition_text": "AUD $3,450–AUD $15,225 / yr"
+ },
+ {
+  "name": "LEXIS Education - Perth Scarborough",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 17,
+  "tuition_text": "AUD $3,450–AUD $15,225 / yr"
+ },
+ {
+  "name": "LEXIS Education - Sunshine Coast",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 18,
+  "tuition_text": "AUD $5,300–AUD $15,225 / yr"
+ },
+ {
+  "name": "LEXIS Education - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 16,
+  "tuition_text": "AUD $3,450–AUD $15,225 / yr"
+ },
+ {
+  "name": "Melbourne Language Centre",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 5,
+  "tuition_text": "AUD $6,400–AUD $13,600 / yr"
+ },
+ {
+  "name": "Mercury Colleges - Adelaide",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 12,
+  "tuition_text": "AUD $3,480–AUD $10,150 / yr"
+ },
+ {
+  "name": "Mercury Colleges - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 27,
+  "tuition_text": "AUD $3,480–AUD $10,150 / yr"
+ },
+ {
+  "name": "Mercury Colleges - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 15,
+  "tuition_text": "AUD $3,480–AUD $10,150 / yr"
+ },
+ {
+  "name": "Murdoch College",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 9,
+  "tuition_text": "AUD $14,000–AUD $27,400 / yr"
+ },
+ {
+  "name": "Navitas English - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 16,
+  "tuition_text": "AUD $4,750–AUD $16,320 / yr"
+ },
+ {
+  "name": "Navitas English - Perth",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 8,
+  "tuition_text": "AUD $4,750–AUD $14,880 / yr"
+ },
+ {
+  "name": "Navitas English - Sydney Hyde Park",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 8,
+  "tuition_text": "AUD $5,400–AUD $16,320 / yr"
+ },
+ {
+  "name": "Phoenix Academy",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 27,
+  "tuition_text": "AUD $6,720–AUD $20,500 / yr"
+ },
+ {
+  "name": "Royal Melbourne Institute of Technology (RMIT) - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 623,
+  "tuition_text": "AUD $5,875–AUD $70,080 / yr"
+ },
+ {
+  "name": "Royal Melbourne Institute of Technology (RMIT) - Brunswick",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 18,
+  "tuition_text": "AUD $18,000–AUD $42,240 / yr"
+ },
+ {
+  "name": "Royal Melbourne Institute of Technology (RMIT) - Bundoora",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 31,
+  "tuition_text": "AUD $17,500–AUD $45,120 / yr"
+ },
+ {
+  "name": "Royal Melbourne Institute of Technology (RMIT) - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 283,
+  "tuition_text": "AUD $5,875–AUD $70,080 / yr"
+ },
+ {
+  "name": "Royal Melbourne Institute of Technology (RMIT) - Training",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 291,
+  "tuition_text": "AUD $19,075–AUD $64,760 / yr"
+ },
+ {
+  "name": "SAE University College - Adelaide",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": "AUD $27,960–AUD $32,990 / yr"
+ },
+ {
+  "name": "SAE University College - All Campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 71,
+  "tuition_text": "AUD $24,000–AUD $32,990 / yr"
+ },
+ {
+  "name": "SAE University College - Brisbane",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 16,
+  "tuition_text": "AUD $27,946–AUD $32,990 / yr"
+ },
+ {
+  "name": "SAE University College - Melbourne",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 17,
+  "tuition_text": "AUD $27,946–AUD $32,990 / yr"
+ },
+ {
+  "name": "SAE University College - Perth",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 17,
+  "tuition_text": "AUD $27,946–AUD $32,990 / yr"
+ },
+ {
+  "name": "SAE University College - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 18,
+  "tuition_text": "AUD $24,000–AUD $32,990 / yr"
+ },
+ {
+  "name": "Salford College - Adelaide",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$300-$500 AUD",
+  "programs": 12,
+  "tuition_text": "AUD $3,500–AUD $14,750 / yr"
+ },
+ {
+  "name": "Salford College - All Campuses",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$300-$500 AUD",
+  "programs": 25,
+  "tuition_text": "AUD $3,500–AUD $14,750 / yr"
+ },
+ {
+  "name": "Salford College - Sydney",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "$300-$500 AUD",
+  "programs": 13,
+  "tuition_text": "AUD $3,500–AUD $14,750 / yr"
+ },
+ {
+  "name": "Stanley College - Adelaide",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 8,
+  "tuition_text": "AUD $9,750–AUD $17,800 / yr"
+ },
+ {
+  "name": "Stanley College - All Campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 41,
+  "tuition_text": "AUD $4,300–AUD $19,800 / yr"
+ },
+ {
+  "name": "Stanley College - James Street",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 8,
+  "tuition_text": "AUD $5,200–AUD $12,900 / yr"
+ },
+ {
+  "name": "Stanley College - Mirrabooka",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": "AUD $4,300–AUD $9,600 / yr"
+ },
+ {
+  "name": "Stanley College - West Perth",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 22,
+  "tuition_text": "AUD $4,300–AUD $19,800 / yr"
+ },
+ {
+  "name": "Sydney Institute of Business and Technology (SIBT)",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 6,
+  "tuition_text": "AUD $24,420–AUD $33,430 / yr"
+ },
+ {
+  "name": "Sydney Metropolitan Institute of Technology (Sydney Met)",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 9,
+  "tuition_text": "AUD $19,200–AUD $28,800 / yr"
+ },
+ {
+  "name": "TAFE NSW",
+  "country": "Australia",
+  "free": false,
+  "fee_text": "Free / $150 AUD",
+  "programs": 335,
+  "tuition_text": "AUD $6,400–AUD $30,900 / yr"
+ },
+ {
+  "name": "The University of Adelaide College - Adelaide",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 124,
+  "tuition_text": "AUD $24,000–AUD $52,995 / yr"
+ },
+ {
+  "name": "The University of Newcastle College of International Education (Kaplan Australia)",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 16,
+  "tuition_text": "AUD $19,600–AUD $46,800 / yr"
+ },
+ {
+  "name": "The University of Notre Dame Australia (Oxford) - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 96,
+  "tuition_text": "AUD $31,050–AUD $81,000 / yr"
+ },
+ {
+  "name": "The University of Notre Dame Australia (UNDA) - Perth",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 77,
+  "tuition_text": "AUD $31,050–AUD $81,000 / yr"
+ },
+ {
+  "name": "The University of Notre Dame Australia (UNDA) - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 19,
+  "tuition_text": "AUD $31,246–AUD $81,000 / yr"
+ },
+ {
+  "name": "Universal Institute of Technology (UIT)",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": "AUD $10,000 / yr"
+ },
+ {
+  "name": "University of Tasmania (UTAS) - All campuses",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 166,
+  "tuition_text": "AUD $32,450–AUD $82,450 / yr"
+ },
+ {
+  "name": "University of Tasmania (UTAS) - Hobart",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 102,
+  "tuition_text": "AUD $32,450–AUD $82,450 / yr"
+ },
+ {
+  "name": "University of Tasmania (UTAS) - Launceston",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 63,
+  "tuition_text": "AUD $32,450–AUD $82,450 / yr"
+ },
+ {
+  "name": "University of Tasmania (UTAS) - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 1,
+  "tuition_text": "AUD $37,250 / yr"
+ },
+ {
+  "name": "University of Tasmania - Melbourne (ECA)",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 5,
+  "tuition_text": "AUD $26,588–AUD $39,950 / yr"
+ },
+ {
+  "name": "University of Tasmania - Sydney (ECA)",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "AUD $26,588–AUD $39,950 / yr"
+ },
+ {
+  "name": "University of Tasmania International Pathway College",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 701,
+  "tuition_text": "AUD $20,800–AUD $55,950 / yr"
+ },
+ {
+  "name": "Victoria University (VU) - Brisbane",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 9,
+  "tuition_text": "AUD $19,500–AUD $38,200 / yr"
+ },
+ {
+  "name": "Victoria University (VU) - Sydney",
+  "country": "Australia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 18,
+  "tuition_text": "AUD $19,500–AUD $40,800 / yr"
+ },
+ {
+  "name": "Atlantic Technological University",
+  "country": "Ireland",
+  "free": false,
+  "fee_text": "Free-€30",
+  "programs": 245,
+  "tuition_text": "€12,000–€14,000 / yr"
+ },
+ {
+  "name": "Dublin Business School",
+  "country": "Ireland",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 43,
+  "tuition_text": "€6,300–€15,575 / yr"
+ },
+ {
+  "name": "Dublin City University",
+  "country": "Ireland",
+  "free": false,
+  "fee_text": "Free-€45",
+  "programs": 116,
+  "tuition_text": "€15,800–€25,900 / yr"
+ },
+ {
+  "name": "Dublin International Study Centre",
+  "country": "Ireland",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 36,
+  "tuition_text": "€4,250–€26,500 / yr"
+ },
+ {
+  "name": "Maynooth University",
+  "country": "Ireland",
+  "free": false,
+  "fee_text": "€35-€50",
+  "programs": 136,
+  "tuition_text": "€5,400–€25,000 / yr"
+ },
+ {
+  "name": "South East Technological University",
+  "country": "Ireland",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 216,
+  "tuition_text": "€13,500–€15,000 / yr"
+ },
+ {
+  "name": "Technological University of the Shannon",
+  "country": "Ireland",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 122,
+  "tuition_text": "€11,000–€18,500 / yr"
+ },
+ {
+  "name": "Trinity College Dublin",
+  "country": "Ireland",
+  "free": false,
+  "fee_text": "Free-€55",
+  "programs": 582,
+  "tuition_text": "€10,000–€41,210 / yr"
+ },
+ {
+  "name": "UniHaven College",
+  "country": "Ireland",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 123,
+  "tuition_text": "€16,330 / yr"
+ },
+ {
+  "name": "University College Cork",
+  "country": "Ireland",
+  "free": false,
+  "fee_text": "€50",
+  "programs": 5,
+  "tuition_text": "€19,700–€28,000 / yr"
+ },
+ {
+  "name": "University of Limerick",
+  "country": "Ireland",
+  "free": false,
+  "fee_text": "€50-€100",
+  "programs": 183,
+  "tuition_text": "€17,500–€22,700 / yr"
+ },
+ {
+  "name": "Arden Berlin",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 20,
+  "tuition_text": null
+ },
+ {
+  "name": "Constructor",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 28,
+  "tuition_text": null
+ },
+ {
+  "name": "EBS",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 18,
+  "tuition_text": null
+ },
+ {
+  "name": "EU Business School Munich",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 35,
+  "tuition_text": null
+ },
+ {
+  "name": "European Institute (EIET)",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 14,
+  "tuition_text": null
+ },
+ {
+  "name": "GISMA",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 41,
+  "tuition_text": null
+ },
+ {
+  "name": "Hochschule Fresenius",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 43,
+  "tuition_text": null
+ },
+ {
+  "name": "ICN Berlin",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 6,
+  "tuition_text": null
+ },
+ {
+  "name": "Innovative UAS",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": null
+ },
+ {
+  "name": "ISM",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 262,
+  "tuition_text": null
+ },
+ {
+  "name": "IU",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 26,
+  "tuition_text": null
+ },
+ {
+  "name": "Lancaster Leipzig",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 29,
+  "tuition_text": null
+ },
+ {
+  "name": "Macromedia",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 55,
+  "tuition_text": null
+ },
+ {
+  "name": "Media University (AD Education)",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 21,
+  "tuition_text": null
+ },
+ {
+  "name": "Mediadesign (mdh)",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 40,
+  "tuition_text": null
+ },
+ {
+  "name": "Munich UDT",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 6,
+  "tuition_text": null
+ },
+ {
+  "name": "New European College",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 8,
+  "tuition_text": null
+ },
+ {
+  "name": "NIT Hamburg",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 3,
+  "tuition_text": null
+ },
+ {
+  "name": "PFH Goettingen",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": null
+ },
+ {
+  "name": "Schiller Heidelberg",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 14,
+  "tuition_text": null
+ },
+ {
+  "name": "SRH International College",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 192,
+  "tuition_text": null
+ },
+ {
+  "name": "SRH University",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 107,
+  "tuition_text": null
+ },
+ {
+  "name": "University of Europe (UE)",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 151,
+  "tuition_text": null
+ },
+ {
+  "name": "Whitecliffe (WUAS)",
+  "country": "Germany",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 11,
+  "tuition_text": null
+ },
+ {
+  "name": "Asia Pacific University (APU)",
+  "country": "Malaysia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 115,
+  "tuition_text": "RM16,000–RM45,800 / yr"
+ },
+ {
+  "name": "Lincoln University College",
+  "country": "Malaysia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 152,
+  "tuition_text": "RM11,000–RM63,000 / yr"
+ },
+ {
+  "name": "LSBF Malaysia",
+  "country": "Malaysia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 33,
+  "tuition_text": "RM20,000 / yr"
+ },
+ {
+  "name": "SEGi University - Kota Damansara",
+  "country": "Malaysia",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 57,
+  "tuition_text": "RM15,471–RM40,958 / yr"
+ },
+ {
+  "name": "UMPSA - All campuses",
+  "country": "Malaysia",
+  "free": false,
+  "fee_text": "Free-RM 122",
+  "programs": 139,
+  "tuition_text": "RM11,180–RM43,825 / yr"
+ },
+ {
+  "name": "UMPSA Gambang",
+  "country": "Malaysia",
+  "free": false,
+  "fee_text": "Free-RM 122",
+  "programs": 77,
+  "tuition_text": "RM11,180–RM43,825 / yr"
+ },
+ {
+  "name": "UMPSA Kuala Lumpur",
+  "country": "Malaysia",
+  "free": false,
+  "fee_text": "RM 122",
+  "programs": 9,
+  "tuition_text": "RM11,180–RM43,825 / yr"
+ },
+ {
+  "name": "UMPSA Pekan",
+  "country": "Malaysia",
+  "free": false,
+  "fee_text": "Free-RM 122",
+  "programs": 53,
+  "tuition_text": "RM11,180–RM43,825 / yr"
+ },
+ {
+  "name": "Bellerbys Global - Singapore",
+  "country": "Singapore",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 4,
+  "tuition_text": "SGD $20,000 / yr"
+ },
+ {
+  "name": "London School of Business and Finance Singapore",
+  "country": "Singapore",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 50,
+  "tuition_text": "SGD $10,093–SGD $25,070 / yr"
+ },
+ {
+  "name": "De Montfort University Dubai",
+  "country": "United Arab Emirates",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 48,
+  "tuition_text": "AED 63,614–AED 104,186 / yr"
+ },
+ {
+  "name": "Murdoch University Dubai",
+  "country": "United Arab Emirates",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 129,
+  "tuition_text": "AED 37,500–AED 91,740 / yr"
+ },
+ {
+  "name": "TETR College of Business",
+  "country": "United Arab Emirates",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 5,
+  "tuition_text": "US $37,425–US $53,428 / yr"
+ },
+ {
+  "name": "University of Birmingham Dubai",
+  "country": "United Arab Emirates",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 9,
+  "tuition_text": "AED 119,700–AED 134,922 / yr"
+ },
+ {
+  "name": "Ascencia Malta",
+  "country": "Malta",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 25,
+  "tuition_text": "€1,500–€14,000 / yr"
+ },
+ {
+  "name": "European Global Institute of Innovation and Technology",
+  "country": "Malta",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 14,
+  "tuition_text": "€6,500–€7,500 / yr"
+ },
+ {
+  "name": "GBS Malta",
+  "country": "Malta",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 19,
+  "tuition_text": "€5,000–€10,000 / yr"
+ },
+ {
+  "name": "Global College Malta",
+  "country": "Malta",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 50,
+  "tuition_text": "€5,500–€14,000 / yr"
+ },
+ {
+  "name": "Learn Key Institute Malta",
+  "country": "Malta",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 22,
+  "tuition_text": "€0–€8,000 / yr"
+ },
+ {
+  "name": "Saint Martin's Institute of Higher Education",
+  "country": "Malta",
+  "free": false,
+  "fee_text": "€125",
+  "programs": 9,
+  "tuition_text": "€6,696 / yr"
+ },
+ {
+  "name": "C3S Business School",
+  "country": "Spain",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 29,
+  "tuition_text": "€7,000–€12,500 / yr"
+ },
+ {
+  "name": "EU Business School - Barcelona",
+  "country": "Spain",
+  "free": false,
+  "fee_text": "€200",
+  "programs": 44,
+  "tuition_text": "€14,700–€22,800 / yr"
+ },
+ {
+  "name": "LCI Barcelona",
+  "country": "Spain",
+  "free": false,
+  "fee_text": "€50",
+  "programs": 34,
+  "tuition_text": "€11,790–€13,620 / yr"
+ },
+ {
+  "name": "Schiller International University (SIU) - Madrid",
+  "country": "Spain",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 12,
+  "tuition_text": "€15,420–€16,560 / yr"
+ },
+ {
+  "name": "UCAM - Cartagena",
+  "country": "Spain",
+  "free": false,
+  "fee_text": "Free-€150",
+  "programs": 1,
+  "tuition_text": "€5,500–€15,200 / yr"
+ },
+ {
+  "name": "UCAM - Madrid",
+  "country": "Spain",
+  "free": false,
+  "fee_text": "Free-€150",
+  "programs": 3,
+  "tuition_text": "€5,500–€15,200 / yr"
+ },
+ {
+  "name": "UCAM - Murcia",
+  "country": "Spain",
+  "free": false,
+  "fee_text": "Free-€150",
+  "programs": 17,
+  "tuition_text": "€5,500–€15,200 / yr"
+ },
+ {
+  "name": "University of Design, Innovation and Technology (UDIT)",
+  "country": "Spain",
+  "free": true,
+  "fee_text": "FREE",
+  "programs": 51,
+  "tuition_text": "€8,280–€12,780 / yr"
+ }
+]
