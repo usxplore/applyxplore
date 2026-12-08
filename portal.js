@@ -117,6 +117,20 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
     }
     return m;
   }
+  /* Opens a file from the private student-documents bucket in a new tab. */
+  function openSignedFile(path){
+    sb.storage.from("student-documents").createSignedUrl(path, 3600)
+      .then(function(res){
+        if (res.error || !res.data || !res.data.signedUrl) return;
+        window.open(res.data.signedUrl, "_blank");
+      });
+  }
+  function wireDownload(el, path){
+    el.addEventListener("click", function(ev){
+      ev.preventDefault();
+      openSignedFile(path);
+    });
+  }
 
   /* ---------- Connection check ---------- */
   var notConnected = SUPABASE_URL.indexOf("__") !== -1 || SUPABASE_ANON_KEY.indexOf("__") !== -1;
@@ -162,7 +176,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
   /* ================================================================
      STUDENT PAGE
      ================================================================ */
-  var S = { profile: null, student: null, tasks: [], apps: [], catalog: null, applyChoice: null, country: null };
+  var S = { profile: null, student: null, tasks: [], apps: [], catalog: null, applyChoice: null, country: null, letter: null, visibleCount: 5 };
 
   function initStudent(){
     wireSignOut();
@@ -250,6 +264,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
   function renderHome(){
     var st = S.student;
     show($("signOutWrap"));
+    show($("topNav"));
     show($("homeView"));
     $("welcomeTitle").textContent = "Welcome, " + (S.profile.display_name || "");
     $("studentCode").textContent = st.student_code || "";
@@ -270,7 +285,6 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
     showStage(stage - 1, stage);
     loadApplications();
     loadTasks();
-    loadDocuments();
     loadMessages();
     loadCatalog();
   }
@@ -338,6 +352,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
         var rows = res.data || [];
         S.apps = rows;
         $("appCount").textContent = String(rows.length);
+        loadDocuments();
         if (!rows.length){
           host.innerHTML = '<div class="card"><p class="empty">No applications yet. Your choices will appear here once they are added.</p></div>';
           return;
@@ -368,7 +383,10 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
   function wireApplySection(){
     var search = $("applySearch");
     if (search){
-      search.addEventListener("input", function(){ renderApplyResults(); });
+      search.addEventListener("input", function(){
+        S.visibleCount = 5;
+        renderApplyResults();
+      });
     }
     var form = $("applyForm");
     if (form) form.addEventListener("submit", onApplySubmit);
@@ -390,6 +408,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
       .then(function(data){
         S.catalog = Array.isArray(data) ? data : [];
         renderCountryChips();
+        renderLetterStrip();
         renderApplyResults();
       })
       .catch(function(){
@@ -414,7 +433,10 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
     all.textContent = "All countries (" + S.catalog.length + ")";
     all.addEventListener("click", function(){
       S.country = null;
+      S.letter = null;
+      S.visibleCount = 5;
       renderCountryChips();
+      renderLetterStrip();
       renderApplyResults();
     });
     host.appendChild(all);
@@ -425,15 +447,73 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
       chip.textContent = name + " (" + counts[name] + ")";
       chip.addEventListener("click", function(){
         S.country = (S.country === name) ? null : name;
+        S.letter = null;
+        S.visibleCount = 5;
         renderCountryChips();
+        renderLetterStrip();
         renderApplyResults();
       });
       host.appendChild(chip);
     });
+    updateSearchPlaceholder();
+  }
+
+  function scopedCatalog(){
+    if (!S.catalog) return [];
+    return S.country
+      ? S.catalog.filter(function(u){ return u.country === S.country; })
+      : S.catalog;
+  }
+
+  function updateSearchPlaceholder(){
     var search = $("applySearch");
-    if (search){
-      search.placeholder = S.country ? "Search by name in " + S.country : "Start typing a name";
+    if (!search) return;
+    if (S.letter){
+      search.placeholder = "Search by name in " + (S.country || "all countries") + ", letter " + S.letter;
+    } else if (S.country){
+      search.placeholder = "Search by name in " + S.country;
+    } else {
+      search.placeholder = "Start typing a name";
     }
+  }
+
+  function renderLetterStrip(){
+    var host = $("applyLetters");
+    if (!host) return;
+    if (!S.catalog){ host.innerHTML = ""; return; }
+    var seen = {};
+    scopedCatalog().forEach(function(u){
+      var ch = (u.name || "").trim().charAt(0).toUpperCase();
+      if (ch) seen[ch] = true;
+    });
+    if (S.letter && !seen[S.letter]) S.letter = null;
+    var letters = Object.keys(seen).sort();
+    host.innerHTML = "";
+    var all = document.createElement("button");
+    all.type = "button";
+    all.className = "chip small" + (S.letter ? "" : " on");
+    all.textContent = "All letters";
+    all.addEventListener("click", function(){
+      S.letter = null;
+      S.visibleCount = 5;
+      renderLetterStrip();
+      renderApplyResults();
+    });
+    host.appendChild(all);
+    letters.forEach(function(ch){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "chip small" + (S.letter === ch ? " on" : "");
+      b.textContent = ch;
+      b.addEventListener("click", function(){
+        S.letter = (S.letter === ch) ? null : ch;
+        S.visibleCount = 5;
+        renderLetterStrip();
+        renderApplyResults();
+      });
+      host.appendChild(b);
+    });
+    updateSearchPlaceholder();
   }
 
   function renderApplyResults(){
@@ -444,36 +524,59 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
       return;
     }
     var q = ($("applySearch").value || "").trim().toLowerCase();
-    var base = S.country
-      ? S.catalog.filter(function(u){ return u.country === S.country; })
-      : S.catalog;
-    if (!q && !S.country){
+    var base = scopedCatalog();
+    if (S.letter){
+      base = base.filter(function(u){
+        return (u.name || "").trim().charAt(0).toUpperCase() === S.letter;
+      });
+    }
+    if (!q && !S.country && !S.letter){
       host.innerHTML = '<p class="empty">Pick a country above, or start typing a name.</p>';
       return;
     }
     var matches = q
       ? base.filter(function(u){ return u.name.toLowerCase().indexOf(q) !== -1; })
-      : base;
+      : base.slice();
+    matches.sort(function(a, b){
+      var x = (a.name || "").toLowerCase();
+      var y = (b.name || "").toLowerCase();
+      return x < y ? -1 : (x > y ? 1 : 0);
+    });
     host.innerHTML = "";
     if (!matches.length){
-      host.innerHTML = S.country
-        ? '<p class="empty">No universities in ' + esc(S.country) + ' match that name. Try a different name.</p>'
-        : '<p class="empty">No universities match your search. Try a different name.</p>';
+      var msg;
+      if (q && S.country){
+        msg = 'No universities in ' + esc(S.country) + ' match that name. Try a different name.';
+      } else if (q){
+        msg = 'No universities match your search. Try a different name.';
+      } else if (S.letter){
+        msg = 'No universities start with the letter ' + esc(S.letter) + '. Pick another letter.';
+      } else {
+        msg = 'No universities match your search. Try a different name.';
+      }
+      host.innerHTML = '<p class="empty">' + msg + '</p>';
       return;
     }
+    var shown = matches.slice(0, S.visibleCount);
     var head = document.createElement("p");
     head.className = "form-note";
     head.style.margin = "0 0 4px";
-    head.textContent = "Showing " + Math.min(matches.length, 30) + " of " + matches.length +
-      " universities" + (S.country ? " in " + S.country : "") + ".";
+    head.textContent = "Showing " + shown.length + " of " + matches.length +
+      " universities" + (S.country ? " in " + S.country : "") +
+      (S.letter ? " starting with " + S.letter : "") + ".";
     host.appendChild(head);
-    var shown = matches.slice(0, 30);
     shown.forEach(function(u){ host.appendChild(buildApplyRow(u)); });
     if (matches.length > shown.length){
-      var note = document.createElement("p");
-      note.className = "form-note";
-      note.textContent = q ? "Keep typing to narrow the list." : "Type a name above to narrow the list.";
-      host.appendChild(note);
+      var more = document.createElement("button");
+      more.type = "button";
+      more.className = "btn secondary small";
+      more.style.marginTop = "10px";
+      more.textContent = "Show more";
+      more.addEventListener("click", function(){
+        S.visibleCount += 5;
+        renderApplyResults();
+      });
+      host.appendChild(more);
     }
   }
 
@@ -663,15 +766,128 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
           host.innerHTML = '<p class="empty">No documents listed yet. Your checklist will appear here soon.</p>';
           return;
         }
-        rows.forEach(function(d){
-          var row = document.createElement("div");
-          row.className = "doc";
-          var pillText = d.status === "Needed later" ? "Needed later" : d.status;
-          row.innerHTML = '<span class="dn">' + esc(d.name) + '</span>' +
-            '<span class="pill ' + (DOC_PILL[d.status] || "team") + '">' + esc(pillText) + "</span>";
-          host.appendChild(row);
+        var placed = {};
+        S.apps.forEach(function(a){
+          var group = rows.filter(function(d){ return d.application_id === a.id; });
+          if (!group.length) return;
+          host.appendChild(docGroupTitle(a.university));
+          group.forEach(function(d){
+            placed[d.id] = true;
+            host.appendChild(buildDocRow(d));
+          });
         });
+        var rest = rows.filter(function(d){ return !placed[d.id]; });
+        if (rest.length){
+          host.appendChild(docGroupTitle("For all applications"));
+          rest.forEach(function(d){ host.appendChild(buildDocRow(d)); });
+        }
       });
+  }
+
+  function docGroupTitle(text){
+    var t = document.createElement("div");
+    t.className = "docgroup";
+    t.textContent = text;
+    return t;
+  }
+
+  function buildDocRow(d){
+    var wrap = document.createElement("div");
+    wrap.className = "docwrap";
+    var row = document.createElement("div");
+    row.className = "doc";
+    var pillText = d.status === "Needed later" ? "Needed later" : d.status;
+    row.innerHTML = '<span class="dn">' + esc(d.name) + '</span>' +
+      '<span class="pill ' + (DOC_PILL[d.status] || "team") + '">' + esc(pillText) + "</span>";
+    wrap.appendChild(row);
+    if (d.note){
+      var note = document.createElement("div");
+      note.className = "docnote";
+      note.textContent = d.note;
+      wrap.appendChild(note);
+    }
+    var actions = document.createElement("div");
+    actions.className = "docactions";
+    var hasActions = false;
+    if (d.form_path){
+      hasActions = true;
+      var dl = document.createElement("button");
+      dl.type = "button";
+      dl.className = "btn secondary small";
+      dl.textContent = "Download form";
+      dl.addEventListener("click", function(){ openSignedFile(d.form_path); });
+      actions.appendChild(dl);
+      if (d.form_name){
+        var fn = document.createElement("span");
+        fn.className = "docfile";
+        fn.textContent = d.form_name;
+        actions.appendChild(fn);
+      }
+    }
+    if (d.file_path){
+      hasActions = true;
+      var sent = document.createElement("div");
+      sent.className = "docsent";
+      sent.textContent = "You sent: " + (d.file_name || "a file");
+      actions.appendChild(sent);
+    }
+    var canUpload = d.status === "Needed" || d.status === "Needed later" || !!d.file_path;
+    if (canUpload){
+      hasActions = true;
+      var up = document.createElement("div");
+      up.className = "docupload";
+      var input = document.createElement("input");
+      input.type = "file";
+      input.setAttribute("aria-label", "Choose a file for " + d.name);
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn small";
+      btn.textContent = "Upload";
+      var err = document.createElement("div");
+      err.className = "form-error hidden";
+      err.setAttribute("role", "alert");
+      btn.addEventListener("click", function(){
+        hide(err);
+        var file = input.files && input.files[0];
+        if (!file){
+          err.textContent = "Choose a file first, then press Upload.";
+          show(err);
+          return;
+        }
+        btn.disabled = true;
+        btn.textContent = "Sending...";
+        var path = "submissions/" + S.student.id + "/" + d.id + "/" + file.name;
+        sb.storage.from("student-documents").upload(path, file, { upsert: true })
+          .then(function(upRes){
+            if (upRes.error) throw new Error("upload failed");
+            return sb.from("documents").update({
+              file_path: path, file_name: file.name, status: "With our team"
+            }).eq("id", d.id);
+          })
+          .then(function(updRes){
+            btn.disabled = false;
+            btn.textContent = "Upload";
+            if (updRes && updRes.error){
+              err.textContent = "Your file could not be sent. Please try again.";
+              show(err);
+              return;
+            }
+            loadDocuments();
+          })
+          .catch(function(){
+            btn.disabled = false;
+            btn.textContent = "Upload";
+            err.textContent = "Your file could not be sent. Please try again.";
+            show(err);
+          });
+      });
+      up.appendChild(input);
+      up.appendChild(btn);
+      actions.appendChild(up);
+      actions.appendChild(err);
+    }
+    if (hasActions) wrap.appendChild(actions);
+    return wrap;
   }
 
   function loadMessages(){
@@ -720,7 +936,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
   /* ================================================================
      OFFICE PAGE
      ================================================================ */
-  var O = { profile: null, students: [], current: null };
+  var O = { profile: null, students: [], current: null, apps: [] };
 
   function initOffice(){
     wireSignOut();
@@ -851,6 +1067,8 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
     show($("manageBody"));
     $("jStage").value = String(O.current.journey_stage || 1);
     $("jNote").value = O.current.journey_note || "";
+    O.apps = [];
+    renderDocAppOptions();
     loadManageApps();
     loadManageTasks();
     loadManageDocs();
@@ -1058,15 +1276,34 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
     $("docAddForm").addEventListener("submit", function(ev){
       ev.preventDefault();
       if (!O.current) return;
+      var name = $("dName").value.trim();
+      if (!name) return;
+      var formFile = ($("dFormFile").files && $("dFormFile").files[0]) || null;
       sb.from("documents").insert({
         student_id: O.current.id,
-        name: $("dName").value.trim(),
-        status: $("dStatus").value
-      }).then(function(res){
-        if (res.error) return;
-        $("docAddForm").reset();
-        loadManageDocs();
-      });
+        name: name,
+        status: $("dStatus").value,
+        application_id: $("dApp").value || null,
+        note: $("dNote").value.trim() || null
+      }).select().single()
+        .then(function(res){
+          if (res.error || !res.data) return;
+          var doc = res.data;
+          function done(){
+            $("docAddForm").reset();
+            renderDocAppOptions();
+            loadManageDocs();
+          }
+          if (!formFile){ done(); return; }
+          var path = "forms/" + O.current.id + "/" + doc.id + "/" + formFile.name;
+          sb.storage.from("student-documents").upload(path, formFile, { upsert: true })
+            .then(function(upRes){
+              if (upRes.error){ done(); return; }
+              sb.from("documents").update({ form_path: path, form_name: formFile.name })
+                .eq("id", doc.id)
+                .then(function(){ done(); });
+            });
+        });
     });
 
     $("officeMsgForm").addEventListener("submit", function(ev){
@@ -1102,6 +1339,24 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
     return html;
   }
 
+  function renderDocAppOptions(){
+    var sel = $("dApp");
+    if (!sel) return;
+    var prev = sel.value;
+    sel.innerHTML = "";
+    var opt = document.createElement("option");
+    opt.value = "";
+    opt.textContent = "For all applications";
+    sel.appendChild(opt);
+    (O.apps || []).forEach(function(a){
+      var o = document.createElement("option");
+      o.value = a.id;
+      o.textContent = a.university;
+      sel.appendChild(o);
+    });
+    sel.value = prev || "";
+  }
+
   function loadManageApps(){
     if (!O.current) return;
     sb.from("portal_applications").select("*").eq("student_id", O.current.id)
@@ -1110,6 +1365,9 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
         var host = $("appManageList");
         host.innerHTML = "";
         var rows = res.data || [];
+        O.apps = rows;
+        renderDocAppOptions();
+        loadManageDocs();
         if (!rows.length){
           host.innerHTML = '<p class="empty" style="margin-top:12px">No applications yet for this student.</p>';
           return;
@@ -1193,14 +1451,35 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
           return;
         }
         rows.forEach(function(d){
+          var appName = "For all applications";
+          if (d.application_id){
+            var match = (O.apps || []).filter(function(a){ return a.id === d.application_id; })[0];
+            if (match) appName = match.university;
+          }
           var row = document.createElement("div");
           row.className = "mrow";
-          row.innerHTML =
+          var html =
             '<div class="mtitle">' + esc(d.name) + "</div>" +
+            '<div class="msub">' + esc(appName) + "</div>";
+          if (d.note) html += '<div class="msub">' + esc(d.note) + "</div>";
+          if (d.form_path){
+            html += '<div class="msub">Form: ' + esc(d.form_name || "file") +
+              ' <a href="#" class="md-formdl">Download</a></div>';
+          }
+          if (d.file_path){
+            html += '<div class="msub">Student sent: ' + esc(d.file_name || "file") +
+              ' <a href="#" class="md-filedl">Download</a></div>';
+          }
+          html +=
             '<div class="mgrid" style="margin-top:8px">' +
               '<div class="field" style="margin:0"><label>Status</label><select class="md-status">' + docStatusOptions(d.status) + "</select></div>" +
             "</div>" +
             '<div class="mbtns"><button type="button" class="btn small danger md-del">Delete</button></div>';
+          row.innerHTML = html;
+          var fdl = row.querySelector(".md-formdl");
+          if (fdl) wireDownload(fdl, d.form_path);
+          var sdl = row.querySelector(".md-filedl");
+          if (sdl) wireDownload(sdl, d.file_path);
           row.querySelector(".md-status").addEventListener("change", function(ev){
             sb.from("documents").update({ status: ev.target.value }).eq("id", d.id)
               .then(function(){ loadManageDocs(); });

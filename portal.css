@@ -300,3 +300,29 @@ footer{padding:22px 0 34px;color:var(--muted);font-size:12.5px;text-align:center
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .chip{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 13px;font-size:13px;font-weight:700;cursor:pointer;min-height:38px}
 .chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip.small{min-height:32px;padding:5px 11px;font-size:12.5px}
+.chips.letters{margin-top:-6px}
+
+/* Sticky section nav (student page) */
+html{scroll-behavior:smooth}
+section{scroll-margin-top:126px}
+.pagehead{scroll-margin-top:126px}
+.topnav{border-top:1px solid var(--line);background:var(--card)}
+.topnav-in{display:flex;gap:2px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:6px 0;scrollbar-width:none}
+.topnav-in::-webkit-scrollbar{display:none}
+.topnav a{flex:0 0 auto;text-decoration:none;font-size:13.5px;font-weight:700;color:var(--muted);padding:8px 12px;border-radius:999px}
+.topnav a:hover{background:var(--brand-tint);color:var(--brand-deep)}
+
+/* Document groups and file actions */
+.docgroup{font-weight:800;font-size:13.5px;color:var(--brand-deep);margin:16px 0 2px}
+.docgroup:first-child{margin-top:0}
+.docwrap{border-bottom:1px solid var(--line)}
+.docwrap:last-child{border-bottom:0}
+.docwrap .doc{border-bottom:0}
+.docnote{color:var(--muted);font-size:13px;padding:0 0 6px}
+.docactions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:2px 0 10px}
+.docfile{font-size:13px;color:var(--muted)}
+.docsent{font-size:13.5px;font-weight:600;width:100%}
+.docupload{display:flex;gap:8px;align-items:center;flex-wrap:wrap;width:100%}
+.docupload input[type="file"]{font-size:13px;max-width:100%}
+.docactions .form-error{width:100%;margin:4px 0 2px}

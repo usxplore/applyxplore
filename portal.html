@@ -22,6 +22,16 @@
       <button type="button" class="btn secondary small" id="signOutBtn">Sign out</button>
     </div>
   </div>
+  <nav class="topnav hidden" id="topNav" aria-label="Portal sections">
+    <div class="wrap topnav-in">
+      <a href="#secHome">Home</a>
+      <a href="#secApps">My applications</a>
+      <a href="#secDocs">Documents</a>
+      <a href="#secTasks">Tasks</a>
+      <a href="#secMsgs">Messages</a>
+      <a href="#secApply">Apply</a>
+    </div>
+  </nav>
 </header>
 
 <main class="wrap">
@@ -71,7 +81,7 @@
 
   <!-- Signed in home -->
   <div class="hidden" id="homeView">
-    <div class="pagehead">
+    <div class="pagehead" id="secHome">
       <h1 id="welcomeTitle">Welcome</h1>
       <div class="sid">Student code: <strong id="studentCode"></strong></div>
       <div class="pass" aria-label="Journey pass">
@@ -106,18 +116,57 @@
       </div>
     </section>
 
-    <section aria-labelledby="appsH">
+    <section id="secApps" aria-labelledby="appsH">
       <h2 id="appsH">My applications</h2>
       <p class="sub">Every application moves through the same six stages. This is where each of yours stands today.</p>
       <div id="appList"></div>
     </section>
 
-    <section aria-labelledby="applyH">
+    <section id="secDocs" aria-labelledby="docsH">
+      <h2 id="docsH">Documents we need from you</h2>
+      <p class="sub">Grouped by university. If a form needs your signature, download it, sign it, and send it back right here.</p>
+      <div class="card" id="docList"></div>
+    </section>
+
+    <section id="secTasks" aria-labelledby="tasksH">
+      <h2 id="tasksH">My tasks</h2>
+      <p class="sub">One place for everything we ask you to do. <span id="taskSummary"></span></p>
+      <div class="card" id="taskList"></div>
+    </section>
+
+    <section id="secMsgs" aria-labelledby="msgsH">
+      <h2 id="msgsH">Messages</h2>
+      <p class="sub">Talk with our office here. We reply in this same thread.</p>
+      <div class="card">
+        <div id="msgList"></div>
+        <form class="replybox" id="replyForm">
+          <div class="field">
+            <label for="replyText">Write a message</label>
+            <textarea id="replyText" placeholder="Type your message to our office" required></textarea>
+          </div>
+          <button type="submit" class="btn" id="replyBtn">Send message</button>
+        </form>
+      </div>
+    </section>
+
+    <section aria-labelledby="profileH">
+      <h2 id="profileH">My profile</h2>
+      <div class="card">
+        <div class="doc"><span class="dn">Name</span><span class="pill team" id="profileName"></span></div>
+        <div class="doc"><span class="dn">Level</span><span class="pill team" id="profileLevel"></span></div>
+        <div class="doc"><span class="dn">Target countries</span><span class="pill team" id="profileCountries"></span></div>
+        <div class="doc"><span class="dn">Email</span><span class="pill team" id="profileEmail"></span></div>
+      </div>
+      <p class="sub">Need a change? Message our office above and we will update your profile.</p>
+    </section>
+
+    <section id="secApply" aria-labelledby="applyH">
       <h2 id="applyH">Apply to a university</h2>
       <p class="sub">Pick a country, or search by name, and send an application request right from here. Your plan includes 4 applications.</p>
       <div class="card">
         <div id="applySearchWrap">
           <div class="chips" id="applyCountries" role="group" aria-label="Choose a country"></div>
+          <div class="chips letters" id="applyLetters" role="group" aria-label="Choose a letter"></div>
           <div class="field">
             <label for="applySearch">Search by university name</label>
             <input type="search" id="applySearch" placeholder="Start typing a name" autocomplete="off">
@@ -153,44 +202,6 @@
           </form>
         </div>
       </div>
-    </section>
-
-    <section aria-labelledby="tasksH">
-      <h2 id="tasksH">My tasks</h2>
-      <p class="sub">One place for everything we ask you to do. <span id="taskSummary"></span></p>
-      <div class="card" id="taskList"></div>
-    </section>
-
-    <section aria-labelledby="docsH">
-      <h2 id="docsH">My documents</h2>
-      <p class="sub">What we have, what we still need, and what comes later.</p>
-      <div class="card" id="docList"></div>
-    </section>
-
-    <section aria-labelledby="msgsH">
-      <h2 id="msgsH">Messages</h2>
-      <p class="sub">Talk with our office here. We reply in this same thread.</p>
-      <div class="card">
-        <div id="msgList"></div>
-        <form class="replybox" id="replyForm">
-          <div class="field">
-            <label for="replyText">Write a message</label>
-            <textarea id="replyText" placeholder="Type your message to our office" required></textarea>
-          </div>
-          <button type="submit" class="btn" id="replyBtn">Send message</button>
-        </form>
-      </div>
-    </section>
-
-    <section aria-labelledby="profileH">
-      <h2 id="profileH">My profile</h2>
-      <div class="card">
-        <div class="doc"><span class="dn">Name</span><span class="pill team" id="profileName"></span></div>
-        <div class="doc"><span class="dn">Level</span><span class="pill team" id="profileLevel"></span></div>
-        <div class="doc"><span class="dn">Target countries</span><span class="pill team" id="profileCountries"></span></div>
-        <div class="doc"><span class="dn">Email</span><span class="pill team" id="profileEmail"></span></div>
-      </div>
-      <p class="sub">Need a change? Message our office above and we will update your profile.</p>
     </section>
   </div>
 
