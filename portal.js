@@ -1,0 +1,1007 @@
+var SUPABASE_URL = "https://cpwbtsctzuqnfyjkmmbk.supabase.co";
+var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNwd2J0c2N0enVxbmZ5amttbWJrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzc4MzcxMjcsImV4cCI6MjA5MzQxMzEyN30.kkdtXAP5hScMJf9ymQX1ywX65fEMmfgxqcsXGJkP0Rw";
+
+/* Shared logic for portal.html (student) and office.html (office).
+   The page is chosen from the data-page attribute on <body>. */
+(function(){
+  "use strict";
+
+  /* ---------- Brand ---------- */
+  var BRANDS = {
+    applyxplore: {
+      name: "ApplyXplore",
+      logo: "logo-applyxplore.jpg",
+      office: "ApplyXplore office",
+      prefix: "AX",
+      portalUrl: "https://applyxplore.com/portal"
+    },
+    usxplore: {
+      name: "US Xplore",
+      logo: "logo-usxplore.jpg",
+      office: "US Xplore office",
+      prefix: "USX",
+      portalUrl: "https://usxplore.com/portal"
+    }
+  };
+
+  function detectBrand(){
+    var params = new URLSearchParams(window.location.search);
+    var over = params.get("brand");
+    if (over && BRANDS[over]) return over;
+    var host = window.location.hostname || "";
+    if (host.indexOf("usxplore.com") !== -1) return "usxplore";
+    if (host.indexOf("applyxplore.com") !== -1) return "applyxplore";
+    return "applyxplore";
+  }
+
+  var brandKey = detectBrand();
+  var brand = BRANDS[brandKey];
+  var page = document.body.getAttribute("data-page");
+
+  document.body.setAttribute("data-brand", brandKey);
+  var logoEl = document.getElementById("brandLogo");
+  if (logoEl){ logoEl.src = brand.logo; logoEl.alt = brand.name + " logo"; }
+  var nameEl = document.getElementById("brandName");
+  if (nameEl){ nameEl.textContent = brand.name; }
+  var footerEl = document.getElementById("footerLine");
+  if (footerEl){
+    footerEl.textContent = (page === "office" ? "Office portal" : "Student portal") + " · " + brand.name;
+  }
+  document.title = (page === "office" ? "Office Portal" : "Student Portal") + " · " + brand.name;
+
+  /* ---------- Shared data ---------- */
+  var JOURNEY = [
+    { title: "Profile and documents",
+      means: "We set up your profile and collect the documents every university asks for, like your passport, transcripts and English test score." },
+    { title: "Shortlist and choices",
+      means: "Together we pick the universities and programs that fit your grades, budget and goals." },
+    { title: "Applications filed",
+      means: "Our team prepares each application carefully and files it through the official partner channels." },
+    { title: "University review",
+      means: "The university reads your file and decides. This stage can take a few weeks, and silence from the university is normal." },
+    { title: "Offer and acceptance",
+      means: "If the university offers you a place, the offer letter appears here for you to download, and we help you accept it on time." },
+    { title: "Visa paperwork",
+      means: "We prepare your visa file together: the university document, your forms and your financial papers, checked one by one." },
+    { title: "Visa interview",
+      means: "You attend your visa interview at the embassy. We prepare you with practice questions before the day." },
+    { title: "Fly and settle",
+      means: "Visa in hand, you book your flight, arrange housing and pack. We share a simple checklist for your first weeks." }
+  ];
+  var APP_STAGES = [
+    "Application received",
+    "Documents checked",
+    "Filed",
+    "University reviewing",
+    "Offer letter",
+    "Final offer letter"
+  ];
+  var DOC_STATUSES = ["Received", "Needed", "With our team", "Needed later"];
+  var DOC_PILL = { "Received": "recv", "Needed": "need", "With our team": "team", "Needed later": "later" };
+  var DEFAULT_DOCS = [
+    { name: "Passport", status: "Needed" },
+    { name: "Latest transcript", status: "Needed" },
+    { name: "English test score", status: "Needed" },
+    { name: "Certificates and degree", status: "Needed" },
+    { name: "Statement of purpose", status: "Needed" },
+    { name: "Financial documents", status: "Needed later" }
+  ];
+  var WELCOME_MESSAGE = "Welcome to your portal. This is where you can follow your applications, see what we need from you, and message our office.";
+
+  /* ---------- Helpers ---------- */
+  function $(id){ return document.getElementById(id); }
+  function show(el){ if (el) el.classList.remove("hidden"); }
+  function hide(el){ if (el) el.classList.add("hidden"); }
+  function esc(s){
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+  function fmtWhen(iso){
+    if (!iso) return "";
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return "";
+    return d.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) +
+      ", " + d.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" });
+  }
+  function fmtDue(iso){
+    if (!iso) return "";
+    var d = new Date(iso + "T00:00:00");
+    if (isNaN(d.getTime())) return "";
+    return "Due " + d.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
+  }
+  function friendlyAuthError(err){
+    var m = (err && err.message) ? err.message : "Something went wrong. Please try again.";
+    if (m.toLowerCase().indexOf("invalid login credentials") !== -1){
+      return "That email and password did not match. Check them and try again.";
+    }
+    return m;
+  }
+
+  /* ---------- Connection check ---------- */
+  var notConnected = SUPABASE_URL.indexOf("__") !== -1 || SUPABASE_ANON_KEY.indexOf("__") !== -1;
+  if (notConnected){
+    show($("notConnected"));
+    return;
+  }
+  var sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+  function wireSignOut(){
+    var btn = $("signOutBtn");
+    if (!btn) return;
+    btn.addEventListener("click", function(){
+      sb.auth.signOut().then(function(){ window.location.reload(); });
+    });
+  }
+
+  function wireSignIn(onSignedIn){
+    var form = $("signInForm");
+    form.addEventListener("submit", function(ev){
+      ev.preventDefault();
+      var errBox = $("authError");
+      hide(errBox);
+      var btn = $("signInBtn");
+      btn.disabled = true;
+      btn.textContent = "Signing in...";
+      sb.auth.signInWithPassword({
+        email: $("email").value.trim(),
+        password: $("password").value
+      }).then(function(res){
+        btn.disabled = false;
+        btn.textContent = "Sign in";
+        if (res.error){
+          errBox.textContent = friendlyAuthError(res.error);
+          show(errBox);
+          return;
+        }
+        onSignedIn(res.data.user);
+      });
+    });
+  }
+
+  /* ================================================================
+     STUDENT PAGE
+     ================================================================ */
+  var S = { profile: null, student: null, tasks: [] };
+
+  function initStudent(){
+    wireSignOut();
+    wireSignIn(function(){ window.location.reload(); });
+    $("changeForm").addEventListener("submit", onChangePassword);
+    $("replyForm").addEventListener("submit", onReply);
+    sb.auth.getSession().then(function(res){
+      var session = res.data.session;
+      if (!session){ show($("authCard")); return; }
+      loadStudentHome(session.user);
+    });
+  }
+
+  function loadStudentHome(user){
+    sb.from("profiles").select("*").eq("id", user.id).single()
+      .then(function(res){
+        if (res.error || !res.data){
+          var e = $("authError");
+          e.textContent = "We could not find your portal profile. Please contact our office.";
+          show(e); show($("authCard"));
+          sb.auth.signOut();
+          return;
+        }
+        S.profile = res.data;
+        if (S.profile.must_change_password){
+          show($("changeCard"));
+          return;
+        }
+        return sb.from("students").select("*").eq("profile_id", user.id).single();
+      })
+      .then(function(res){
+        if (!res) return;
+        if (res.error || !res.data){
+          var e = $("authError");
+          e.textContent = "We could not find your student record. Please contact our office.";
+          show(e); show($("authCard"));
+          sb.auth.signOut();
+          return;
+        }
+        S.student = res.data;
+        renderHome();
+      });
+  }
+
+  function onChangePassword(ev){
+    ev.preventDefault();
+    var errBox = $("changeError");
+    hide(errBox);
+    var pw = $("newPassword").value;
+    var pw2 = $("confirmPassword").value;
+    if (pw.length < 8){
+      errBox.textContent = "Your new password needs at least 8 characters.";
+      show(errBox); return;
+    }
+    if (pw !== pw2){
+      errBox.textContent = "The two passwords do not match. Type them again.";
+      show(errBox); return;
+    }
+    var btn = $("changeBtn");
+    btn.disabled = true;
+    btn.textContent = "Saving...";
+    sb.auth.updateUser({ password: pw }).then(function(res){
+      if (res.error){
+        btn.disabled = false;
+        btn.textContent = "Save password and continue";
+        errBox.textContent = friendlyAuthError(res.error);
+        show(errBox);
+        return;
+      }
+      return sb.from("profiles").update({ must_change_password: false }).eq("id", S.profile.id);
+    }).then(function(res){
+      if (res && res.error){
+        btn.disabled = false;
+        btn.textContent = "Save password and continue";
+        errBox.textContent = "Your password was changed, but we could not finish the setup. Please sign in again.";
+        show(errBox);
+        sb.auth.signOut().then(function(){ window.location.reload(); });
+        return;
+      }
+      if (res) window.location.reload();
+    });
+  }
+
+  function renderHome(){
+    var st = S.student;
+    show($("signOutWrap"));
+    show($("homeView"));
+    $("welcomeTitle").textContent = "Welcome, " + (S.profile.display_name || "");
+    $("studentCode").textContent = st.student_code || "";
+    $("passBrand").textContent = brand.name + " journey pass";
+    $("passName").textContent = S.profile.display_name || "";
+    $("passCode").textContent = st.student_code || "";
+    var stage = Math.min(8, Math.max(1, st.journey_stage || 1));
+    $("passStagePill").textContent = "Stage " + stage;
+    $("passSeat").textContent = "Stage " + stage + " of 8";
+    $("passGate").textContent = JOURNEY[stage - 1].title;
+    $("journeyStat").textContent = "Stage " + stage + " of 8";
+    $("profileName").textContent = S.profile.display_name || "";
+    $("profileLevel").textContent = st.level || "Not set yet";
+    $("profileCountries").textContent = (st.target_countries && st.target_countries.length)
+      ? st.target_countries.join(", ") : "Not set yet";
+    $("profileEmail").textContent = S.profile.email || "";
+    buildRail(stage);
+    showStage(stage - 1, stage);
+    loadApplications();
+    loadTasks();
+    loadDocuments();
+    loadMessages();
+  }
+
+  var railFill = null;
+  function buildRail(current){
+    var rail = $("rail");
+    rail.innerHTML = "";
+    railFill = document.createElement("div");
+    railFill.className = "fill";
+    rail.appendChild(railFill);
+    JOURNEY.forEach(function(s, i){
+      var n = i + 1;
+      var state = n < current ? "done" : (n === current ? "current" : "upcoming");
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "stage " + state;
+      b.setAttribute("role", "option");
+      b.setAttribute("aria-selected", "false");
+      b.setAttribute("aria-label", "Stage " + n + ": " + s.title);
+      var dot = document.createElement("span");
+      dot.className = "dot";
+      dot.textContent = state === "done" ? "\u2713" : String(n);
+      var lab = document.createElement("span");
+      lab.className = "slabel";
+      lab.textContent = s.title;
+      b.appendChild(dot);
+      b.appendChild(lab);
+      b.addEventListener("click", function(){ showStage(i, current); });
+      rail.appendChild(b);
+    });
+    var pct = (current - 1) / (JOURNEY.length - 1);
+    railFill.style.width = "calc((100% - 40px) * " + pct + ")";
+  }
+
+  function showStage(i, current){
+    var s = JOURNEY[i];
+    var n = i + 1;
+    var state = n < current ? "done" : (n === current ? "current" : "upcoming");
+    var badge = state === "done"
+      ? '<span class="badge done">Completed</span>'
+      : (state === "current" ? '<span class="badge">You are here</span>' : '<span class="badge later">Coming later</span>');
+    var standing;
+    if (state === "done") standing = "This stage is complete.";
+    else if (state === "current") standing = (S.student.journey_note && S.student.journey_note.trim())
+      ? esc(S.student.journey_note) : "You are on this stage now. We will update this page as things move.";
+    else standing = "This stage comes later in your journey.";
+    $("jdetail").innerHTML =
+      "<h3>Stage " + n + " of 8: " + esc(s.title) + " " + badge + "</h3>" +
+      '<div class="row"><div class="k">What this stage means</div><p>' + esc(s.means) + "</p></div>" +
+      '<div class="row"><div class="k">Where things stand</div><p>' + standing + "</p></div>";
+    var buttons = $("rail").querySelectorAll(".stage");
+    for (var j = 0; j < buttons.length; j++){
+      buttons[j].classList.toggle("selected", j === i);
+      buttons[j].setAttribute("aria-selected", j === i ? "true" : "false");
+    }
+  }
+
+  function loadApplications(){
+    sb.from("portal_applications").select("*").eq("student_id", S.student.id)
+      .order("created_at", { ascending: true })
+      .then(function(res){
+        var host = $("appList");
+        host.innerHTML = "";
+        var rows = res.data || [];
+        $("appCount").textContent = String(rows.length);
+        if (!rows.length){
+          host.innerHTML = '<div class="card"><p class="empty">No applications yet. Your choices will appear here once they are added.</p></div>';
+          return;
+        }
+        rows.forEach(function(a){
+          var card = document.createElement("div");
+          card.className = "card app";
+          var at = APP_STAGES.indexOf(a.stage) + 1;
+          if (at < 1) at = 1;
+          var stepsHtml = "";
+          APP_STAGES.forEach(function(name, i){
+            var nn = i + 1;
+            var st = nn < at ? "done" : (nn === at ? "current" : "upcoming");
+            stepsHtml += '<div class="step ' + st + '"><span class="sdot"></span><span class="st">' + esc(name) + "</span></div>";
+          });
+          card.innerHTML =
+            "<h3>" + esc(a.university) + "</h3>" +
+            '<div class="meta">' + esc(a.program) + " · " + esc(a.country) + "</div>" +
+            '<div class="steps">' + stepsHtml + "</div>" +
+            (a.status_text ? '<div class="statusline">' + esc(a.status_text) + "</div>" : "");
+          host.appendChild(card);
+        });
+      });
+  }
+
+  function loadTasks(){
+    sb.from("tasks").select("*").eq("student_id", S.student.id)
+      .order("created_at", { ascending: true })
+      .then(function(res){
+        S.tasks = res.data || [];
+        renderTasks();
+      });
+  }
+
+  function renderTasks(){
+    var host = $("taskList");
+    host.innerHTML = "";
+    if (!S.tasks.length){
+      host.innerHTML = '<p class="empty">No tasks right now. When we need something from you, it will appear here.</p>';
+    }
+    S.tasks.forEach(function(t){
+      var row = document.createElement("label");
+      row.className = "task" + (t.done ? " done" : "");
+      var box = document.createElement("input");
+      box.type = "checkbox";
+      box.checked = !!t.done;
+      box.setAttribute("aria-label", t.title);
+      box.addEventListener("change", function(){
+        var newVal = box.checked;
+        sb.from("tasks").update({ done: newVal }).eq("id", t.id).then(function(res){
+          if (res.error){
+            box.checked = !newVal;
+            return;
+          }
+          t.done = newVal;
+          row.className = "task" + (newVal ? " done" : "");
+          refreshTaskCounts();
+        });
+      });
+      var text = document.createElement("div");
+      var dueHtml = t.due_date ? ' <span class="due">' + esc(fmtDue(t.due_date)) + "</span>" : "";
+      text.innerHTML = '<div class="tt">' + esc(t.title) + dueHtml + '</div>' +
+        (t.detail ? '<div class="td">' + esc(t.detail) + "</div>" : "");
+      row.appendChild(box);
+      row.appendChild(text);
+      host.appendChild(row);
+    });
+    refreshTaskCounts();
+  }
+
+  function refreshTaskCounts(){
+    var open = S.tasks.filter(function(t){ return !t.done; }).length;
+    $("openTaskCount").textContent = String(open);
+    $("taskSummary").textContent = open === 0
+      ? "You have no open tasks. Nice work."
+      : "You have " + open + " open task" + (open === 1 ? "" : "s") + ".";
+  }
+
+  function loadDocuments(){
+    sb.from("documents").select("*").eq("student_id", S.student.id)
+      .order("created_at", { ascending: true })
+      .then(function(res){
+        var host = $("docList");
+        host.innerHTML = "";
+        var rows = res.data || [];
+        if (!rows.length){
+          host.innerHTML = '<p class="empty">No documents listed yet. Your checklist will appear here soon.</p>';
+          return;
+        }
+        rows.forEach(function(d){
+          var row = document.createElement("div");
+          row.className = "doc";
+          var pillText = d.status === "Needed later" ? "Needed later" : d.status;
+          row.innerHTML = '<span class="dn">' + esc(d.name) + '</span>' +
+            '<span class="pill ' + (DOC_PILL[d.status] || "team") + '">' + esc(pillText) + "</span>";
+          host.appendChild(row);
+        });
+      });
+  }
+
+  function loadMessages(){
+    sb.from("messages").select("*").eq("student_id", S.student.id)
+      .order("created_at", { ascending: true })
+      .then(function(res){
+        var host = $("msgList");
+        host.innerHTML = "";
+        var rows = res.data || [];
+        if (!rows.length){
+          host.innerHTML = '<p class="empty">No messages yet. Messages from our office will appear here.</p>';
+        }
+        rows.forEach(function(m){
+          var d = document.createElement("div");
+          var mine = m.sender === "student";
+          d.className = "msg" + (mine ? " mine" : "");
+          var from = mine ? "You" : brand.office;
+          d.innerHTML = '<div class="mh"><span class="from">' + esc(from) + '</span>' +
+            '<span class="when">' + esc(fmtWhen(m.created_at)) + "</span></div>" +
+            "<p>" + esc(m.body) + "</p>" +
+            (m.action_url ? '<a class="actlink" href="' + esc(m.action_url) + '" target="_blank" rel="noopener">Open the link</a>' : "");
+          host.appendChild(d);
+        });
+        sb.from("messages").update({ is_read: true })
+          .eq("student_id", S.student.id).eq("sender", "office").eq("is_read", false)
+          .then(function(){});
+      });
+  }
+
+  function onReply(ev){
+    ev.preventDefault();
+    var text = $("replyText").value.trim();
+    if (!text) return;
+    var btn = $("replyBtn");
+    btn.disabled = true;
+    sb.from("messages").insert({
+      student_id: S.student.id, sender: "student", body: text, is_read: false
+    }).then(function(res){
+      btn.disabled = false;
+      if (res.error) return;
+      $("replyText").value = "";
+      loadMessages();
+    });
+  }
+
+  /* ================================================================
+     OFFICE PAGE
+     ================================================================ */
+  var O = { profile: null, students: [], current: null };
+
+  function initOffice(){
+    wireSignOut();
+    wireSignIn(function(){ window.location.reload(); });
+    sb.auth.getSession().then(function(res){
+      var session = res.data.session;
+      if (!session){ show($("authCard")); return; }
+      loadOfficeHome(session.user);
+    });
+  }
+
+  function loadOfficeHome(user){
+    sb.from("profiles").select("*").eq("id", user.id).single()
+      .then(function(res){
+        if (res.error || !res.data || res.data.role !== "office" || res.data.brand !== brandKey){
+          show($("officeOnly"));
+          sb.auth.signOut();
+          return;
+        }
+        O.profile = res.data;
+        show($("signOutWrap"));
+        show($("officeView"));
+        $("officeWho").textContent = "Signed in as " + (O.profile.email || "") + " · " + brand.name + " office";
+        buildStaticSelects();
+        wireOfficeForms();
+        refreshStats();
+        loadStudents(true);
+      });
+  }
+
+  function buildStaticSelects(){
+    var j = $("jStage");
+    j.innerHTML = "";
+    JOURNEY.forEach(function(s, i){
+      var opt = document.createElement("option");
+      opt.value = String(i + 1);
+      opt.textContent = "Stage " + (i + 1) + ": " + s.title;
+      j.appendChild(opt);
+    });
+    var a = $("aStage");
+    a.innerHTML = "";
+    APP_STAGES.forEach(function(name){
+      var opt = document.createElement("option");
+      opt.value = name;
+      opt.textContent = name;
+      a.appendChild(opt);
+    });
+    var d = $("dStatus");
+    d.innerHTML = "";
+    DOC_STATUSES.forEach(function(name){
+      var opt = document.createElement("option");
+      opt.value = name;
+      opt.textContent = name;
+      d.appendChild(opt);
+    });
+  }
+
+  function studentIds(){
+    return O.students.map(function(s){ return s.id; });
+  }
+
+  function refreshStats(){
+    sb.from("students").select("id", { count: "exact", head: true }).eq("brand", brandKey)
+      .then(function(res){ $("statStudents").textContent = String(res.count || 0); });
+    var ids = studentIds();
+    if (!ids.length){
+      $("statApps").textContent = "0";
+      $("statTasks").textContent = "0";
+      return;
+    }
+    sb.from("portal_applications").select("id", { count: "exact", head: true }).in("student_id", ids)
+      .then(function(res){ $("statApps").textContent = String(res.count || 0); });
+    sb.from("tasks").select("id", { count: "exact", head: true }).in("student_id", ids).eq("done", false)
+      .then(function(res){ $("statTasks").textContent = String(res.count || 0); });
+  }
+
+  function loadStudents(selectFirst){
+    sb.from("students").select("*").eq("brand", brandKey)
+      .order("created_at", { ascending: true })
+      .then(function(res){
+        var rows = res.data || [];
+        if (!rows.length){ O.students = []; renderPicker(); return; }
+        var pids = rows.map(function(r){ return r.profile_id; });
+        return sb.from("profiles").select("id, display_name, email").in("id", pids)
+          .then(function(pres){
+            var byId = {};
+            (pres.data || []).forEach(function(p){ byId[p.id] = p; });
+            O.students = rows.map(function(r){
+              var p = byId[r.profile_id] || {};
+              r.display_name = p.display_name || "";
+              r.email = p.email || "";
+              return r;
+            });
+            renderPicker();
+            if (selectFirst && O.students.length) selectStudent(O.students[0].id);
+            refreshStats();
+          });
+      });
+  }
+
+  function renderPicker(){
+    var picker = $("studentPicker");
+    picker.innerHTML = "";
+    if (!O.students.length){
+      var opt = document.createElement("option");
+      opt.textContent = "No students yet";
+      opt.value = "";
+      picker.appendChild(opt);
+      hide($("manageBody"));
+      return;
+    }
+    O.students.forEach(function(s){
+      var opt = document.createElement("option");
+      opt.value = s.id;
+      opt.textContent = (s.display_name || "Student") + " (" + (s.student_code || "") + ")";
+      picker.appendChild(opt);
+    });
+    picker.onchange = function(){ selectStudent(picker.value); };
+  }
+
+  function selectStudent(id){
+    O.current = null;
+    for (var i = 0; i < O.students.length; i++){
+      if (O.students[i].id === id) O.current = O.students[i];
+    }
+    if (!O.current){ hide($("manageBody")); return; }
+    $("studentPicker").value = id;
+    show($("manageBody"));
+    $("jStage").value = String(O.current.journey_stage || 1);
+    $("jNote").value = O.current.journey_note || "";
+    loadManageApps();
+    loadManageTasks();
+    loadManageDocs();
+    loadManageMessages();
+  }
+
+  function flashSaved(el){
+    show(el);
+    setTimeout(function(){ hide(el); }, 1600);
+  }
+
+  /* ----- Create student ----- */
+  var WORDS = ["river","maple","sunny","ocean","tiger","panda","cloud","stone",
+    "amber","coral","olive","pearl","cedar","lotus","falcon","meadow",
+    "harbor","willow","breeze","saffron"];
+
+  function makeOneTimePassword(){
+    function pick(){ return WORDS[Math.floor(Math.random() * WORDS.length)]; }
+    var digits = String(Math.floor(1000 + Math.random() * 9000));
+    return pick() + "-" + pick() + "-" + pick() + "-" + digits;
+  }
+
+  function makeStudentCode(){
+    var year = String(new Date().getFullYear());
+    var num = String(Math.floor(1000 + Math.random() * 9000));
+    return brand.prefix + "-" + year + "-" + num;
+  }
+
+  function codeIsFree(code, triesLeft){
+    return sb.from("students").select("id").eq("student_code", code).maybeSingle()
+      .then(function(res){
+        if (res.error) throw new Error(res.error.message);
+        if (!res.data) return code;
+        if (triesLeft <= 1) throw new Error("Could not create a unique student code. Please try again.");
+        return codeIsFree(makeStudentCode(), triesLeft - 1);
+      });
+  }
+
+  function onCreateStudent(ev){
+    ev.preventDefault();
+    var errBox = $("createError");
+    hide(errBox);
+    hide($("loginCard"));
+    var name = $("cName").value.trim();
+    var email = $("cEmail").value.trim().toLowerCase();
+    var level = $("cLevel").value.trim();
+    var countries = $("cCountries").value.split(",")
+      .map(function(s){ return s.trim(); }).filter(function(s){ return s.length; });
+    var btn = $("createBtn");
+    btn.disabled = true;
+    btn.textContent = "Creating...";
+
+    function fail(msg){
+      btn.disabled = false;
+      btn.textContent = "Create student account";
+      errBox.textContent = msg;
+      show(errBox);
+    }
+
+    var otp = makeOneTimePassword();
+    var code = null;
+    var newUserId = null;
+    var studentRow = null;
+
+    codeIsFree(makeStudentCode(), 5)
+      .then(function(found){
+        code = found;
+        var sb2 = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
+          auth: { persistSession: false, autoRefreshToken: false }
+        });
+        return sb2.auth.signUp({ email: email, password: otp });
+      })
+      .then(function(res){
+        if (res.error) throw new Error("Could not create the account: " + res.error.message);
+        if (!res.data || !res.data.user || !res.data.user.id){
+          throw new Error("The account was not created. The email may already be registered.");
+        }
+        newUserId = res.data.user.id;
+        return sb.from("profiles").insert({
+          id: newUserId, brand: brandKey, role: "student",
+          display_name: name, email: email, must_change_password: true
+        });
+      })
+      .then(function(res){
+        if (res.error) throw new Error("The login was created, but the profile could not be saved: " + res.error.message);
+        return sb.from("students").insert({
+          profile_id: newUserId, brand: brandKey, student_code: code,
+          target_countries: countries, level: level, journey_stage: 1
+        }).select().single();
+      })
+      .then(function(res){
+        if (res.error) throw new Error("The profile was saved, but the student record could not be created: " + res.error.message);
+        studentRow = res.data;
+        var docs = DEFAULT_DOCS.map(function(d){
+          return { student_id: studentRow.id, name: d.name, status: d.status };
+        });
+        return sb.from("documents").insert(docs);
+      })
+      .then(function(res){
+        if (res.error) throw new Error("The student was created, but the document checklist could not be added: " + res.error.message);
+        return sb.from("messages").insert({
+          student_id: studentRow.id, sender: "office", body: WELCOME_MESSAGE, is_read: false
+        });
+      })
+      .then(function(res){
+        if (res.error) throw new Error("The student was created, but the welcome message could not be posted: " + res.error.message);
+        btn.disabled = false;
+        btn.textContent = "Create student account";
+        $("createForm").reset();
+        showLoginCard(name, email, code, otp);
+        loadStudents(false);
+        refreshStats();
+      })
+      .catch(function(err){ fail(err.message || "Something went wrong. Please try again."); });
+  }
+
+  function showLoginCard(name, email, code, otp){
+    $("lcPortal").textContent = brand.portalUrl;
+    $("lcCode").textContent = code;
+    $("lcUser").textContent = email;
+    $("lcPass").textContent = otp;
+    $("lcMsg").value =
+      "Hello " + name + ", your " + brand.name + " student portal is ready.\n\n" +
+      "Portal: " + brand.portalUrl + "\n" +
+      "Student code: " + code + "\n" +
+      "Username: " + email + "\n" +
+      "One-time password: " + otp + "\n\n" +
+      "Please sign in and change your password. Inside your portal you can see your application status, your tasks, your documents and messages from our office.";
+    show($("loginCard"));
+    $("loginCard").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function wireOfficeForms(){
+    $("createForm").addEventListener("submit", onCreateStudent);
+    $("lcCopyBtn").addEventListener("click", function(){
+      var msg = $("lcMsg");
+      msg.select();
+      msg.setSelectionRange(0, msg.value.length);
+      var btn = $("lcCopyBtn");
+      function done(){
+        btn.textContent = "Copied";
+        setTimeout(function(){ btn.textContent = "Copy login message"; }, 1800);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(msg.value).then(done, function(){
+          try { document.execCommand("copy"); } catch(e) {}
+          done();
+        });
+      } else {
+        try { document.execCommand("copy"); } catch(e) {}
+        done();
+      }
+    });
+
+    $("journeyForm").addEventListener("submit", function(ev){
+      ev.preventDefault();
+      if (!O.current) return;
+      var stage = parseInt($("jStage").value, 10);
+      var note = $("jNote").value.trim();
+      sb.from("students").update({ journey_stage: stage, journey_note: note || null })
+        .eq("id", O.current.id)
+        .then(function(res){
+          if (res.error) return;
+          O.current.journey_stage = stage;
+          O.current.journey_note = note || null;
+          flashSaved($("journeySaved"));
+        });
+    });
+
+    $("appAddForm").addEventListener("submit", function(ev){
+      ev.preventDefault();
+      if (!O.current) return;
+      sb.from("portal_applications").insert({
+        student_id: O.current.id,
+        university: $("aUni").value.trim(),
+        program: $("aProg").value.trim(),
+        country: $("aCountry").value.trim(),
+        stage: $("aStage").value,
+        status_text: $("aStatus").value.trim() || null
+      }).then(function(res){
+        if (res.error) return;
+        $("appAddForm").reset();
+        loadManageApps();
+        refreshStats();
+      });
+    });
+
+    $("taskAddForm").addEventListener("submit", function(ev){
+      ev.preventDefault();
+      if (!O.current) return;
+      sb.from("tasks").insert({
+        student_id: O.current.id,
+        title: $("tTitle").value.trim(),
+        detail: $("tDetail").value.trim() || null,
+        due_date: $("tDue").value || null,
+        done: false
+      }).then(function(res){
+        if (res.error) return;
+        $("taskAddForm").reset();
+        loadManageTasks();
+        refreshStats();
+      });
+    });
+
+    $("docAddForm").addEventListener("submit", function(ev){
+      ev.preventDefault();
+      if (!O.current) return;
+      sb.from("documents").insert({
+        student_id: O.current.id,
+        name: $("dName").value.trim(),
+        status: $("dStatus").value
+      }).then(function(res){
+        if (res.error) return;
+        $("docAddForm").reset();
+        loadManageDocs();
+      });
+    });
+
+    $("officeMsgForm").addEventListener("submit", function(ev){
+      ev.preventDefault();
+      if (!O.current) return;
+      var link = $("omLink").value.trim();
+      sb.from("messages").insert({
+        student_id: O.current.id,
+        sender: "office",
+        body: $("omText").value.trim(),
+        action_url: link || null,
+        is_read: false
+      }).then(function(res){
+        if (res.error) return;
+        $("officeMsgForm").reset();
+        loadManageMessages();
+      });
+    });
+  }
+
+  function stageOptions(selected){
+    var html = "";
+    APP_STAGES.forEach(function(name){
+      html += '<option value="' + esc(name) + '"' + (name === selected ? " selected" : "") + ">" + esc(name) + "</option>";
+    });
+    return html;
+  }
+  function docStatusOptions(selected){
+    var html = "";
+    DOC_STATUSES.forEach(function(name){
+      html += '<option value="' + esc(name) + '"' + (name === selected ? " selected" : "") + ">" + esc(name) + "</option>";
+    });
+    return html;
+  }
+
+  function loadManageApps(){
+    if (!O.current) return;
+    sb.from("portal_applications").select("*").eq("student_id", O.current.id)
+      .order("created_at", { ascending: true })
+      .then(function(res){
+        var host = $("appManageList");
+        host.innerHTML = "";
+        var rows = res.data || [];
+        if (!rows.length){
+          host.innerHTML = '<p class="empty" style="margin-top:12px">No applications yet for this student.</p>';
+          return;
+        }
+        rows.forEach(function(a){
+          var row = document.createElement("div");
+          row.className = "mrow";
+          row.innerHTML =
+            '<div class="mtitle">' + esc(a.university) + "</div>" +
+            '<div class="msub">' + esc(a.program) + " · " + esc(a.country) + "</div>" +
+            '<div class="mgrid">' +
+              '<div class="field" style="margin:0"><label>Stage</label><select class="ma-stage">' + stageOptions(a.stage) + "</select></div>" +
+              '<div class="field" style="margin:0"><label>Status text</label><input type="text" class="ma-status" value="' + esc(a.status_text || "") + '"></div>' +
+            "</div>" +
+            '<div class="mbtns"><button type="button" class="btn small ma-save">Save</button>' +
+            '<button type="button" class="btn small danger ma-del">Delete</button></div>';
+          row.querySelector(".ma-save").addEventListener("click", function(){
+            sb.from("portal_applications").update({
+              stage: row.querySelector(".ma-stage").value,
+              status_text: row.querySelector(".ma-status").value.trim() || null
+            }).eq("id", a.id).then(function(r){
+              if (!r.error){ loadManageApps(); }
+            });
+          });
+          row.querySelector(".ma-del").addEventListener("click", function(){
+            if (!window.confirm("Delete this application?")) return;
+            sb.from("portal_applications").delete().eq("id", a.id).then(function(){
+              loadManageApps(); refreshStats();
+            });
+          });
+          host.appendChild(row);
+        });
+      });
+  }
+
+  function loadManageTasks(){
+    if (!O.current) return;
+    sb.from("tasks").select("*").eq("student_id", O.current.id)
+      .order("created_at", { ascending: true })
+      .then(function(res){
+        var host = $("taskManageList");
+        host.innerHTML = "";
+        var rows = res.data || [];
+        if (!rows.length){
+          host.innerHTML = '<p class="empty" style="margin-top:12px">No tasks yet for this student.</p>';
+          return;
+        }
+        rows.forEach(function(t){
+          var row = document.createElement("div");
+          row.className = "mrow";
+          row.innerHTML =
+            '<div class="mtitle">' + esc(t.title) + "</div>" +
+            '<div class="msub">' + esc(t.detail || "") + (t.due_date ? " · " + esc(fmtDue(t.due_date)) : "") + "</div>" +
+            '<label class="inline-check"><input type="checkbox" class="mt-done"' + (t.done ? " checked" : "") + "> Done</label>" +
+            '<div class="mbtns"><button type="button" class="btn small danger mt-del">Delete</button></div>';
+          row.querySelector(".mt-done").addEventListener("change", function(ev){
+            sb.from("tasks").update({ done: ev.target.checked }).eq("id", t.id)
+              .then(function(){ refreshStats(); });
+          });
+          row.querySelector(".mt-del").addEventListener("click", function(){
+            if (!window.confirm("Delete this task?")) return;
+            sb.from("tasks").delete().eq("id", t.id).then(function(){
+              loadManageTasks(); refreshStats();
+            });
+          });
+          host.appendChild(row);
+        });
+      });
+  }
+
+  function loadManageDocs(){
+    if (!O.current) return;
+    sb.from("documents").select("*").eq("student_id", O.current.id)
+      .order("created_at", { ascending: true })
+      .then(function(res){
+        var host = $("docManageList");
+        host.innerHTML = "";
+        var rows = res.data || [];
+        if (!rows.length){
+          host.innerHTML = '<p class="empty" style="margin-top:12px">No documents yet for this student.</p>';
+          return;
+        }
+        rows.forEach(function(d){
+          var row = document.createElement("div");
+          row.className = "mrow";
+          row.innerHTML =
+            '<div class="mtitle">' + esc(d.name) + "</div>" +
+            '<div class="mgrid" style="margin-top:8px">' +
+              '<div class="field" style="margin:0"><label>Status</label><select class="md-status">' + docStatusOptions(d.status) + "</select></div>" +
+            "</div>" +
+            '<div class="mbtns"><button type="button" class="btn small danger md-del">Delete</button></div>';
+          row.querySelector(".md-status").addEventListener("change", function(ev){
+            sb.from("documents").update({ status: ev.target.value }).eq("id", d.id)
+              .then(function(){ loadManageDocs(); });
+          });
+          row.querySelector(".md-del").addEventListener("click", function(){
+            if (!window.confirm("Delete this document row?")) return;
+            sb.from("documents").delete().eq("id", d.id).then(function(){ loadManageDocs(); });
+          });
+          host.appendChild(row);
+        });
+      });
+  }
+
+  function loadManageMessages(){
+    if (!O.current) return;
+    sb.from("messages").select("*").eq("student_id", O.current.id)
+      .order("created_at", { ascending: true })
+      .then(function(res){
+        var host = $("officeMsgList");
+        host.innerHTML = "";
+        var rows = res.data || [];
+        if (!rows.length){
+          host.innerHTML = '<p class="empty">No messages yet with this student.</p>';
+          return;
+        }
+        rows.forEach(function(m){
+          var fromOffice = m.sender === "office";
+          var d = document.createElement("div");
+          d.className = "msg" + (fromOffice ? "" : " mine");
+          var from = fromOffice ? brand.office : (O.current.display_name || "Student");
+          d.innerHTML = '<div class="mh"><span class="from">' + esc(from) + '</span>' +
+            '<span class="when">' + esc(fmtWhen(m.created_at)) + "</span></div>" +
+            "<p>" + esc(m.body) + "</p>" +
+            (m.action_url ? '<a class="actlink" href="' + esc(m.action_url) + '" target="_blank" rel="noopener">Open the link</a>' : "");
+          host.appendChild(d);
+        });
+      });
+  }
+
+  /* ---------- Boot ---------- */
+  if (page === "office") initOffice();
+  else initStudent();
+})();

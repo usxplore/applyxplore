@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="only light">
+<title>Student Portal</title>
+<link rel="stylesheet" href="portal.css">
+</head>
+<body data-brand="applyxplore" data-page="student">
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brandmark">
+      <img id="brandLogo" src="logo-applyxplore.jpg" alt="Brand logo">
+      <div>
+        <div class="bname" id="brandName">ApplyXplore</div>
+        <div class="bsub">Student portal</div>
+      </div>
+    </div>
+    <div class="signout hidden" id="signOutWrap">
+      <button type="button" class="btn secondary small" id="signOutBtn">Sign out</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- Not connected yet -->
+  <div class="notice hidden" id="notConnected">
+    <h1>This portal is not connected yet.</h1>
+    <p>Please check back soon. If you need help right now, contact our office.</p>
+  </div>
+
+  <!-- Signed out -->
+  <div class="card authcard hidden" id="authCard">
+    <h1>Sign in to your portal</h1>
+    <p class="sub">Use the email and password our office sent you.</p>
+    <div class="form-error hidden" id="authError" role="alert"></div>
+    <form id="signInForm">
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" autocomplete="current-password" required>
+      </div>
+      <button type="submit" class="btn" id="signInBtn" style="width:100%">Sign in</button>
+    </form>
+    <p class="form-note">Forgot your password? Contact our office and we will reset it for you.</p>
+  </div>
+
+  <!-- First sign in: change password -->
+  <div class="card authcard hidden" id="changeCard">
+    <h1>Set your own password</h1>
+    <p class="sub">You signed in with a one-time password. Choose your own password to continue.</p>
+    <div class="form-error hidden" id="changeError" role="alert"></div>
+    <form id="changeForm">
+      <div class="field">
+        <label for="newPassword">New password</label>
+        <input type="password" id="newPassword" autocomplete="new-password" required>
+      </div>
+      <div class="field">
+        <label for="confirmPassword">Type it again</label>
+        <input type="password" id="confirmPassword" autocomplete="new-password" required>
+      </div>
+      <button type="submit" class="btn" id="changeBtn" style="width:100%">Save password and continue</button>
+    </form>
+  </div>
+
+  <!-- Signed in home -->
+  <div class="hidden" id="homeView">
+    <div class="pagehead">
+      <h1 id="welcomeTitle">Welcome</h1>
+      <div class="sid">Student code: <strong id="studentCode"></strong></div>
+      <div class="pass" aria-label="Journey pass">
+        <div class="pass-top"><span class="pass-brand" id="passBrand">Journey pass</span><span class="pass-tag">Your journey</span></div>
+        <div class="route">
+          <div class="point"><div class="code">START</div><div class="city">Profile complete</div></div>
+          <div class="plane-line"><span id="passStagePill">Stage 1</span></div>
+          <div class="point right"><div class="code">FLY</div><div class="city">Offer, visa, settle</div></div>
+        </div>
+        <div class="pass-grid">
+          <div><div class="k">Student</div><div class="v" id="passName"></div></div>
+          <div><div class="k">Student code</div><div class="v" id="passCode"></div></div>
+          <div><div class="k">Seat</div><div class="v" id="passSeat"></div></div>
+          <div><div class="k">Gate</div><div class="v" id="passGate"></div></div>
+        </div>
+      </div>
+      <div class="statrow">
+        <div class="stat"><div class="n" id="openTaskCount">0</div><div class="l">Open tasks</div></div>
+        <div class="stat"><div class="n" id="appCount">0</div><div class="l">Applications</div></div>
+        <div class="stat"><div class="n" id="journeyStat">Stage 1 of 8</div><div class="l">Your journey</div></div>
+      </div>
+    </div>
+
+    <section aria-labelledby="journeyH">
+      <h2 id="journeyH">Your journey</h2>
+      <p class="sub">From your first profile to your flight, in eight clear steps. Tap any step to see what it means and what happens next.</p>
+      <div class="card journey-card">
+        <div class="rail-scroll">
+          <div class="rail" id="rail" role="listbox" aria-label="Journey stages"></div>
+        </div>
+        <div class="jdetail" id="jdetail" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="appsH">
+      <h2 id="appsH">My applications</h2>
+      <p class="sub">Every application moves through the same six stages. This is where each of yours stands today.</p>
+      <div id="appList"></div>
+    </section>
+
+    <section aria-labelledby="tasksH">
+      <h2 id="tasksH">My tasks</h2>
+      <p class="sub">One place for everything we ask you to do. <span id="taskSummary"></span></p>
+      <div class="card" id="taskList"></div>
+    </section>
+
+    <section aria-labelledby="docsH">
+      <h2 id="docsH">My documents</h2>
+      <p class="sub">What we have, what we still need, and what comes later.</p>
+      <div class="card" id="docList"></div>
+    </section>
+
+    <section aria-labelledby="msgsH">
+      <h2 id="msgsH">Messages</h2>
+      <p class="sub">Talk with our office here. We reply in this same thread.</p>
+      <div class="card">
+        <div id="msgList"></div>
+        <form class="replybox" id="replyForm">
+          <div class="field">
+            <label for="replyText">Write a message</label>
+            <textarea id="replyText" placeholder="Type your message to our office" required></textarea>
+          </div>
+          <button type="submit" class="btn" id="replyBtn">Send message</button>
+        </form>
+      </div>
+    </section>
+
+    <section aria-labelledby="profileH">
+      <h2 id="profileH">My profile</h2>
+      <div class="card">
+        <div class="doc"><span class="dn">Name</span><span class="pill team" id="profileName"></span></div>
+        <div class="doc"><span class="dn">Level</span><span class="pill team" id="profileLevel"></span></div>
+        <div class="doc"><span class="dn">Target countries</span><span class="pill team" id="profileCountries"></span></div>
+        <div class="doc"><span class="dn">Email</span><span class="pill team" id="profileEmail"></span></div>
+      </div>
+      <p class="sub">Need a change? Message our office above and we will update your profile.</p>
+    </section>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap" id="footerLine">Student portal</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="portal.js"></script>
+</body>
+</html>

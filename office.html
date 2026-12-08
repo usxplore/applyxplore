@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="only light">
+<title>Office Portal</title>
+<link rel="stylesheet" href="portal.css">
+</head>
+<body data-brand="applyxplore" data-page="office">
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brandmark">
+      <img id="brandLogo" src="logo-applyxplore.jpg" alt="Brand logo">
+      <div>
+        <div class="bname" id="brandName">ApplyXplore</div>
+        <div class="bsub">Office portal</div>
+      </div>
+    </div>
+    <div class="signout hidden" id="signOutWrap">
+      <button type="button" class="btn secondary small" id="signOutBtn">Sign out</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- Not connected yet -->
+  <div class="notice hidden" id="notConnected">
+    <h1>This portal is not connected yet.</h1>
+    <p>Please check back soon.</p>
+  </div>
+
+  <!-- Signed out -->
+  <div class="card authcard hidden" id="authCard">
+    <h1>Office sign in</h1>
+    <p class="sub">Office team only.</p>
+    <div class="form-error hidden" id="authError" role="alert"></div>
+    <form id="signInForm">
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" autocomplete="current-password" required>
+      </div>
+      <button type="submit" class="btn" id="signInBtn" style="width:100%">Sign in</button>
+    </form>
+  </div>
+
+  <!-- Office only notice -->
+  <div class="notice hidden" id="officeOnly">
+    <h1>This page is for the office team only.</h1>
+    <p>You have been signed out.</p>
+  </div>
+
+  <!-- Office home -->
+  <div class="hidden" id="officeView">
+    <div class="pagehead">
+      <h1>Office</h1>
+      <div class="sid" id="officeWho"></div>
+      <div class="statrow">
+        <div class="stat"><div class="n" id="statStudents">0</div><div class="l">Students</div></div>
+        <div class="stat"><div class="n" id="statApps">0</div><div class="l">Applications</div></div>
+        <div class="stat"><div class="n" id="statTasks">0</div><div class="l">Open tasks</div></div>
+      </div>
+    </div>
+
+    <section aria-labelledby="createH">
+      <h2 id="createH">Add a new student</h2>
+      <p class="sub">This creates the student account and the login card to send them.</p>
+      <div class="card">
+        <div class="form-error hidden" id="createError" role="alert"></div>
+        <form id="createForm">
+          <div class="field">
+            <label for="cName">Full name</label>
+            <input type="text" id="cName" required>
+          </div>
+          <div class="field">
+            <label for="cEmail">Email</label>
+            <input type="email" id="cEmail" required>
+          </div>
+          <div class="field">
+            <label for="cLevel">Level</label>
+            <input type="text" id="cLevel" placeholder="For example: Master's" required>
+          </div>
+          <div class="field">
+            <label for="cCountries">Target countries (comma separated)</label>
+            <input type="text" id="cCountries" placeholder="For example: United States, Canada">
+          </div>
+          <button type="submit" class="btn" id="createBtn">Create student account</button>
+        </form>
+      </div>
+
+      <div class="card login-card hidden" id="loginCard">
+        <p class="once-note">Shown once. Send this to the student now.</p>
+        <div class="login-grid">
+          <div class="login-field"><div class="k">Portal</div><div class="v" id="lcPortal"></div></div>
+          <div class="login-field"><div class="k">Student code</div><div class="v" id="lcCode"></div></div>
+          <div class="login-field"><div class="k">Username (email)</div><div class="v" id="lcUser"></div></div>
+          <div class="login-field"><div class="k">One-time password</div><div class="v" id="lcPass"></div></div>
+        </div>
+        <label for="lcMsg" style="font-weight:800;font-size:14px">Ready-to-send message</label>
+        <textarea class="login-msg" id="lcMsg" readonly></textarea>
+        <button type="button" class="btn" id="lcCopyBtn" style="margin-top:10px">Copy login message</button>
+        <p class="login-note">The student changes this password at first sign in. Passwords are never shared between students.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="manageH">
+      <h2 id="manageH">Manage a student</h2>
+      <div class="card">
+        <div class="field" style="margin-bottom:0">
+          <label for="studentPicker">Student</label>
+          <select id="studentPicker"></select>
+        </div>
+      </div>
+
+      <div class="hidden" id="manageBody">
+
+        <h2>Journey</h2>
+        <div class="card">
+          <form id="journeyForm">
+            <div class="field">
+              <label for="jStage">Journey stage</label>
+              <select id="jStage"></select>
+            </div>
+            <div class="field">
+              <label for="jNote">Note shown to the student on their current stage</label>
+              <textarea id="jNote" placeholder="For example: The university has your complete file and is reviewing it."></textarea>
+            </div>
+            <button type="submit" class="btn small">Save journey</button><span class="saved-flash hidden" id="journeySaved">Saved</span>
+          </form>
+        </div>
+
+        <h2>Applications</h2>
+        <div class="card">
+          <form id="appAddForm">
+            <div class="field"><label for="aUni">University</label><input type="text" id="aUni" required></div>
+            <div class="field"><label for="aProg">Program</label><input type="text" id="aProg" required></div>
+            <div class="field"><label for="aCountry">Country</label><input type="text" id="aCountry" required></div>
+            <div class="field"><label for="aStage">Stage</label><select id="aStage"></select></div>
+            <div class="field"><label for="aStatus">Status text for the student</label><textarea id="aStatus" placeholder="One clear line about where this application stands."></textarea></div>
+            <button type="submit" class="btn small">Add application</button>
+          </form>
+          <div id="appManageList"></div>
+        </div>
+
+        <h2>Tasks</h2>
+        <div class="card">
+          <form id="taskAddForm">
+            <div class="field"><label for="tTitle">Task title</label><input type="text" id="tTitle" required></div>
+            <div class="field"><label for="tDetail">Detail</label><textarea id="tDetail"></textarea></div>
+            <div class="field"><label for="tDue">Due date</label><input type="date" id="tDue"></div>
+            <button type="submit" class="btn small">Add task</button>
+          </form>
+          <div id="taskManageList"></div>
+        </div>
+
+        <h2>Documents</h2>
+        <div class="card">
+          <form id="docAddForm">
+            <div class="field"><label for="dName">Document name</label><input type="text" id="dName" required></div>
+            <div class="field"><label for="dStatus">Status</label><select id="dStatus"></select></div>
+            <button type="submit" class="btn small">Add document</button>
+          </form>
+          <div id="docManageList"></div>
+        </div>
+
+        <h2>Messages</h2>
+        <div class="card">
+          <div id="officeMsgList"></div>
+          <form class="replybox" id="officeMsgForm">
+            <div class="field">
+              <label for="omText">Message to the student</label>
+              <textarea id="omText" required></textarea>
+            </div>
+            <div class="field">
+              <label for="omLink">Link the student must open (optional)</label>
+              <input type="url" id="omLink" placeholder="https://">
+            </div>
+            <button type="submit" class="btn small">Send message</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap" id="footerLine">Office portal</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="portal.js"></script>
+</body>
+</html>
