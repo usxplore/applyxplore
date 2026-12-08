@@ -114,15 +114,16 @@
 
     <section aria-labelledby="applyH">
       <h2 id="applyH">Apply to a university</h2>
-      <p class="sub">Search our university list and send an application request right from here. Your plan includes 4 applications.</p>
+      <p class="sub">Pick a country, or search by name, and send an application request right from here. Your plan includes 4 applications.</p>
       <div class="card">
         <div id="applySearchWrap">
+          <div class="chips" id="applyCountries" role="group" aria-label="Choose a country"></div>
           <div class="field">
-            <label for="applySearch">Search by university name or country</label>
-            <input type="search" id="applySearch" placeholder="Start typing to search" autocomplete="off">
+            <label for="applySearch">Search by university name</label>
+            <input type="search" id="applySearch" placeholder="Start typing a name" autocomplete="off">
           </div>
           <div class="form-ok hidden" id="applyOk" role="status"></div>
-          <div id="applyResults"><p class="empty">Start typing to see matching universities.</p></div>
+          <div id="applyResults"><p class="empty">Pick a country above, or start typing a name.</p></div>
         </div>
         <div id="applyFormWrap" class="hidden">
           <h3 id="applyFormTitle" style="margin:0 0 4px;font-size:15px"></h3>

@@ -162,7 +162,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
   /* ================================================================
      STUDENT PAGE
      ================================================================ */
-  var S = { profile: null, student: null, tasks: [], apps: [], catalog: null, applyChoice: null };
+  var S = { profile: null, student: null, tasks: [], apps: [], catalog: null, applyChoice: null, country: null };
 
   function initStudent(){
     wireSignOut();
@@ -389,6 +389,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
       })
       .then(function(data){
         S.catalog = Array.isArray(data) ? data : [];
+        renderCountryChips();
         renderApplyResults();
       })
       .catch(function(){
@@ -400,6 +401,41 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
       });
   }
 
+  function renderCountryChips(){
+    var host = $("applyCountries");
+    if (!host || !S.catalog) return;
+    var counts = {};
+    S.catalog.forEach(function(u){ counts[u.country] = (counts[u.country] || 0) + 1; });
+    var names = Object.keys(counts).sort(function(a, b){ return counts[b] - counts[a]; });
+    host.innerHTML = "";
+    var all = document.createElement("button");
+    all.type = "button";
+    all.className = "chip" + (S.country ? "" : " on");
+    all.textContent = "All countries (" + S.catalog.length + ")";
+    all.addEventListener("click", function(){
+      S.country = null;
+      renderCountryChips();
+      renderApplyResults();
+    });
+    host.appendChild(all);
+    names.forEach(function(name){
+      var chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "chip" + (S.country === name ? " on" : "");
+      chip.textContent = name + " (" + counts[name] + ")";
+      chip.addEventListener("click", function(){
+        S.country = (S.country === name) ? null : name;
+        renderCountryChips();
+        renderApplyResults();
+      });
+      host.appendChild(chip);
+    });
+    var search = $("applySearch");
+    if (search){
+      search.placeholder = S.country ? "Search by name in " + S.country : "Start typing a name";
+    }
+  }
+
   function renderApplyResults(){
     var host = $("applyResults");
     if (!host) return;
@@ -408,25 +444,35 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
       return;
     }
     var q = ($("applySearch").value || "").trim().toLowerCase();
-    if (!q){
-      host.innerHTML = '<p class="empty">Start typing to see matching universities.</p>';
+    var base = S.country
+      ? S.catalog.filter(function(u){ return u.country === S.country; })
+      : S.catalog;
+    if (!q && !S.country){
+      host.innerHTML = '<p class="empty">Pick a country above, or start typing a name.</p>';
       return;
     }
-    var matches = S.catalog.filter(function(u){
-      return u.name.toLowerCase().indexOf(q) !== -1 ||
-        u.country.toLowerCase().indexOf(q) !== -1;
-    });
+    var matches = q
+      ? base.filter(function(u){ return u.name.toLowerCase().indexOf(q) !== -1; })
+      : base;
     host.innerHTML = "";
     if (!matches.length){
-      host.innerHTML = '<p class="empty">No universities match your search. Try a different name or country.</p>';
+      host.innerHTML = S.country
+        ? '<p class="empty">No universities in ' + esc(S.country) + ' match that name. Try a different name.</p>'
+        : '<p class="empty">No universities match your search. Try a different name.</p>';
       return;
     }
+    var head = document.createElement("p");
+    head.className = "form-note";
+    head.style.margin = "0 0 4px";
+    head.textContent = "Showing " + Math.min(matches.length, 30) + " of " + matches.length +
+      " universities" + (S.country ? " in " + S.country : "") + ".";
+    host.appendChild(head);
     var shown = matches.slice(0, 30);
     shown.forEach(function(u){ host.appendChild(buildApplyRow(u)); });
     if (matches.length > shown.length){
       var note = document.createElement("p");
       note.className = "form-note";
-      note.textContent = "Keep typing to narrow the list.";
+      note.textContent = q ? "Keep typing to narrow the list." : "Type a name above to narrow the list.";
       host.appendChild(note);
     }
   }

@@ -295,3 +295,8 @@ footer{padding:22px 0 34px;color:var(--muted);font-size:12.5px;text-align:center
   .code{font-size:19px}
   .point{min-width:58px}
 }
+
+/* Country chips in the Apply section */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chip{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 13px;font-size:13px;font-weight:700;cursor:pointer;min-height:38px}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
