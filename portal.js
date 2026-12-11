@@ -1357,6 +1357,9 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
         btn.textContent = "Create student account";
         $("createForm").reset();
         showLoginCard(name, email, code, otp);
+        /* Fire and report, never block: the account above is already
+           created and good, whatever the email service does. */
+        if (brandKey === "applyxplore") sendWelcomeEmail(studentRow.id, otp);
         loadStudents(false);
         refreshStats();
       })
@@ -1377,6 +1380,48 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
       "Please sign in and change your password. Inside your portal you can see your application status, your tasks, your documents and messages from our office.";
     show($("loginCard"));
     $("loginCard").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  /* Asks the send-welcome-email Edge Function to email this student once.
+     The student id and new temporary password travel from here; the server
+     reads the name, email, code and brand from the database and checks that
+     the caller is an office account. The result lands as one plain line on
+     the login card. A failure here never undoes the account: the office can
+     still copy the ready-to-send message above. */
+  function sendWelcomeEmail(studentId, otp){
+    var card = $("loginCard");
+    var line = $("lcEmailStatus");
+    if (!line){
+      line = document.createElement("p");
+      line.id = "lcEmailStatus";
+      line.className = "login-note";
+      line.setAttribute("role", "status");
+      card.appendChild(line);
+    }
+    line.textContent = "Sending the welcome email...";
+    var body = { student_id: studentId, one_time_password: otp };
+    sb.functions.invoke("send-welcome-email", { body: body })
+      .then(function(res){
+        if (res.error){
+          line.textContent = "The account is created, but the welcome email did not go out. " +
+            "Please copy the message above and send it to the student yourself.";
+          return;
+        }
+        if (res.data && res.data.already_sent){
+          line.textContent = "Welcome email: already sent to this student earlier, so it was not sent again.";
+          return;
+        }
+        if (res.data && res.data.warning){
+          line.textContent = "Welcome email: " + res.data.warning;
+          return;
+        }
+        line.textContent = (res.data && res.data.message) ||
+          "Welcome email sent.";
+      })
+      .catch(function(){
+        line.textContent = "The account is created, but the welcome email could not be sent. " +
+          "Please copy the message above and send it to the student yourself.";
+      });
   }
 
   function wireOfficeForms(){
